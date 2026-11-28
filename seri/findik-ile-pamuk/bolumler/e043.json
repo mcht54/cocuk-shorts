@@ -1,0 +1,261 @@
+{
+ "seri_id": "findik-ile-pamuk",
+ "bolum_no": 43,
+ "tur": "ingilizce",
+ "baslik": "Hareketler: Sit down, Stand up, Wave (2. Tekrar)",
+ "deger": "İngilizce öğrenmek",
+ "konu": "Hareketler",
+ "konu_en": "Action Words",
+ "konu_kodu": "hareketler_2",
+ "kelimeler": [
+  {
+   "en": "sit down",
+   "tr": "otur"
+  },
+  {
+   "en": "stand up",
+   "tr": "kalk"
+  },
+  {
+   "en": "wave",
+   "tr": "el salla"
+  }
+ ],
+ "giris_metni": "Fındık ile Pamuk İngilizce öğreniyor! Ders 43: Hareketler.",
+ "onceki_olaylar": [],
+ "bu_bolumde_degisen": [],
+ "mekan": "orman",
+ "baslangic": {
+  "findik": [
+   -0.8,
+   0.2
+  ],
+  "pamuk": [
+   0.8,
+   0.2
+  ]
+ },
+ "nesne_yerlesim": {},
+ "ekran_basligi": "Oturmak İngilizce Ne?",
+ "youtube": {
+  "aciklama": "Fındık ve Pamuk ile hareketleri öğreniyoruz: sit down, stand up ve wave."
+ },
+ "cekimler": [
+  {
+   "id": "c1",
+   "tip": "orta",
+   "hareket": "hizli_yaklas",
+   "isik": "sabah",
+   "hedef": [
+    "findik"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Fındık yere nasıl oturacak? İngilizce öğrenelim!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.0,
+     "tur": "mutlu"
+    },
+    {
+     "kim": "findik",
+     "eylem": "zipla",
+     "bas": 0.4,
+     "kez": 1,
+     "son": 0.8
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "tip": "orta",
+   "hareket": "yaklas",
+   "isik": "sabah",
+   "hedef": [
+    "findik"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Sit down!",
+     "dil": "en",
+     "anlam": "otur"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Otur demek. Sen de söyle!"
+    },
+    {
+     "kim": "findik",
+     "metin": "Sit down, sit down!",
+     "dil": "en",
+     "bekle": 1.5
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "otur",
+     "bas": 0.05,
+     "son": 0.3
+    },
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.4,
+     "tur": "mutlu"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "tip": "orta",
+   "hareket": "takip",
+   "isik": "sabah",
+   "hedef": [
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "metin": "Stand up!",
+     "dil": "en",
+     "anlam": "kalk"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Kalk demek. Hadi söyle!"
+    },
+    {
+     "kim": "pamuk",
+     "metin": "Stand up, stand up!",
+     "dil": "en",
+     "bekle": 1.5
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "pamuk",
+     "eylem": "otur",
+     "bas": 0.0,
+     "son": 0.04
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "kalk",
+     "bas": 0.05,
+     "son": 0.3
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "zipla",
+     "bas": 0.6,
+     "kez": 1,
+     "son": 0.95
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "tip": "orta",
+   "hareket": "kaydir",
+   "isik": "sabah",
+   "hedef": [
+    "findik"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Wave!",
+     "dil": "en",
+     "anlam": "el salla"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "El salla demek. Sen de söyle!"
+    },
+    {
+     "kim": "findik",
+     "metin": "Wave, wave!",
+     "dil": "en",
+     "bekle": 1.5
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "el_salla",
+     "bas": 0.1,
+     "son": 0.5
+    },
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.6,
+     "tur": "mutlu"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "tip": "iki_kisi",
+   "hareket": "uzaklas",
+   "isik": "sabah",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "metin": "Sit down! Stand up! Wave!",
+     "dil": "en"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Harika! Üç güzel hareket öğrendin!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "kalk",
+     "bas": 0.02,
+     "son": 0.08
+    },
+    {
+     "kim": "findik",
+     "eylem": "zipla",
+     "bas": 0.1,
+     "kez": 2,
+     "son": 0.4
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "zipla",
+     "bas": 0.15,
+     "kez": 2,
+     "son": 0.45
+    },
+    {
+     "kim": "findik",
+     "eylem": "el_salla",
+     "bas": 0.55,
+     "son": 1.0
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "el_salla",
+     "bas": 0.57,
+     "son": 1.0
+    }
+   ]
+  }
+ ],
+ "muzik": "macera"
+}
