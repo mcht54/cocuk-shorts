@@ -1354,5 +1354,22 @@
   "yayin_zamani": "2026-12-03T09:00:00+00:00",
   "baslik": "İngilizce Vücudumuz: Hands, Eyes, Feet | Çocuklar için İngilizce",
   "liste": "eklendi"
+ },
+ {
+  "tarih": "2026-11-29T14:31:23+00:00",
+  "bolum": "seri/findik-ile-pamuk/bolumler/b030.json",
+  "profil": "shorts",
+  "durum": "yuklendi",
+  "hat": "masal_shorts",
+  "video_id": "Md9daIRZIco",
+  "youtube": {
+   "privacyStatus": "private",
+   "uploadStatus": "uploaded",
+   "selfDeclaredMadeForKids": true,
+   "publishAt": "2026-12-03T14:00:00Z"
+  },
+  "yayin_zamani": "2026-12-03T14:00:00+00:00",
+  "baslik": "Akşam Oldu | Fındık ile Pamuk | Çocuk Çizgi Filmi",
+  "liste": "eklendi"
  }
 ]
