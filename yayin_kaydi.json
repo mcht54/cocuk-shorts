@@ -1337,5 +1337,22 @@
   "yayin_zamani": "2026-12-02T14:00:00+00:00",
   "baslik": "Sakin Ol Fındık | Fındık ile Pamuk | Çocuk Çizgi Filmi",
   "liste": "eklendi"
+ },
+ {
+  "tarih": "2026-11-29T02:27:56+00:00",
+  "bolum": "seri/findik-ile-pamuk/bolumler/e023.json",
+  "profil": "shorts",
+  "durum": "yuklendi",
+  "hat": "ingilizce_shorts",
+  "video_id": "Cy6i-dUwHV4",
+  "youtube": {
+   "privacyStatus": "private",
+   "uploadStatus": "uploaded",
+   "selfDeclaredMadeForKids": true,
+   "publishAt": "2026-12-03T09:00:00Z"
+  },
+  "yayin_zamani": "2026-12-03T09:00:00+00:00",
+  "baslik": "İngilizce Vücudumuz: Hands, Eyes, Feet | Çocuklar için İngilizce",
+  "liste": "eklendi"
  }
 ]
