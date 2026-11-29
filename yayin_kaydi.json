@@ -1395,5 +1395,22 @@
   },
   "liste": "eklendi",
   "kapak": "yuklendi"
+ },
+ {
+  "tarih": "2026-11-29T23:32:17+00:00",
+  "bolum": "seri/findik-ile-pamuk/bolumler/e024.json",
+  "profil": "shorts",
+  "durum": "yuklendi",
+  "hat": "ingilizce_shorts",
+  "video_id": "Uuun-LqloC8",
+  "youtube": {
+   "privacyStatus": "private",
+   "uploadStatus": "uploaded",
+   "selfDeclaredMadeForKids": true,
+   "publishAt": "2026-12-04T09:00:00Z"
+  },
+  "yayin_zamani": "2026-12-04T09:00:00+00:00",
+  "baslik": "İngilizce Hayvanlar: Cat, Dog, Fish | Çocuklar için İngilizce",
+  "liste": "eklendi"
  }
 ]
