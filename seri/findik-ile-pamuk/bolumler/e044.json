@@ -1,0 +1,253 @@
+{
+ "seri_id": "findik-ile-pamuk",
+ "bolum_no": 44,
+ "tur": "ingilizce",
+ "baslik": "Doğa: Tree, Flower, Water (2. Tekrar)",
+ "deger": "İngilizce öğrenmek",
+ "konu": "Doğa",
+ "konu_en": "Nature",
+ "konu_kodu": "doga",
+ "kelimeler": [
+  {
+   "en": "tree",
+   "tr": "ağaç"
+  },
+  {
+   "en": "flower",
+   "tr": "çiçek"
+  },
+  {
+   "en": "water",
+   "tr": "su"
+  }
+ ],
+ "giris_metni": "Fındık ile Pamuk İngilizce öğreniyor! Ders 44: Doğa.",
+ "onceki_olaylar": [],
+ "bu_bolumde_degisen": [],
+ "mekan": "orman",
+ "baslangic": {
+  "findik": [
+   -0.6,
+   0.2
+  ],
+  "pamuk": [
+   0.6,
+   0.2
+  ]
+ },
+ "nesne_yerlesim": {},
+ "ekran_basligi": "Ağaç İngilizce Ne?",
+ "youtube": {
+  "aciklama": "Fındık ile Pamuk ile doğadaki ağaç, çiçek ve su kelimelerini İngilizce öğreniyoruz."
+ },
+ "cekimler": [
+  {
+   "tip": "orta",
+   "hareket": "hizli_yaklas",
+   "isik": "sabah",
+   "hedef": [
+    "findik"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Büyük meşe ağacının arkasında ne saklı? Hadi doğayı keşfedelim!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.0,
+     "tur": "mutlu"
+    },
+    {
+     "kim": "findik",
+     "eylem": "zipla",
+     "bas": 0.4,
+     "kez": 1,
+     "son": 0.8
+    }
+   ],
+   "id": "c1"
+  },
+  {
+   "tip": "orta",
+   "hareket": "yaklas",
+   "isik": "sabah",
+   "hedef": [
+    "findik"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Tree!",
+     "dil": "en",
+     "anlam": "ağaç"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Ağaç demek. Sen de söyle!"
+    },
+    {
+     "kim": "findik",
+     "metin": "Tree, tree!",
+     "dil": "en",
+     "bekle": 1.5
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "bak",
+     "bas": 0.0,
+     "yon": 0.5
+    },
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.3,
+     "tur": "mutlu"
+    }
+   ],
+   "id": "c2"
+  },
+  {
+   "tip": "orta",
+   "hareket": "yaklas",
+   "isik": "sabah",
+   "hedef": [
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "metin": "Flower!",
+     "dil": "en",
+     "anlam": "çiçek"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Çiçek demek. Hadi söyle!"
+    },
+    {
+     "kim": "pamuk",
+     "metin": "Flower, flower!",
+     "dil": "en",
+     "bekle": 1.5
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "pamuk",
+     "eylem": "ifade",
+     "bas": 0.0,
+     "tur": "mutlu"
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "zipla",
+     "bas": 0.5,
+     "kez": 1,
+     "son": 0.8
+    }
+   ],
+   "id": "c3"
+  },
+  {
+   "tip": "orta",
+   "hareket": "kaydir",
+   "isik": "sabah",
+   "hedef": [
+    "findik"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Water!",
+     "dil": "en",
+     "anlam": "su"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Su demek. Sen de say!"
+    },
+    {
+     "kim": "findik",
+     "metin": "Water, water!",
+     "dil": "en",
+     "bekle": 1.5
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "yuru",
+     "bas": 0.05,
+     "nereye": [
+      -0.3,
+      0.25
+     ],
+     "son": 0.45
+    },
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.5,
+     "tur": "mutlu"
+    }
+   ],
+   "id": "c4"
+  },
+  {
+   "tip": "iki_kisi",
+   "hareket": "uzaklas",
+   "isik": "sabah",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "metin": "Tree! Flower! Water!",
+     "dil": "en"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Harika! Doğa kelimelerini İngilizce öğrendin!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "zipla",
+     "bas": 0.1,
+     "kez": 1,
+     "son": 0.4
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "zipla",
+     "bas": 0.15,
+     "kez": 1,
+     "son": 0.45
+    },
+    {
+     "kim": "findik",
+     "eylem": "el_salla",
+     "bas": 0.6,
+     "son": 1.0
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "el_salla",
+     "bas": 0.62,
+     "son": 1.0
+    }
+   ],
+   "id": "c5"
+  }
+ ],
+ "muzik": "normal"
+}
