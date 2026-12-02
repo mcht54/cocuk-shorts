@@ -1447,5 +1447,22 @@
   "yayin_zamani": "2026-12-04T14:00:00+00:00",
   "baslik": "Kocaman ve Minicik | Fındık ile Pamuk | Çocuk Çizgi Filmi",
   "liste": "eklendi"
+ },
+ {
+  "tarih": "2026-12-02T23:09:12+00:00",
+  "bolum": "seri/findik-ile-pamuk/bolumler/e025.json",
+  "profil": "shorts",
+  "durum": "yuklendi",
+  "hat": "ingilizce_shorts",
+  "video_id": "LyHwO7lxQcQ",
+  "youtube": {
+   "privacyStatus": "private",
+   "uploadStatus": "uploaded",
+   "selfDeclaredMadeForKids": true,
+   "publishAt": "2026-12-05T09:00:00Z"
+  },
+  "yayin_zamani": "2026-12-05T09:00:00+00:00",
+  "baslik": "İngilizce Yönler: Left, Right, Here | Çocuklar için İngilizce",
+  "liste": "eklendi"
  }
 ]
