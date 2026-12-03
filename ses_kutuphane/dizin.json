@@ -658,5 +658,70 @@
 "kim": "findik",
 "metin": "Sen yapabilirsin Pamuk! Ben buradayım.",
 "ses": "Puck"
+},
+"05e75ec0c310e692": {
+"kim": "anlatici",
+"metin": "Yağmur yeni dinmişti. Orman pırıl pırıldı.",
+"ses": "Algieba"
+},
+"70e6c4de7a7aba25": {
+"kim": "findik",
+"metin": "Yağmur nereye gitti Pamuk?",
+"ses": "Puck"
+},
+"2a0d9ae8eb35ea27": {
+"kim": "findik",
+"metin": "Demek çiçekler bu yüzden bu kadar canlı!",
+"ses": "Puck"
+},
+"1102573af8226d9a": {
+"kim": "anlatici",
+"metin": "Merak edip soru sormak, dünyayı öğrenmenin en güzel yoludur.",
+"ses": "Algieba"
+},
+"62aa5c40fe2ff9af": {
+"kim": "anlatici",
+"metin": "Fındık ile Pamuk! Bölüm 34: Yağmur Sonrası.",
+"ses": "Algieba"
+},
+"4c3528f66e9689ef": {
+"kim": "pamuk",
+"metin": "Toprak içti! Ağaçlar ve çiçekler de içti!",
+"ses": "Leda"
+},
+"02074a91763df094": {
+"kim": "pamuk",
+"metin": "Ve mantarlar kocaman olmuş!",
+"ses": "Leda"
+},
+"d2123520beeea359": {
+"kim": "findik",
+"metin": "Hava çok soğuk! Kıyafetlerin İngilizcesini biliyor musun?",
+"ses": "Puck"
+},
+"46f7a3707bbea970": {
+"kim": "anlatici",
+"metin": "Şapka demek. Sen de söyle!",
+"ses": "Algieba"
+},
+"db7b026037e56016": {
+"kim": "anlatici",
+"metin": "Ayakkabı demek. Hadi söyle!",
+"ses": "Algieba"
+},
+"8262a781fa8ec1f6": {
+"kim": "anlatici",
+"metin": "Mont demek. Sen de söyle!",
+"ses": "Algieba"
+},
+"d0fe5055a1ba03ed": {
+"kim": "anlatici",
+"metin": "Harika! Üç yeni kıyafet öğrendin!",
+"ses": "Algieba"
+},
+"cbfe1e349b2e5845": {
+"kim": "anlatici",
+"metin": "Fındık ile Pamuk İngilizce öğreniyor! Ders 27: Kıyafetler.",
+"ses": "Algieba"
 }
 }
