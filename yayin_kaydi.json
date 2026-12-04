@@ -1486,5 +1486,22 @@
   },
   "liste": "eklendi",
   "kapak": "yuklendi"
+ },
+ {
+  "tarih": "2026-12-04T02:53:56+00:00",
+  "bolum": "seri/findik-ile-pamuk/bolumler/b033.json",
+  "profil": "shorts",
+  "durum": "yuklendi",
+  "hat": "masal_shorts",
+  "video_id": "dTqELlcOhrs",
+  "youtube": {
+   "privacyStatus": "private",
+   "uploadStatus": "uploaded",
+   "selfDeclaredMadeForKids": true,
+   "publishAt": "2026-12-05T14:00:00Z"
+  },
+  "yayin_zamani": "2026-12-05T14:00:00+00:00",
+  "baslik": "Cesur Adımlar | Fındık ile Pamuk | Çocuk Çizgi Filmi",
+  "liste": "eklendi"
  }
 ]
