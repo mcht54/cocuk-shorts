@@ -1520,5 +1520,37 @@
   "yayin_zamani": "2026-12-06T09:00:00+00:00",
   "baslik": "İngilizce Günün Zamanları: Morning, Night, Good night | Çocuklar için İngilizce",
   "liste": "eklendi"
+ },
+ {
+  "tarih": "2026-12-04T18:15:50+00:00",
+  "profil": "derleme",
+  "bolum": "derleme",
+  "tur": "ingilizce",
+  "parcalar": [
+   "seri/findik-ile-pamuk/bolumler/e008.json",
+   "seri/findik-ile-pamuk/bolumler/e009.json",
+   "seri/findik-ile-pamuk/bolumler/e010.json",
+   "seri/findik-ile-pamuk/bolumler/e011.json",
+   "seri/findik-ile-pamuk/bolumler/e012.json",
+   "seri/findik-ile-pamuk/bolumler/e013.json",
+   "seri/findik-ile-pamuk/bolumler/e015.json",
+   "seri/findik-ile-pamuk/bolumler/e018.json",
+   "seri/findik-ile-pamuk/bolumler/e019.json",
+   "seri/findik-ile-pamuk/bolumler/e020.json",
+   "seri/findik-ile-pamuk/bolumler/e021.json",
+   "seri/findik-ile-pamuk/bolumler/e022.json",
+   "seri/findik-ile-pamuk/bolumler/e023.json",
+   "seri/findik-ile-pamuk/bolumler/e024.json"
+  ],
+  "durum": "yuklendi",
+  "sure": 635.05,
+  "video_id": "evlNRNABWFY",
+  "youtube": {
+   "privacyStatus": "public",
+   "uploadStatus": "uploaded",
+   "selfDeclaredMadeForKids": true
+  },
+  "liste": "eklendi",
+  "kapak": "yuklendi"
  }
 ]
