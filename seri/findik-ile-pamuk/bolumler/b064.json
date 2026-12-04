@@ -1,0 +1,265 @@
+{
+ "seri_id": "findik-ile-pamuk",
+ "bolum_no": 64,
+ "baslik": "Büyük Taş Macerası",
+ "deger": "azim",
+ "onceki_olaylar": [],
+ "bu_bolumde_degisen": [],
+ "mekan": "dere",
+ "baslangic": {
+  "findik": [
+   -1.3,
+   0.35
+  ],
+  "pamuk": [
+   -1.1,
+   0.15
+  ]
+ },
+ "nesne_yerlesim": {},
+ "ekran_basligi": "Taşa Kim Ulaşacak?",
+ "youtube": {
+  "baslik": "Fındık ile Pamuk | Büyük Taş Macerası | 3D Çocuk Çizgi Filmi",
+  "aciklama": "Derenin kıyısındaki büyük taşa güvenli çimenlik patikadan ulaşmak isteyen Pamuk, ilk denemesinde yorulup dursa da pes etmeyip azim ve dikkatle hedefine ulaşıyor. Bu bölümün değeri: azim.",
+  "etiketler": [
+   "çocuk çizgi filmi",
+   "3D animasyon",
+   "okul öncesi",
+   "masal",
+   "Fındık ile Pamuk",
+   "sincap",
+   "tavşan",
+   "azim"
+  ]
+ },
+ "cekimler": [
+  {
+   "id": "c1",
+   "tip": "orta",
+   "hareket": "hizli_yaklas",
+   "isik": "sabah",
+   "hedef": [
+    "pamuk",
+    "findik"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "metin": "Kıyıdaki büyük taşa giden çimenlik patika biraz uzun ama pes etmeyeceğim!"
+    },
+    {
+     "kim": "findik",
+     "metin": "Hadi Pamuk! Güvenli yoldan dikkatli adımlarla yürüyebilirsin!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "pamuk",
+     "eylem": "yuru",
+     "bas": 0.0,
+     "nereye": [
+      -0.6,
+      0.15
+     ],
+     "son": 0.5
+    },
+    {
+     "kim": "findik",
+     "eylem": "yuru",
+     "bas": 0.1,
+     "nereye": [
+      -0.95,
+      0.35
+     ],
+     "son": 0.55
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "ifade",
+     "bas": 0.55,
+     "tur": "kararli"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "tip": "genis",
+   "hareket": "takip",
+   "isik": "sabah",
+   "hedef": [
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "metin": "Bir, iki, üç... Yavaşça... Ah, adımlarımı şaşırdım ve durmak zorunda kaldım!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "pamuk",
+     "eylem": "yuru",
+     "bas": 0.1,
+     "nereye": [
+      -0.2,
+      0.15
+     ],
+     "son": 0.5
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "ifade",
+     "bas": 0.55,
+     "tur": "uzgun"
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "bak",
+     "bas": 0.6,
+     "yon": 1.0
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "tip": "iki_kisi",
+   "hareket": "yaklas",
+   "isik": "sabah",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Hemen pes etme! Sakin olup adımlarına odaklanarak bir daha dene!"
+    },
+    {
+     "kim": "pamuk",
+     "metin": "Haklısın Fındık! Bu sefer daha dikkatli ve kararlı yürüyeceğim!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "bak",
+     "bas": 0.0,
+     "kime": "pamuk"
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "bak",
+     "bas": 0.2,
+     "kime": "findik"
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "ifade",
+     "bas": 0.55,
+     "tur": "kararli"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "tip": "genis",
+   "hareket": "sars",
+   "isik": "ogle",
+   "hedef": [
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "metin": "Adım adım, sabırla yürüyerek... İşte taşa ulaştım!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "pamuk",
+     "eylem": "yuru",
+     "bas": 0.1,
+     "nereye": [
+      0.7,
+      0.15
+     ],
+     "son": 0.6
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "ifade",
+     "bas": 0.65,
+     "tur": "mutlu"
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "zipla",
+     "bas": 0.7,
+     "kez": 2,
+     "son": 1.0
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "tip": "iki_kisi",
+   "hareket": "donus",
+   "isik": "ogle",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Harikasın Pamuk! Azmin ve dikkatinle büyük taşa güvenle ulaştın!"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Azimle ve dikkatle çalışanlar, karşılaştıkları her engeli aşar."
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "yuru",
+     "bas": 0.0,
+     "nereye": [
+      0.1,
+      0.3
+     ],
+     "son": 0.4
+    },
+    {
+     "kim": "findik",
+     "eylem": "yuru",
+     "bas": 0.45,
+     "nereye": [
+      0.55,
+      0.25
+     ],
+     "son": 0.8
+    },
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.8,
+     "tur": "mutlu"
+    },
+    {
+     "kim": "findik",
+     "eylem": "el_salla",
+     "bas": 0.85,
+     "son": 1.0
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "el_salla",
+     "bas": 0.85,
+     "son": 1.0
+    }
+   ]
+  }
+ ],
+ "muzik": "macera"
+}
