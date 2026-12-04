@@ -1,5 +1,5 @@
 {
- "tarih": "2026-11-30T21:39:35+00:00",
+ "tarih": "2026-12-04T06:53:50+00:00",
  "videolar": [
   {
    "video_id": "cF-kTHsODOU",
@@ -14,7 +14,7 @@
    "profil": "shorts",
    "ad": "Benimle Oynar mısın?",
    "yayin": "2026-11-20",
-   "izlenme": 251,
+   "izlenme": 274,
    "durum": "public"
   },
   {
@@ -30,7 +30,7 @@
    "profil": "derleme",
    "ad": "derleme (karisik)",
    "yayin": "2026-11-25",
-   "izlenme": 199,
+   "izlenme": 200,
    "durum": "public"
   },
   {
@@ -46,7 +46,7 @@
    "profil": "derleme",
    "ad": "derleme (karisik)",
    "yayin": "2026-11-11",
-   "izlenme": 149,
+   "izlenme": 150,
    "durum": "public"
   },
   {
@@ -62,7 +62,7 @@
    "profil": "shorts",
    "ad": "Birlikte Daha Kolay",
    "yayin": "2026-11-11",
-   "izlenme": 130,
+   "izlenme": 132,
    "durum": "public"
   },
   {
@@ -86,7 +86,7 @@
    "profil": "derleme",
    "ad": "derleme (ingilizce)",
    "yayin": "2026-11-20",
-   "izlenme": 42,
+   "izlenme": 43,
    "durum": "public"
   },
   {
@@ -106,18 +106,18 @@
    "durum": "public"
   },
   {
-   "video_id": "P-NiVDcn5C8",
-   "profil": "shorts",
-   "ad": "Top Takımı",
-   "yayin": "2026-11-09",
-   "izlenme": 25,
-   "durum": "public"
-  },
-  {
    "video_id": "P92JVT1yQBw",
    "profil": "shorts",
    "ad": "Hazine Avı 3: Kristal Mağara",
    "yayin": "2026-11-02",
+   "izlenme": 24,
+   "durum": "public"
+  },
+  {
+   "video_id": "P-NiVDcn5C8",
+   "profil": "shorts",
+   "ad": "Top Takımı",
+   "yayin": "2026-11-09",
    "izlenme": 24,
    "durum": "public"
   },
@@ -143,6 +143,14 @@
    "ad": "Sayılar: One, Two, Three",
    "yayin": "2026-11-14",
    "izlenme": 14,
+   "durum": "public"
+  },
+  {
+   "video_id": "X5Ez4yQtEOk",
+   "profil": "shorts",
+   "ad": "Hazine Avı 4: Hazine Sandığı",
+   "yayin": "2026-11-03",
+   "izlenme": 13,
    "durum": "public"
   },
   {
@@ -186,19 +194,11 @@
    "durum": "public"
   },
   {
-   "video_id": "X5Ez4yQtEOk",
-   "profil": "shorts",
-   "ad": "Hazine Avı 4: Hazine Sandığı",
-   "yayin": "2026-11-03",
-   "izlenme": 10,
-   "durum": "public"
-  },
-  {
    "video_id": "Xyo37ptUYJ8",
    "profil": "shorts",
    "ad": "Renkler: Blue, Yellow, Green",
    "yayin": "2026-11-23",
-   "izlenme": 10,
+   "izlenme": 11,
    "durum": "public"
   },
   {
@@ -222,7 +222,15 @@
    "profil": "shorts",
    "ad": "Hareketler: Jump, Run, Walk",
    "yayin": "2026-11-13",
-   "izlenme": 6,
+   "izlenme": 7,
+   "durum": "public"
+  },
+  {
+   "video_id": "6Wq6eO4TnHs",
+   "profil": "derleme",
+   "ad": "derleme (haftalik)",
+   "yayin": "2026-11-22",
+   "izlenme": 7,
    "durum": "public"
   },
   {
@@ -230,6 +238,14 @@
    "profil": "shorts",
    "ad": "Zıt Kelimeler: Big, Small, Up",
    "yayin": "2026-11-21",
+   "izlenme": 6,
+   "durum": "public"
+  },
+  {
+   "video_id": "1-3DFJUbQEo",
+   "profil": "shorts",
+   "ad": "Meyveler: Apple, Banana, Strawberry",
+   "yayin": "2026-11-22",
    "izlenme": 6,
    "durum": "public"
   },
@@ -258,18 +274,10 @@
    "durum": "public"
   },
   {
-   "video_id": "1-3DFJUbQEo",
+   "video_id": "5SRphZwvN_I",
    "profil": "shorts",
-   "ad": "Meyveler: Apple, Banana, Strawberry",
-   "yayin": "2026-11-22",
-   "izlenme": 5,
-   "durum": "public"
-  },
-  {
-   "video_id": "6Wq6eO4TnHs",
-   "profil": "derleme",
-   "ad": "derleme (haftalik)",
-   "yayin": "2026-11-22",
+   "ad": "Dinlemeyi Bilmek",
+   "yayin": "2026-11-26",
    "izlenme": 5,
    "durum": "public"
   },
@@ -282,10 +290,10 @@
    "durum": "public"
   },
   {
-   "video_id": "5SRphZwvN_I",
-   "profil": "shorts",
-   "ad": "Dinlemeyi Bilmek",
-   "yayin": "2026-11-26",
+   "video_id": "lAgX6AY3Vcc",
+   "profil": "derleme",
+   "ad": "derleme (ingilizce)",
+   "yayin": "2026-11-27",
    "izlenme": 4,
    "durum": "public"
   },
@@ -294,14 +302,6 @@
    "profil": "shorts",
    "ad": "Sayılar: Four, Five, Six",
    "yayin": "2026-11-19",
-   "izlenme": 3,
-   "durum": "public"
-  },
-  {
-   "video_id": "Gc4-RnaVaFQ",
-   "profil": "shorts",
-   "ad": "Şekiller: Circle, Square, Triangle",
-   "yayin": "2026-11-28",
    "izlenme": 3,
    "durum": "public"
   },
@@ -338,10 +338,34 @@
    "durum": "public"
   },
   {
-   "video_id": "lAgX6AY3Vcc",
-   "profil": "derleme",
-   "ad": "derleme (ingilizce)",
-   "yayin": "2026-11-27",
+   "video_id": "Gc4-RnaVaFQ",
+   "profil": "shorts",
+   "ad": "Şekiller: Circle, Square, Triangle",
+   "yayin": "2026-11-28",
+   "izlenme": 2,
+   "durum": "public"
+  },
+  {
+   "video_id": "vhfpMqcp18U",
+   "profil": "shorts",
+   "ad": "Nazik Sözler: Please, Sorry, You're welcome",
+   "yayin": "2026-11-29",
+   "izlenme": 2,
+   "durum": "public"
+  },
+  {
+   "video_id": "lWM_VoM4Zsw",
+   "profil": "shorts",
+   "ad": "Yardım İstemek",
+   "yayin": "2026-11-29",
+   "izlenme": 2,
+   "durum": "public"
+  },
+  {
+   "video_id": "MHMqBWUnA4Y",
+   "profil": "shorts",
+   "ad": "Sakin Ol Fındık",
+   "yayin": "2026-12-02",
    "izlenme": 2,
    "durum": "public"
   },
@@ -402,18 +426,10 @@
    "durum": "public"
   },
   {
-   "video_id": "vhfpMqcp18U",
+   "video_id": "Cy6i-dUwHV4",
    "profil": "shorts",
-   "ad": "Nazik Sözler: Please, Sorry, You're welcome",
-   "yayin": "2026-11-29",
-   "izlenme": 1,
-   "durum": "public"
-  },
-  {
-   "video_id": "lWM_VoM4Zsw",
-   "profil": "shorts",
-   "ad": "Yardım İstemek",
-   "yayin": "2026-11-29",
+   "ad": "Vücudumuz: Hands, Eyes, Feet",
+   "yayin": "2026-12-03",
    "izlenme": 1,
    "durum": "public"
   },
@@ -511,7 +527,7 @@
    "ad": "Yiyecekler: Bread, Milk, Cake",
    "yayin": "2026-12-01",
    "izlenme": 0,
-   "durum": "private (2026-12-01T09:00)"
+   "durum": "public"
   },
   {
    "video_id": "gTomjJYAff0",
@@ -519,7 +535,7 @@
    "ad": "Sürpriz Hediye",
    "yayin": "2026-12-01",
    "izlenme": 0,
-   "durum": "private (2026-12-01T14:00)"
+   "durum": "public"
   },
   {
    "video_id": "6--vZUKVAg4",
@@ -527,23 +543,7 @@
    "ad": "Zıt Kelimeler: Fast, Slow, Down",
    "yayin": "2026-12-02",
    "izlenme": 0,
-   "durum": "private (2026-12-02T09:00)"
-  },
-  {
-   "video_id": "MHMqBWUnA4Y",
-   "profil": "shorts",
-   "ad": "Sakin Ol Fındık",
-   "yayin": "2026-12-02",
-   "izlenme": 0,
-   "durum": "private (2026-12-02T14:00)"
-  },
-  {
-   "video_id": "Cy6i-dUwHV4",
-   "profil": "shorts",
-   "ad": "Vücudumuz: Hands, Eyes, Feet",
-   "yayin": "2026-12-03",
-   "izlenme": 0,
-   "durum": "private (2026-12-03T09:00)"
+   "durum": "public"
   },
   {
    "video_id": "Md9daIRZIco",
@@ -551,7 +551,7 @@
    "ad": "Akşam Oldu",
    "yayin": "2026-12-03",
    "izlenme": 0,
-   "durum": "private (2026-12-03T14:00)"
+   "durum": "public"
   },
   {
    "video_id": "Uuun-LqloC8",
@@ -560,6 +560,38 @@
    "yayin": "2026-12-04",
    "izlenme": 0,
    "durum": "private (2026-12-04T09:00)"
+  },
+  {
+   "video_id": "dx77l7M03gA",
+   "profil": "shorts",
+   "ad": "Kocaman ve Minicik",
+   "yayin": "2026-12-04",
+   "izlenme": 0,
+   "durum": "private (2026-12-04T14:00)"
+  },
+  {
+   "video_id": "LyHwO7lxQcQ",
+   "profil": "shorts",
+   "ad": "Yönler: Left, Right, Here",
+   "yayin": "2026-12-05",
+   "izlenme": 0,
+   "durum": "private (2026-12-05T09:00)"
+  },
+  {
+   "video_id": "IH2cYVMi3vU",
+   "profil": "derleme",
+   "ad": "derleme (haftalik)",
+   "yayin": "2026-12-03",
+   "izlenme": 0,
+   "durum": "public"
+  },
+  {
+   "video_id": "dTqELlcOhrs",
+   "profil": "shorts",
+   "ad": "Cesur Adımlar",
+   "yayin": "2026-12-05",
+   "izlenme": 0,
+   "durum": "private (2026-12-05T14:00)"
   }
  ]
 }
