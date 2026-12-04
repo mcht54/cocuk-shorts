@@ -1503,5 +1503,22 @@
   "yayin_zamani": "2026-12-05T14:00:00+00:00",
   "baslik": "Cesur Adımlar | Fındık ile Pamuk | Çocuk Çizgi Filmi",
   "liste": "eklendi"
+ },
+ {
+  "tarih": "2026-12-04T14:27:38+00:00",
+  "bolum": "seri/findik-ile-pamuk/bolumler/e026.json",
+  "profil": "shorts",
+  "durum": "yuklendi",
+  "hat": "ingilizce_shorts",
+  "video_id": "mJQPRnzbe88",
+  "youtube": {
+   "privacyStatus": "private",
+   "uploadStatus": "uploaded",
+   "selfDeclaredMadeForKids": true,
+   "publishAt": "2026-12-06T09:00:00Z"
+  },
+  "yayin_zamani": "2026-12-06T09:00:00+00:00",
+  "baslik": "İngilizce Günün Zamanları: Morning, Night, Good night | Çocuklar için İngilizce",
+  "liste": "eklendi"
  }
 ]
