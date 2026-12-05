@@ -1586,5 +1586,22 @@
   "yayin_zamani": "2026-12-07T09:00:00+00:00",
   "baslik": "İngilizce Kıyafetler: Hat, Shoes, Coat | Çocuklar için İngilizce",
   "liste": "eklendi"
+ },
+ {
+  "tarih": "2026-12-05T18:20:19+00:00",
+  "bolum": "seri/findik-ile-pamuk/bolumler/b035.json",
+  "profil": "shorts",
+  "durum": "yuklendi",
+  "hat": "masal_shorts",
+  "video_id": "vmettk_fZSY",
+  "youtube": {
+   "privacyStatus": "private",
+   "uploadStatus": "uploaded",
+   "selfDeclaredMadeForKids": true,
+   "publishAt": "2026-12-07T14:00:00Z"
+  },
+  "yayin_zamani": "2026-12-07T14:00:00+00:00",
+  "baslik": "Paylaşınca Çoğalır | Fındık ile Pamuk | Çocuk Çizgi Filmi",
+  "liste": "eklendi"
  }
 ]
