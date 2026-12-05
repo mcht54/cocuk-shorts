@@ -1,0 +1,285 @@
+{
+ "seri_id": "findik-ile-pamuk",
+ "bolum_no": 47,
+ "tur": "ingilizce",
+ "baslik": "Hava Durumu: Sun, Rain, Cloud (2. Tekrar)",
+ "deger": "İngilizce öğrenmek",
+ "konu": "Hava Durumu",
+ "konu_en": "Weather",
+ "konu_kodu": "hava",
+ "kelimeler": [
+  {
+   "en": "sun",
+   "tr": "güneş"
+  },
+  {
+   "en": "rain",
+   "tr": "yağmur"
+  },
+  {
+   "en": "cloud",
+   "tr": "bulut"
+  }
+ ],
+ "giris_metni": "Fındık ile Pamuk İngilizce öğreniyor! Ders 47: Hava Durumu.",
+ "onceki_olaylar": [],
+ "bu_bolumde_degisen": [],
+ "mekan": "orman",
+ "baslangic": {
+  "findik": [
+   -0.6,
+   0.2
+  ],
+  "pamuk": [
+   0.6,
+   0.2
+  ]
+ },
+ "nesne_yerlesim": {},
+ "ekran_basligi": "Gökyüzü Oyunu!",
+ "youtube": {
+  "aciklama": "Çocuklar bu eğlenceli videoda güneş, yağmur ve bulut kelimelerinin İngilizcesini Fındık ve Pamuk ile neşeyle öğreniyor."
+ },
+ "cekimler": [
+  {
+   "tip": "iki_kisi",
+   "hareket": "hizli_yaklas",
+   "isik": "sabah",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Kafanı kaldırıp gökyüzüne bak, İngilizce oyunumuz başlıyor!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.0,
+     "tur": "kararli"
+    },
+    {
+     "kim": "findik",
+     "eylem": "bak",
+     "bas": 0.2,
+     "yon": 0.0
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "bak",
+     "bas": 0.25,
+     "yon": 0.0
+    },
+    {
+     "kim": "findik",
+     "eylem": "zipla",
+     "bas": 0.6,
+     "kez": 1,
+     "son": 0.95
+    }
+   ],
+   "id": "c1"
+  },
+  {
+   "tip": "orta",
+   "hareket": "yaklas",
+   "isik": "ogle",
+   "hedef": [
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "metin": "Sun!",
+     "dil": "en",
+     "anlam": "güneş"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Güneş demek. Sen de söyle!"
+    },
+    {
+     "kim": "pamuk",
+     "metin": "Sun, sun!",
+     "dil": "en",
+     "bekle": 1.5
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "pamuk",
+     "eylem": "ifade",
+     "bas": 0.0,
+     "tur": "mutlu"
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "bak",
+     "bas": 0.1,
+     "yon": 0.5
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "zipla",
+     "bas": 0.6,
+     "kez": 2,
+     "son": 0.95
+    }
+   ],
+   "id": "c2"
+  },
+  {
+   "tip": "orta",
+   "hareket": "sabit",
+   "isik": "sabah",
+   "hedef": [
+    "findik"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Rain!",
+     "dil": "en",
+     "anlam": "yağmur"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Yağmur demek. Hadi söyle!"
+    },
+    {
+     "kim": "findik",
+     "metin": "Rain, rain!",
+     "dil": "en",
+     "bekle": 1.5
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.0,
+     "tur": "saskin"
+    },
+    {
+     "kim": "findik",
+     "eylem": "bak",
+     "bas": 0.1,
+     "yon": 0.0
+    },
+    {
+     "kim": "findik",
+     "eylem": "yuru",
+     "bas": 0.55,
+     "nereye": [
+      -0.2,
+      0.25
+     ],
+     "son": 0.95
+    }
+   ],
+   "id": "c3"
+  },
+  {
+   "tip": "orta",
+   "hareket": "kaydir",
+   "isik": "sabah",
+   "hedef": [
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "metin": "Cloud!",
+     "dil": "en",
+     "anlam": "bulut"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bulut demek. Sen de söyle!"
+    },
+    {
+     "kim": "pamuk",
+     "metin": "Cloud, cloud!",
+     "dil": "en",
+     "bekle": 1.5
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "pamuk",
+     "eylem": "bak",
+     "bas": 0.05,
+     "yon": -0.4
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "ifade",
+     "bas": 0.2,
+     "tur": "mutlu"
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "zipla",
+     "bas": 0.6,
+     "kez": 1,
+     "son": 0.95
+    }
+   ],
+   "id": "c4"
+  },
+  {
+   "tip": "iki_kisi",
+   "hareket": "uzaklas",
+   "isik": "ogle",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Sun! Rain! Cloud!",
+     "dil": "en"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Harika! Gökyüzünü İngilizce anlattın!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "zipla",
+     "bas": 0.05,
+     "kez": 2,
+     "son": 0.4
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "zipla",
+     "bas": 0.1,
+     "kez": 2,
+     "son": 0.45
+    },
+    {
+     "kim": "findik",
+     "eylem": "el_salla",
+     "bas": 0.55,
+     "son": 1.0
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "el_salla",
+     "bas": 0.58,
+     "son": 1.0
+    }
+   ],
+   "id": "c5"
+  }
+ ],
+ "muzik": "macera"
+}
