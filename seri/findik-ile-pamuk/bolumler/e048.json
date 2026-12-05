@@ -1,0 +1,298 @@
+{
+ "seri_id": "findik-ile-pamuk",
+ "bolum_no": 48,
+ "tur": "ingilizce",
+ "baslik": "Şekiller: Circle, Square, Triangle (2. Tekrar)",
+ "deger": "İngilizce öğrenmek",
+ "konu": "Şekiller",
+ "konu_en": "Shapes",
+ "konu_kodu": "sekiller",
+ "kelimeler": [
+  {
+   "en": "circle",
+   "tr": "daire"
+  },
+  {
+   "en": "square",
+   "tr": "kare"
+  },
+  {
+   "en": "triangle",
+   "tr": "üçgen"
+  }
+ ],
+ "giris_metni": "Fındık ile Pamuk İngilizce öğreniyor! Ders 48: Şekiller.",
+ "onceki_olaylar": [],
+ "bu_bolumde_degisen": [],
+ "mekan": "oda",
+ "baslangic": {
+  "findik": [
+   -0.6,
+   0.2
+  ],
+  "pamuk": [
+   0.6,
+   0.2
+  ]
+ },
+ "nesne_yerlesim": {
+  "top": [
+   -0.3,
+   0.1,
+   0.0
+  ],
+  "sandik": [
+   0.0,
+   0.4,
+   0.0
+  ],
+  "harita": [
+   0.4,
+   0.15,
+   0.0
+  ]
+ },
+ "ekran_basligi": "Şekil Bulmaca Başlıyor!",
+ "youtube": {
+  "aciklama": "Fındık ile Pamuk eğlenceli oda oyununda circle (daire), square (kare) ve triangle (üçgen) şekillerini İngilizce öğreniyor."
+ },
+ "cekimler": [
+  {
+   "id": "c1",
+   "tip": "iki_kisi",
+   "hareket": "hizli_yaklas",
+   "isik": "ic_mekan",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Yerdeki gizli şekilleri İngilizce bulmaya hazır mısın?"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.0,
+     "tur": "kararli"
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "ifade",
+     "bas": 0.1,
+     "tur": "mutlu"
+    },
+    {
+     "kim": "findik",
+     "eylem": "zipla",
+     "bas": 0.3,
+     "kez": 1,
+     "son": 0.7
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "tip": "orta",
+   "hareket": "yaklas",
+   "isik": "ic_mekan",
+   "hedef": [
+    "findik"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Circle!",
+     "dil": "en",
+     "anlam": "daire"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Daire demek. Sen de söyle!"
+    },
+    {
+     "kim": "findik",
+     "metin": "Circle, circle!",
+     "dil": "en",
+     "bekle": 1.5
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "tut",
+     "bas": 0.0,
+     "nesne": "top",
+     "son": 0.2
+    },
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.2,
+     "tur": "mutlu"
+    },
+    {
+     "kim": "findik",
+     "eylem": "zipla",
+     "bas": 0.6,
+     "kez": 1,
+     "son": 0.9
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "tip": "orta",
+   "hareket": "yaklas",
+   "isik": "ic_mekan",
+   "hedef": [
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "metin": "Square!",
+     "dil": "en",
+     "anlam": "kare"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Kare demek. Hadi söyle!"
+    },
+    {
+     "kim": "pamuk",
+     "metin": "Square, square!",
+     "dil": "en",
+     "bekle": 1.5
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "pamuk",
+     "eylem": "yuru",
+     "bas": 0.0,
+     "nereye": [
+      0.25,
+      0.35
+     ],
+     "son": 0.25
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "bak",
+     "bas": 0.3,
+     "yon": -0.3
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "zipla",
+     "bas": 0.65,
+     "kez": 1,
+     "son": 0.95
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "tip": "orta",
+   "hareket": "kaydir",
+   "isik": "ic_mekan",
+   "hedef": [
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "metin": "Triangle!",
+     "dil": "en",
+     "anlam": "üçgen"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Üçgen demek. Sen de söyle!"
+    },
+    {
+     "kim": "pamuk",
+     "metin": "Triangle, triangle!",
+     "dil": "en",
+     "bekle": 1.5
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "pamuk",
+     "eylem": "tut",
+     "bas": 0.0,
+     "nesne": "harita",
+     "son": 0.2
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "ifade",
+     "bas": 0.25,
+     "tur": "mutlu"
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "zipla",
+     "bas": 0.6,
+     "kez": 1,
+     "son": 0.9
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "tip": "iki_kisi",
+   "hareket": "uzaklas",
+   "isik": "ic_mekan",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Circle! Square! Triangle!",
+     "dil": "en"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Harika! Üç yeni şekli İngilizce öğrendin!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "zipla",
+     "bas": 0.05,
+     "kez": 2,
+     "son": 0.4
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "zipla",
+     "bas": 0.1,
+     "kez": 2,
+     "son": 0.45
+    },
+    {
+     "kim": "findik",
+     "eylem": "el_salla",
+     "bas": 0.55,
+     "son": 1.0
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "el_salla",
+     "bas": 0.57,
+     "son": 1.0
+    }
+   ]
+  }
+ ],
+ "muzik": "normal"
+}
