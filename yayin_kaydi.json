@@ -1603,5 +1603,22 @@
   "yayin_zamani": "2026-12-07T14:00:00+00:00",
   "baslik": "Paylaşınca Çoğalır | Fındık ile Pamuk | Çocuk Çizgi Filmi",
   "liste": "eklendi"
+ },
+ {
+  "tarih": "2026-12-06T02:43:29+00:00",
+  "bolum": "seri/findik-ile-pamuk/bolumler/e028.json",
+  "profil": "shorts",
+  "durum": "yuklendi",
+  "hat": "ingilizce_shorts",
+  "video_id": "P2drEwtSSok",
+  "youtube": {
+   "privacyStatus": "private",
+   "uploadStatus": "uploaded",
+   "selfDeclaredMadeForKids": true,
+   "publishAt": "2026-12-08T09:00:00Z"
+  },
+  "yayin_zamani": "2026-12-08T09:00:00+00:00",
+  "baslik": "İngilizce Renkler: Pink, Brown, Black | Çocuklar için İngilizce",
+  "liste": "eklendi"
  }
 ]
