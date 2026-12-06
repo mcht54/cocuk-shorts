@@ -1620,5 +1620,14 @@
   "yayin_zamani": "2026-12-08T09:00:00+00:00",
   "baslik": "İngilizce Renkler: Pink, Brown, Black | Çocuklar için İngilizce",
   "liste": "eklendi"
+ },
+ {
+  "tarih": "2026-12-06T14:52:41+00:00",
+  "bolum": "seri/findik-ile-pamuk/bolumler/b036.json",
+  "profil": "shorts",
+  "durum": "kalite_kaldi",
+  "hatalar": [
+   "konuşmada 7.62 sn altyazısız"
+  ]
  }
 ]
