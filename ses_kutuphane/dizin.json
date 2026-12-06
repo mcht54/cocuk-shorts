@@ -833,5 +833,50 @@
 "kim": "anlatici",
 "metin": "Fındık ile Pamuk İngilizce öğreniyor! Ders 28: Renkler.",
 "ses": "Algieba"
+},
+"abecbda33bf5facd": {
+"kim": "anlatici",
+"metin": "Gece olmuştu. Orman sessizdi.",
+"ses": "Algieba"
+},
+"58c47b1eb88ec1c2": {
+"kim": "findik",
+"metin": "Pamuk, güneş nereye gitti?",
+"ses": "Puck"
+},
+"87c60a0b77bd3070": {
+"kim": "findik",
+"metin": "Gündüz oynarız, gece uyuruz, değil mi?",
+"ses": "Puck"
+},
+"6e698b6c16a33e50": {
+"kim": "anlatici",
+"metin": "Gündüz güneş, gece dinlenme vakti. Tatlı rüyalar!",
+"ses": "Algieba"
+},
+"3f315e03a67edaa8": {
+"kim": "anlatici",
+"metin": "Fındık ile Pamuk! Bölüm 37: Gece Gökyüzü.",
+"ses": "Algieba"
+},
+"80d6bbd607773440": {
+"kim": "pamuk",
+"metin": "Güneş dinlenmeye gitti. Sabah yine gelecek!",
+"ses": "Leda"
+},
+"39955d56b2902116": {
+"kim": "pamuk",
+"metin": "Evet! Gece de biz dinleniriz.",
+"ses": "Leda"
+},
+"5e562fd8661d557f": {
+"kim": "findik",
+"metin": "Pamuk'un sıcak evindeyiz! İngilizce ev eşyalarını öğrenelim mi?",
+"ses": "Puck"
+},
+"9a0a141823c94c75": {
+"kim": "anlatici",
+"metin": "Ev demek. Sen de söyle!",
+"ses": "Algieba"
 }
 }
