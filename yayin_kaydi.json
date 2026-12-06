@@ -1629,5 +1629,26 @@
   "hatalar": [
    "konuşmada 7.62 sn altyazısız"
   ]
+ },
+ {
+  "tarih": "2026-12-06T17:01:59+00:00",
+  "profil": "derleme",
+  "bolum": "derleme",
+  "tur": "haftalik",
+  "parcalar": [
+   "seri/findik-ile-pamuk/bolumler/b032.json",
+   "seri/findik-ile-pamuk/bolumler/b033.json",
+   "seri/findik-ile-pamuk/bolumler/b034.json"
+  ],
+  "durum": "yuklendi",
+  "sure": 94.38,
+  "video_id": "nbIRiorIwIA",
+  "youtube": {
+   "privacyStatus": "public",
+   "uploadStatus": "uploaded",
+   "selfDeclaredMadeForKids": true
+  },
+  "liste": "eklendi",
+  "kapak": "yuklendi"
  }
 ]
