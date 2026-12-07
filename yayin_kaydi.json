@@ -1659,5 +1659,22 @@
   "hatalar": [
    "konuşmada 7.62 sn altyazısız"
   ]
+ },
+ {
+  "tarih": "2026-12-07T10:08:13+00:00",
+  "bolum": "seri/findik-ile-pamuk/bolumler/b037.json",
+  "profil": "shorts",
+  "durum": "yuklendi",
+  "hat": "masal_shorts",
+  "video_id": "BoXLpKHZDrU",
+  "youtube": {
+   "privacyStatus": "private",
+   "uploadStatus": "uploaded",
+   "selfDeclaredMadeForKids": true,
+   "publishAt": "2026-12-08T14:00:00Z"
+  },
+  "yayin_zamani": "2026-12-08T14:00:00+00:00",
+  "baslik": "Gece Gökyüzü | Fındık ile Pamuk | Çocuk Çizgi Filmi",
+  "liste": "eklendi"
  }
 ]
