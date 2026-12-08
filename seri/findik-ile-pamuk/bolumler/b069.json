@@ -1,0 +1,272 @@
+{
+ "seri_id": "findik-ile-pamuk",
+ "bolum_no": 69,
+ "baslik": "Gizli Elma Bulmacası",
+ "deger": "teşekkür etmek",
+ "onceki_olaylar": [],
+ "bu_bolumde_degisen": [],
+ "mekan": "bahce",
+ "baslangic": {
+  "findik": [
+   -1.2,
+   0.2
+  ],
+  "pamuk": [
+   -0.6,
+   0.4
+  ]
+ },
+ "nesne_yerlesim": {
+  "elma": [
+   0.8,
+   0.15,
+   0.0
+  ]
+ },
+ "ekran_basligi": "Gizli Elmayı Kim Bulacak?",
+ "youtube": {
+  "baslik": "Fındık ile Pamuk | Gizli Elma Bulmacası | 3D Çocuk Çizgi Filmi",
+  "aciklama": "Bahçedeki eğlenceli bulmaca oyununda arkadaşından yardım alan Fındık, içten bir teşekkürün önemini keşfediyor. Bu bölümün değeri: teşekkür etmek.",
+  "etiketler": [
+   "çocuk çizgi filmi",
+   "3D animasyon",
+   "okul öncesi",
+   "masal",
+   "Fındık ile Pamuk",
+   "sincap",
+   "tavşan",
+   "teşekkür etmek"
+  ]
+ },
+ "cekimler": [
+  {
+   "id": "c1",
+   "tip": "iki_kisi",
+   "hareket": "hizli_yaklas",
+   "isik": "sabah",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Bahçedeki eğlenceli elma bulmacası şimdi başlıyor!"
+    },
+    {
+     "kim": "pamuk",
+     "metin": "İlk ipucu ayçiçeklerinin yanındaydı, değil mi?"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "zipla",
+     "bas": 0.0,
+     "kez": 2,
+     "son": 0.4
+    },
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.0,
+     "tur": "mutlu"
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "bak",
+     "bas": 0.3,
+     "kime": "findik"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "tip": "genis",
+   "hareket": "takip",
+   "isik": "sabah",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Evet! Çitlerin yanına doğru bakalım!"
+    },
+    {
+     "kim": "pamuk",
+     "metin": "Bak, kırmızı elma tam orada parlıyor!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "kos",
+     "bas": 0.0,
+     "nereye": [
+      0.3,
+      0.2
+     ],
+     "son": 0.6
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "yuru",
+     "bas": 0.1,
+     "nereye": [
+      -0.1,
+      0.4
+     ],
+     "son": 0.7
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "ifade",
+     "bas": 0.75,
+     "tur": "mutlu"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "tip": "orta",
+   "hareket": "kaydir",
+   "isik": "ogle",
+   "hedef": [
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "metin": "İşte yakaladım! Bulmacayı birlikte çözdük!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "pamuk",
+     "eylem": "yuru",
+     "bas": 0.0,
+     "nereye": [
+      0.65,
+      0.25
+     ],
+     "son": 0.45
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "tut",
+     "bas": 0.5,
+     "nesne": "elma"
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "zipla",
+     "bas": 0.65,
+     "kez": 1,
+     "son": 0.95
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "tip": "iki_kisi",
+   "hareket": "yaklas",
+   "isik": "ogle",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "metin": "Al Fındık, bu senin için!"
+    },
+    {
+     "kim": "findik",
+     "metin": "Yardımın için çok teşekkür ederim Pamuk!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "pamuk",
+     "eylem": "bak",
+     "bas": 0.0,
+     "kime": "findik"
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "ver",
+     "bas": 0.1,
+     "nesne": "elma",
+     "kime": "findik"
+    },
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.4,
+     "tur": "mutlu"
+    },
+    {
+     "kim": "findik",
+     "eylem": "bak",
+     "bas": 0.4,
+     "kime": "pamuk"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "tip": "iki_kisi",
+   "hareket": "donus",
+   "isik": "ogle",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "metin": "Rica ederim Fındık, yardımlaşmak çok güzel!"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bir teşekkür, küçük kalpleri sıcacık bir sevgiyle doldurur."
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "pamuk",
+     "eylem": "ifade",
+     "bas": 0.0,
+     "tur": "mutlu"
+    },
+    {
+     "kim": "findik",
+     "eylem": "bak",
+     "bas": 0.45,
+     "yon": 0.0
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "bak",
+     "bas": 0.45,
+     "yon": 0.0
+    },
+    {
+     "kim": "findik",
+     "eylem": "el_salla",
+     "bas": 0.5,
+     "son": 1.0
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "el_salla",
+     "bas": 0.52,
+     "son": 1.0
+    }
+   ]
+  }
+ ],
+ "muzik": "macera"
+}
