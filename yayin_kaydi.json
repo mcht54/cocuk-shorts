@@ -1676,5 +1676,22 @@
   "yayin_zamani": "2026-12-08T14:00:00+00:00",
   "baslik": "Gece Gökyüzü | Fındık ile Pamuk | Çocuk Çizgi Filmi",
   "liste": "eklendi"
+ },
+ {
+  "tarih": "2026-12-08T03:29:44+00:00",
+  "bolum": "seri/findik-ile-pamuk/bolumler/e029.json",
+  "profil": "shorts",
+  "durum": "yuklendi",
+  "hat": "ingilizce_shorts",
+  "video_id": "tLscmUEi56w",
+  "youtube": {
+   "privacyStatus": "private",
+   "uploadStatus": "uploaded",
+   "selfDeclaredMadeForKids": true,
+   "publishAt": "2026-12-09T09:00:00Z"
+  },
+  "yayin_zamani": "2026-12-09T09:00:00+00:00",
+  "baslik": "İngilizce Evimiz: House, Door, Bed | Çocuklar için İngilizce",
+  "liste": "eklendi"
  }
 ]
