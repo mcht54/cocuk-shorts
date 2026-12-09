@@ -1736,5 +1736,40 @@
   "hatalar": [
    "konuşmada 2.83 sn altyazısız"
   ]
+ },
+ {
+  "tarih": "2026-12-09T23:58:09+00:00",
+  "profil": "derleme",
+  "bolum": "derleme",
+  "tur": "karisik",
+  "parcalar": [
+   "seri/findik-ile-pamuk/bolumler/b010.json",
+   "seri/findik-ile-pamuk/bolumler/b018.json",
+   "seri/findik-ile-pamuk/bolumler/b019.json",
+   "seri/findik-ile-pamuk/bolumler/b020.json",
+   "seri/findik-ile-pamuk/bolumler/b021.json",
+   "seri/findik-ile-pamuk/bolumler/b023.json",
+   "seri/findik-ile-pamuk/bolumler/b024.json",
+   "seri/findik-ile-pamuk/bolumler/b025.json",
+   "seri/findik-ile-pamuk/bolumler/b026.json",
+   "seri/findik-ile-pamuk/bolumler/b027.json",
+   "seri/findik-ile-pamuk/bolumler/b028.json",
+   "seri/findik-ile-pamuk/bolumler/b029.json",
+   "seri/findik-ile-pamuk/bolumler/b032.json",
+   "seri/findik-ile-pamuk/bolumler/b033.json",
+   "seri/findik-ile-pamuk/bolumler/b034.json",
+   "seri/findik-ile-pamuk/bolumler/b035.json",
+   "seri/findik-ile-pamuk/bolumler/b038.json"
+  ],
+  "durum": "yuklendi",
+  "sure": 563.46,
+  "video_id": "oRaNoArOkwk",
+  "youtube": {
+   "privacyStatus": "public",
+   "uploadStatus": "uploaded",
+   "selfDeclaredMadeForKids": true
+  },
+  "liste": "eklendi",
+  "kapak": "yuklendi"
  }
 ]
