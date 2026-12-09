@@ -1727,5 +1727,14 @@
   "yayin_zamani": "2026-12-10T09:00:00+00:00",
   "baslik": "İngilizce Soru Kelimeleri: What, Where, Who | Çocuklar için İngilizce",
   "liste": "eklendi"
+ },
+ {
+  "tarih": "2026-12-09T19:24:00+00:00",
+  "bolum": "seri/findik-ile-pamuk/bolumler/b039.json",
+  "profil": "shorts",
+  "durum": "kalite_kaldi",
+  "hatalar": [
+   "konuşmada 2.83 sn altyazısız"
+  ]
  }
 ]
