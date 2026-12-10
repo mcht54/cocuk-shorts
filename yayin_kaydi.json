@@ -1771,5 +1771,14 @@
   },
   "liste": "eklendi",
   "kapak": "yuklendi"
+ },
+ {
+  "tarih": "2026-12-10T10:05:18+00:00",
+  "bolum": "seri/findik-ile-pamuk/bolumler/b039.json",
+  "profil": "shorts",
+  "durum": "kalite_kaldi",
+  "hatalar": [
+   "konuşmada 2.83 sn altyazısız"
+  ]
  }
 ]
