@@ -1,0 +1,272 @@
+{
+ "seri_id": "findik-ile-pamuk",
+ "bolum_no": 70,
+ "baslik": "Renkli Kristal Keşfi",
+ "deger": "renkleri tanımak",
+ "onceki_olaylar": [],
+ "bu_bolumde_degisen": [],
+ "mekan": "magara",
+ "baslangic": {
+  "findik": [
+   -1.4,
+   0.2
+  ],
+  "pamuk": [
+   -1.4,
+   0.45
+  ]
+ },
+ "nesne_yerlesim": {},
+ "ekran_basligi": "Kırmızı Kristali Kim Bulacak?",
+ "youtube": {
+  "baslik": "Fındık ile Pamuk | Renkli Kristal Keşfi | 3D Çocuk Çizgi Filmi",
+  "aciklama": "Fındık ve Pamuk kristal mağarasında eğlenceli bir yarışa çıkıyor. Çocuklar kırmızı, mavi ve yeşil renkleri keşfederken maceraya ortak oluyor. Bu bölümün değeri: renkleri tanımak.",
+  "etiketler": [
+   "çocuk çizgi filmi",
+   "3D animasyon",
+   "okul öncesi",
+   "masal",
+   "Fındık ile Pamuk",
+   "sincap",
+   "tavşan",
+   "renkleri tanımak"
+  ]
+ },
+ "cekimler": [
+  {
+   "id": "c1",
+   "tip": "genis",
+   "hareket": "hizli_yaklas",
+   "isik": "magara",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Kırmızı kristali ilk kim bulacak yarışımız başlıyor!"
+    },
+    {
+     "kim": "pamuk",
+     "metin": "Ben yeşil kristali de gördüm, koşalım!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.0,
+     "tur": "kararli"
+    },
+    {
+     "kim": "findik",
+     "eylem": "kos",
+     "bas": 0.2,
+     "nereye": [
+      -0.6,
+      0.15
+     ],
+     "son": 0.85
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "kos",
+     "bas": 0.25,
+     "nereye": [
+      -0.7,
+      0.4
+     ],
+     "son": 0.9
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "tip": "orta",
+   "hareket": "takip",
+   "isik": "magara",
+   "hedef": [
+    "findik"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Buldum! İşte kocaman, parlak kırmızı kristal!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "atla",
+     "bas": 0.1,
+     "nereye": [
+      0.2,
+      0.15
+     ],
+     "son": 0.55
+    },
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.6,
+     "tur": "mutlu"
+    },
+    {
+     "kim": "findik",
+     "eylem": "zipla",
+     "bas": 0.65,
+     "kez": 2,
+     "son": 0.95
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "tip": "orta",
+   "hareket": "kaydir",
+   "isik": "magara",
+   "hedef": [
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "metin": "Bak Fındık, buradaki de gökyüzü gibi masmavi!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "pamuk",
+     "eylem": "kos",
+     "bas": 0.05,
+     "nereye": [
+      0.0,
+      0.4
+     ],
+     "son": 0.45
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "atla",
+     "bas": 0.5,
+     "nereye": [
+      0.7,
+      0.35
+     ],
+     "son": 0.85
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "ifade",
+     "bas": 0.85,
+     "tur": "mutlu"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "tip": "iki_kisi",
+   "hareket": "yaklas",
+   "isik": "magara",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Kırmızı, mavi ve yeşil... Mağara rengârenk parlıyor!"
+    },
+    {
+     "kim": "pamuk",
+     "metin": "Bütün renkleri keşfetmek harika bir macera oldu!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "kos",
+     "bas": 0.05,
+     "nereye": [
+      0.55,
+      0.15
+     ],
+     "son": 0.45
+    },
+    {
+     "kim": "findik",
+     "eylem": "bak",
+     "bas": 0.5,
+     "kime": "pamuk"
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "bak",
+     "bas": 0.5,
+     "kime": "findik"
+    },
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.6,
+     "tur": "mutlu"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "tip": "iki_kisi",
+   "hareket": "donus",
+   "isik": "magara",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Yeni renkleri aramak çok eğlenceli!"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Çevremizdeki renkleri tanımak dünyayı daha da güzelleştirir."
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "pamuk",
+     "eylem": "zipla",
+     "bas": 0.1,
+     "kez": 2,
+     "son": 0.5
+    },
+    {
+     "kim": "findik",
+     "eylem": "bak",
+     "bas": 0.55,
+     "yon": 0.0
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "bak",
+     "bas": 0.55,
+     "yon": 0.0
+    },
+    {
+     "kim": "findik",
+     "eylem": "el_salla",
+     "bas": 0.6,
+     "son": 0.95
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "el_salla",
+     "bas": 0.62,
+     "son": 0.95
+    }
+   ]
+  }
+ ],
+ "muzik": "macera"
+}
