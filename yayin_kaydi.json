@@ -1814,5 +1814,21 @@
   "yayin_zamani": "2026-12-12T09:00:00+00:00",
   "baslik": "İngilizce Deniz: Sea, Sand, Shell | Çocuklar için İngilizce",
   "liste": "eklendi"
+ },
+ {
+  "tarih": "2026-12-12T21:03:02+00:00",
+  "bolum": "seri/findik-ile-pamuk/bolumler/b040.json",
+  "profil": "shorts",
+  "durum": "yuklendi",
+  "hat": "masal_shorts",
+  "video_id": "dFhvsPyWobU",
+  "youtube": {
+   "privacyStatus": "public",
+   "uploadStatus": "uploaded",
+   "selfDeclaredMadeForKids": true
+  },
+  "yayin_zamani": "2026-12-12T21:03:02+00:00",
+  "baslik": "Gölge Oyunu | Fındık ile Pamuk | Çocuk Çizgi Filmi",
+  "liste": "eklendi"
  }
 ]
