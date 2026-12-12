@@ -1,0 +1,322 @@
+{
+ "seri_id": "findik-ile-pamuk",
+ "bolum_no": 52,
+ "tur": "ingilizce",
+ "baslik": "Zıt Kelimeler: Fast, Slow, Down (2. Tekrar)",
+ "deger": "İngilizce öğrenmek",
+ "konu": "Zıt Kelimeler",
+ "konu_en": "Opposites",
+ "konu_kodu": "zitlar_2",
+ "kelimeler": [
+  {
+   "en": "fast",
+   "tr": "hızlı"
+  },
+  {
+   "en": "slow",
+   "tr": "yavaş"
+  },
+  {
+   "en": "down",
+   "tr": "aşağı"
+  }
+ ],
+ "giris_metni": "Fındık ile Pamuk İngilizce öğreniyor! Ders 52: Zıt Kelimeler.",
+ "onceki_olaylar": [],
+ "bu_bolumde_degisen": [],
+ "mekan": "orman",
+ "baslangic": {
+  "findik": [
+   -0.8,
+   0.2
+  ],
+  "pamuk": [
+   0.6,
+   0.2
+  ]
+ },
+ "nesne_yerlesim": {},
+ "ekran_basligi": "Zıt Kelimeler",
+ "youtube": {
+  "aciklama": "Çocuklar bu videoda zıt kelimeleri (fast, slow, up, down) eğlenceli hareketlerle İngilizce öğreniyor."
+ },
+ "cekimler": [
+  {
+   "id": "c1",
+   "tip": "iki_kisi",
+   "hareket": "hizli_yaklas",
+   "isik": "sabah",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Hadi zıt kelimeleri öğrenelim!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.0,
+     "tur": "kararli"
+    },
+    {
+     "kim": "findik",
+     "eylem": "zipla",
+     "bas": 0.2,
+     "kez": 1,
+     "son": 0.6
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "bak",
+     "bas": 0.1,
+     "kime": "findik"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "tip": "orta",
+   "hareket": "takip",
+   "isik": "sabah",
+   "hedef": [
+    "findik"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Fast!",
+     "dil": "en",
+     "anlam": "hızlı"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Hızlı demek. Sen de söyle!"
+    },
+    {
+     "kim": "findik",
+     "metin": "Fast, fast!",
+     "dil": "en",
+     "bekle": 1.5
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "kos",
+     "bas": 0.0,
+     "nereye": [
+      -0.1,
+      0.25
+     ],
+     "son": 0.4
+    },
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.45,
+     "tur": "mutlu"
+    },
+    {
+     "kim": "findik",
+     "eylem": "zipla",
+     "bas": 0.6,
+     "kez": 2,
+     "son": 0.95
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "tip": "orta",
+   "hareket": "kaydir",
+   "isik": "sabah",
+   "hedef": [
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "metin": "Slow!",
+     "dil": "en",
+     "anlam": "yavaş"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Yavaş demek. Hadi söyle!"
+    },
+    {
+     "kim": "pamuk",
+     "metin": "Slow, slow!",
+     "dil": "en",
+     "bekle": 1.5
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "pamuk",
+     "eylem": "ifade",
+     "bas": 0.0,
+     "tur": "normal"
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "yuru",
+     "bas": 0.05,
+     "nereye": [
+      0.3,
+      0.2
+     ],
+     "son": 0.6
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "bak",
+     "bas": 0.65,
+     "yon": 0.0
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "tip": "orta",
+   "hareket": "sabit",
+   "isik": "sabah",
+   "hedef": [
+    "findik"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Up!",
+     "dil": "en",
+     "anlam": "yukarı"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Yukarı demek. Sen de söyle!"
+    },
+    {
+     "kim": "findik",
+     "metin": "Up, up!",
+     "dil": "en",
+     "bekle": 1.5
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "zipla",
+     "bas": 0.1,
+     "kez": 2,
+     "son": 0.5
+    },
+    {
+     "kim": "findik",
+     "eylem": "bak",
+     "bas": 0.55,
+     "yon": 0.8
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "tip": "orta",
+   "hareket": "sabit",
+   "isik": "sabah",
+   "hedef": [
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "metin": "Down!",
+     "dil": "en",
+     "anlam": "aşağı"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Aşağı demek. Hadi söyle!"
+    },
+    {
+     "kim": "pamuk",
+     "metin": "Down, down!",
+     "dil": "en",
+     "bekle": 1.5
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "pamuk",
+     "eylem": "otur",
+     "bas": 0.05
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "bak",
+     "bas": 0.25,
+     "yon": -0.8
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "kalk",
+     "bas": 0.8
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "tip": "iki_kisi",
+   "hareket": "uzaklas",
+   "isik": "sabah",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "metin": "Fast! Slow! Up! Down!",
+     "dil": "en"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Harika! Zıt kelimeleri İngilizce öğrendin!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "zipla",
+     "bas": 0.05,
+     "kez": 2,
+     "son": 0.4
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "zipla",
+     "bas": 0.1,
+     "kez": 1,
+     "son": 0.35
+    },
+    {
+     "kim": "findik",
+     "eylem": "el_salla",
+     "bas": 0.55,
+     "son": 1.0
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "el_salla",
+     "bas": 0.58,
+     "son": 1.0
+    }
+   ]
+  }
+ ],
+ "muzik": "macera"
+}

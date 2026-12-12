@@ -1,0 +1,260 @@
+{
+ "seri_id": "findik-ile-pamuk",
+ "bolum_no": 53,
+ "tur": "ingilizce",
+ "baslik": "Vücudumuz: Hands, Eyes, Feet (2. Tekrar)",
+ "deger": "İngilizce öğrenmek",
+ "konu": "Vücudumuz",
+ "konu_en": "Body Parts",
+ "konu_kodu": "vucut_2",
+ "kelimeler": [
+  {
+   "en": "hands",
+   "tr": "eller"
+  },
+  {
+   "en": "eyes",
+   "tr": "gözler"
+  },
+  {
+   "en": "feet",
+   "tr": "ayaklar"
+  }
+ ],
+ "giris_metni": "Fındık ile Pamuk İngilizce öğreniyor! Ders 53: Vücudumuz.",
+ "onceki_olaylar": [],
+ "bu_bolumde_degisen": [],
+ "mekan": "orman",
+ "baslangic": {
+  "findik": [
+   -0.6,
+   0.2
+  ],
+  "pamuk": [
+   0.6,
+   0.2
+  ]
+ },
+ "nesne_yerlesim": {},
+ "ekran_basligi": "Vücudumuz İngilizce Ne?",
+ "youtube": {
+  "aciklama": "Bu videoda çocuklarımız eller (hands), gözler (eyes) ve ayaklar (feet) kelimelerini eğlenceli hareketlerle öğreniyor. Videoyu kaydedip çocuğunuzla birlikte tekrar edebilirsiniz!"
+ },
+ "cekimler": [
+  {
+   "tip": "iki_kisi",
+   "hareket": "hizli_yaklas",
+   "isik": "sabah",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Ellerini salla, eğlenceli vücut oyunu başlıyor!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.0,
+     "tur": "mutlu"
+    },
+    {
+     "kim": "findik",
+     "eylem": "el_salla",
+     "bas": 0.1,
+     "son": 0.6
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "zipla",
+     "bas": 0.3,
+     "kez": 1,
+     "son": 0.7
+    }
+   ],
+   "id": "c1"
+  },
+  {
+   "tip": "orta",
+   "hareket": "yaklas",
+   "isik": "sabah",
+   "hedef": [
+    "findik"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Hands!",
+     "dil": "en",
+     "anlam": "eller"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Eller demek. Sen de söyle!"
+    },
+    {
+     "kim": "findik",
+     "metin": "Hands, hands!",
+     "dil": "en",
+     "bekle": 1.5
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "el_salla",
+     "bas": 0.05,
+     "son": 0.35
+    },
+    {
+     "kim": "findik",
+     "eylem": "zipla",
+     "bas": 0.55,
+     "kez": 1,
+     "son": 0.85
+    }
+   ],
+   "id": "c2"
+  },
+  {
+   "tip": "yakin",
+   "hareket": "sabit",
+   "isik": "sabah",
+   "hedef": [
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "metin": "Eyes!",
+     "dil": "en",
+     "anlam": "gözler"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Gözler demek. Hadi sen de söyle!"
+    },
+    {
+     "kim": "pamuk",
+     "metin": "Eyes, eyes!",
+     "dil": "en",
+     "bekle": 1.5
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "pamuk",
+     "eylem": "ifade",
+     "bas": 0.0,
+     "tur": "saskin"
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "bak",
+     "bas": 0.1,
+     "yon": 0.0
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "ifade",
+     "bas": 0.5,
+     "tur": "mutlu"
+    }
+   ],
+   "id": "c3"
+  },
+  {
+   "tip": "orta",
+   "hareket": "kaydir",
+   "isik": "sabah",
+   "hedef": [
+    "findik"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Feet!",
+     "dil": "en",
+     "anlam": "ayaklar"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Ayaklar demek. Sen de söyle ve zıpla!"
+    },
+    {
+     "kim": "findik",
+     "metin": "Feet, feet!",
+     "dil": "en",
+     "bekle": 1.5
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "zipla",
+     "bas": 0.05,
+     "kez": 1,
+     "son": 0.3
+    },
+    {
+     "kim": "findik",
+     "eylem": "yuru",
+     "bas": 0.45,
+     "nereye": [
+      -0.2,
+      0.2
+     ],
+     "son": 0.8
+    }
+   ],
+   "id": "c4"
+  },
+  {
+   "tip": "iki_kisi",
+   "hareket": "uzaklas",
+   "isik": "sabah",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "metin": "Hands! Eyes! Feet!",
+     "dil": "en"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Tebrikler! Vücudumuzun üç parçasını İngilizce öğrendin!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "pamuk",
+     "eylem": "zipla",
+     "bas": 0.1,
+     "kez": 2,
+     "son": 0.45
+    },
+    {
+     "kim": "findik",
+     "eylem": "el_salla",
+     "bas": 0.5,
+     "son": 1.0
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "el_salla",
+     "bas": 0.52,
+     "son": 1.0
+    }
+   ],
+   "id": "c5"
+  }
+ ],
+ "muzik": "normal"
+}
