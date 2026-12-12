@@ -1797,5 +1797,22 @@
   "yayin_zamani": "2026-12-11T09:00:00+00:00",
   "baslik": "İngilizce İlk Cümleler: I am happy, I like apples, Let's play | Çocuklar için İngilizce",
   "liste": "eklendi"
+ },
+ {
+  "tarih": "2026-12-12T02:55:08+00:00",
+  "bolum": "seri/findik-ile-pamuk/bolumler/e032.json",
+  "profil": "shorts",
+  "durum": "yuklendi",
+  "hat": "ingilizce_shorts",
+  "video_id": "dMtTNtBNjEM",
+  "youtube": {
+   "privacyStatus": "private",
+   "uploadStatus": "uploaded",
+   "selfDeclaredMadeForKids": true,
+   "publishAt": "2026-12-12T09:00:00Z"
+  },
+  "yayin_zamani": "2026-12-12T09:00:00+00:00",
+  "baslik": "İngilizce Deniz: Sea, Sand, Shell | Çocuklar için İngilizce",
+  "liste": "eklendi"
  }
 ]
