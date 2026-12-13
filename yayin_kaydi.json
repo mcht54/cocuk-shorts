@@ -1846,5 +1846,26 @@
   "yayin_zamani": "2026-12-13T09:33:22+00:00",
   "baslik": "İngilizce Mevsimler: Winter, Summer, Snow | Çocuklar için İngilizce",
   "liste": "eklendi"
+ },
+ {
+  "tarih": "2026-12-13T23:19:56+00:00",
+  "profil": "derleme",
+  "bolum": "derleme",
+  "tur": "haftalik",
+  "parcalar": [
+   "seri/findik-ile-pamuk/bolumler/b035.json",
+   "seri/findik-ile-pamuk/bolumler/b038.json",
+   "seri/findik-ile-pamuk/bolumler/b040.json"
+  ],
+  "durum": "yuklendi",
+  "sure": 89.69,
+  "video_id": "ODRP32RsE1Y",
+  "youtube": {
+   "privacyStatus": "public",
+   "uploadStatus": "uploaded",
+   "selfDeclaredMadeForKids": true
+  },
+  "liste": "eklendi",
+  "kapak": "yuklendi"
  }
 ]
