@@ -1,0 +1,275 @@
+{
+ "seri_id": "findik-ile-pamuk",
+ "bolum_no": 71,
+ "baslik": "Aynı Adımlarla Dereyi Geçmek",
+ "deger": "empati",
+ "onceki_olaylar": [],
+ "bu_bolumde_degisen": [],
+ "mekan": "dere",
+ "baslangic": {
+  "findik": [
+   -1.4,
+   0.15
+  ],
+  "pamuk": [
+   -1.6,
+   0.4
+  ]
+ },
+ "nesne_yerlesim": {},
+ "ekran_basligi": "Fındık Neden Geri Döndü?",
+ "youtube": {
+  "baslik": "Fındık ile Pamuk | Aynı Adımlarla Dereyi Geçmek | 3D Çocuk Çizgi Filmi",
+  "aciklama": "Fındık, derenin üzerindeki ahşap köprüden hızla geçerken arkadaşı Pamuk'un yorulduğunu fark eder. Empati kurarak adımlarını Pamuk'un hızına uydurur ve derenin karşısına birlikte güvenle ve neşeyle ulaşırlar. Bu bölümün değeri: empati.",
+  "etiketler": [
+   "çocuk çizgi filmi",
+   "3D animasyon",
+   "okul öncesi",
+   "masal",
+   "Fındık ile Pamuk",
+   "sincap",
+   "tavşan",
+   "empati"
+  ]
+ },
+ "cekimler": [
+  {
+   "id": "c1",
+   "tip": "genis",
+   "hareket": "hizli_yaklas",
+   "isik": "sabah",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Fındık önden hızla koştu ama birden durdu!"
+    },
+    {
+     "kim": "findik",
+     "metin": "Yaşasın! Ahşap köprünün üzerinden güvenle karşıya geçiyoruz!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "yuru",
+     "bas": 0.05,
+     "nereye": [
+      -0.6,
+      0.15
+     ],
+     "son": 0.55
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "yuru",
+     "bas": 0.1,
+     "nereye": [
+      -1.2,
+      0.35
+     ],
+     "son": 0.7
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "ifade",
+     "bas": 0.7,
+     "tur": "uzgun"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "tip": "orta",
+   "hareket": "yaklas",
+   "isik": "sabah",
+   "hedef": [
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "metin": "Puf... Bacaklarım yoruldu, sana yetişemiyorum Fındık."
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "pamuk",
+     "eylem": "otur",
+     "bas": 0.0,
+     "son": 0.4
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "ifade",
+     "bas": 0.45,
+     "tur": "uzgun"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "tip": "orta",
+   "hareket": "kaydir",
+   "isik": "sabah",
+   "hedef": [
+    "findik"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Pamuk geride kaldı... Galiba biraz üzüldü."
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "bak",
+     "bas": 0.0,
+     "kime": "pamuk"
+    },
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.2,
+     "tur": "kararli"
+    },
+    {
+     "kim": "findik",
+     "eylem": "yuru",
+     "bas": 0.4,
+     "nereye": [
+      -0.95,
+      0.25
+     ],
+     "son": 0.9
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "tip": "iki_kisi",
+   "hareket": "sabit",
+   "isik": "sabah",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Hızlı gitmek zorunda değiliz. Senin hızında yürüyelim!"
+    },
+    {
+     "kim": "pamuk",
+     "metin": "Beni anladığın için teşekkürler! Şimdi hazırım!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "pamuk",
+     "eylem": "kalk",
+     "bas": 0.2,
+     "son": 0.5
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "bak",
+     "bas": 0.5,
+     "kime": "findik"
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "ifade",
+     "bas": 0.55,
+     "tur": "mutlu"
+    },
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.6,
+     "tur": "mutlu"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "tip": "genis",
+   "hareket": "takip",
+   "isik": "ogle",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "metin": "Bir adım, iki adım... Köprüden geçip karşıya vardık!"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Arkadaşının ne hissettiğini anlamak, oyunu herkes için güzelleştirir."
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "yuru",
+     "bas": 0.0,
+     "nereye": [
+      0.0,
+      0.2
+     ],
+     "son": 0.4
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "yuru",
+     "bas": 0.05,
+     "nereye": [
+      -0.2,
+      0.35
+     ],
+     "son": 0.45
+    },
+    {
+     "kim": "findik",
+     "eylem": "yuru",
+     "bas": 0.45,
+     "nereye": [
+      0.8,
+      0.2
+     ],
+     "son": 0.8
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "yuru",
+     "bas": 0.5,
+     "nereye": [
+      0.65,
+      0.35
+     ],
+     "son": 0.85
+    },
+    {
+     "kim": "findik",
+     "eylem": "el_salla",
+     "bas": 0.88,
+     "son": 1.0
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "zipla",
+     "bas": 0.88,
+     "kez": 1,
+     "son": 1.0
+    }
+   ]
+  }
+ ],
+ "muzik": "macera"
+}
