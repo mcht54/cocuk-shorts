@@ -1867,5 +1867,21 @@
   },
   "liste": "eklendi",
   "kapak": "yuklendi"
+ },
+ {
+  "tarih": "2026-12-14T01:17:11+00:00",
+  "bolum": "seri/findik-ile-pamuk/bolumler/b041.json",
+  "profil": "shorts",
+  "durum": "yuklendi",
+  "hat": "masal_shorts",
+  "video_id": "4AEvWvbV3Q4",
+  "youtube": {
+   "privacyStatus": "public",
+   "uploadStatus": "uploaded",
+   "selfDeclaredMadeForKids": true
+  },
+  "yayin_zamani": "2026-12-14T01:17:11+00:00",
+  "baslik": "İyi Geceler Orman | Fındık ile Pamuk | Çocuk Çizgi Filmi",
+  "liste": "eklendi"
  }
 ]
