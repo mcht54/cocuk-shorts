@@ -1,0 +1,305 @@
+{
+ "seri_id": "findik-ile-pamuk",
+ "bolum_no": 55,
+ "tur": "ingilizce",
+ "baslik": "Yönler: Left, Right, Here (2. Tekrar)",
+ "deger": "İngilizce öğrenmek",
+ "konu": "Yönler",
+ "konu_en": "Directions",
+ "konu_kodu": "yonler",
+ "kelimeler": [
+  {
+   "en": "left",
+   "tr": "sol"
+  },
+  {
+   "en": "right",
+   "tr": "sağ"
+  },
+  {
+   "en": "here",
+   "tr": "burada"
+  }
+ ],
+ "giris_metni": "Fındık ile Pamuk İngilizce öğreniyor! Ders 55: Yönler.",
+ "onceki_olaylar": [],
+ "bu_bolumde_degisen": [],
+ "mekan": "orman",
+ "baslangic": {
+  "findik": [
+   -0.6,
+   0.2
+  ],
+  "pamuk": [
+   0.6,
+   0.2
+  ]
+ },
+ "nesne_yerlesim": {
+  "palamut": [
+   0.0,
+   0.2,
+   0.0
+  ]
+ },
+ "ekran_basligi": "Sol İngilizce Ne?",
+ "youtube": {
+  "aciklama": "Çocuklar bu bölümde 'left' (sol), 'right' (sağ) ve 'here' (burada) kelimelerini eğlenceli hareketlerle öğreniyor."
+ },
+ "cekimler": [
+  {
+   "id": "c1",
+   "tip": "iki_kisi",
+   "hareket": "hizli_yaklas",
+   "isik": "sabah",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Kollarını iki yana aç, İngilizce yön oyunu başlıyor!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.0,
+     "tur": "kararli"
+    },
+    {
+     "kim": "findik",
+     "eylem": "zipla",
+     "bas": 0.3,
+     "kez": 1,
+     "son": 0.7
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "bak",
+     "bas": 0.2,
+     "yon": -0.5
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "tip": "orta",
+   "hareket": "kaydir",
+   "isik": "sabah",
+   "hedef": [
+    "findik"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Left!",
+     "dil": "en",
+     "anlam": "sol"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Sol demek. Hadi sen de söyle!"
+    },
+    {
+     "kim": "findik",
+     "metin": "Left, left!",
+     "dil": "en",
+     "bekle": 1.5
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "yuru",
+     "bas": 0.0,
+     "nereye": [
+      -1.1,
+      0.25
+     ],
+     "son": 0.45
+    },
+    {
+     "kim": "findik",
+     "eylem": "zipla",
+     "bas": 0.6,
+     "kez": 1,
+     "son": 0.95
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "tip": "orta",
+   "hareket": "kaydir",
+   "isik": "sabah",
+   "hedef": [
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "metin": "Right!",
+     "dil": "en",
+     "anlam": "sağ"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Sağ demek. Sen de söyle!"
+    },
+    {
+     "kim": "pamuk",
+     "metin": "Right, right!",
+     "dil": "en",
+     "bekle": 1.5
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "pamuk",
+     "eylem": "ifade",
+     "bas": 0.0,
+     "tur": "mutlu"
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "yuru",
+     "bas": 0.05,
+     "nereye": [
+      1.1,
+      0.25
+     ],
+     "son": 0.5
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "zipla",
+     "bas": 0.65,
+     "kez": 1,
+     "son": 0.95
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "tip": "iki_kisi",
+   "hareket": "yaklas",
+   "isik": "sabah",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Here!",
+     "dil": "en",
+     "anlam": "burada"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Burada demek. Hadi söyle!"
+    },
+    {
+     "kim": "pamuk",
+     "metin": "Here, here!",
+     "dil": "en",
+     "bekle": 1.5
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "yuru",
+     "bas": 0.0,
+     "nereye": [
+      -0.3,
+      0.2
+     ],
+     "son": 0.35
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "yuru",
+     "bas": 0.0,
+     "nereye": [
+      0.3,
+      0.2
+     ],
+     "son": 0.35
+    },
+    {
+     "kim": "findik",
+     "eylem": "bak",
+     "bas": 0.4,
+     "yon": 0.0
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "bak",
+     "bas": 0.45,
+     "yon": 0.0
+    },
+    {
+     "kim": "findik",
+     "eylem": "tut",
+     "bas": 0.6,
+     "nesne": "palamut",
+     "son": 0.85
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "tip": "iki_kisi",
+   "hareket": "uzaklas",
+   "isik": "sabah",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "metin": "Left! Right! Here!",
+     "dil": "en"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Tebrikler! Üç yeni İngilizce kelime öğrendin!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "zipla",
+     "bas": 0.05,
+     "kez": 2,
+     "son": 0.45
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "zipla",
+     "bas": 0.1,
+     "kez": 2,
+     "son": 0.5
+    },
+    {
+     "kim": "findik",
+     "eylem": "el_salla",
+     "bas": 0.6,
+     "son": 1.0
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "el_salla",
+     "bas": 0.62,
+     "son": 1.0
+    }
+   ]
+  }
+ ],
+ "muzik": "macera"
+}
