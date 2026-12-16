@@ -1932,5 +1932,40 @@
   "yayin_zamani": "2026-12-16T09:00:00+00:00",
   "baslik": "İngilizce Duygular: Happy, Sad, Surprised | Çocuklar için İngilizce (36)",
   "liste": "eklendi"
+ },
+ {
+  "tarih": "2026-12-16T18:46:51+00:00",
+  "profil": "derleme",
+  "bolum": "derleme",
+  "tur": "karisik",
+  "parcalar": [
+   "seri/findik-ile-pamuk/bolumler/b005.json",
+   "seri/findik-ile-pamuk/bolumler/b013.json",
+   "seri/findik-ile-pamuk/bolumler/b022.json",
+   "seri/findik-ile-pamuk/bolumler/b023.json",
+   "seri/findik-ile-pamuk/bolumler/b024.json",
+   "seri/findik-ile-pamuk/bolumler/b025.json",
+   "seri/findik-ile-pamuk/bolumler/b026.json",
+   "seri/findik-ile-pamuk/bolumler/b027.json",
+   "seri/findik-ile-pamuk/bolumler/b028.json",
+   "seri/findik-ile-pamuk/bolumler/b029.json",
+   "seri/findik-ile-pamuk/bolumler/b032.json",
+   "seri/findik-ile-pamuk/bolumler/b033.json",
+   "seri/findik-ile-pamuk/bolumler/b034.json",
+   "seri/findik-ile-pamuk/bolumler/b035.json",
+   "seri/findik-ile-pamuk/bolumler/b038.json",
+   "seri/findik-ile-pamuk/bolumler/b040.json",
+   "seri/findik-ile-pamuk/bolumler/b041.json"
+  ],
+  "durum": "yuklendi",
+  "sure": 553.22,
+  "video_id": "cPPcJ_jd_Mw",
+  "youtube": {
+   "privacyStatus": "public",
+   "uploadStatus": "uploaded",
+   "selfDeclaredMadeForKids": true
+  },
+  "liste": "eklendi",
+  "kapak": "yuklendi"
  }
 ]
