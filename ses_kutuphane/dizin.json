@@ -1098,5 +1098,90 @@
 "kim": "anlatici",
 "metin": "Fındık ile Pamuk İngilizce öğreniyor! Ders 32: Deniz.",
 "ses": "Algieba"
+},
+"9c244f6ba0c930f1": {
+"kim": "findik",
+"metin": "Hadi hızlıca sağdaki yoldan koşalım!",
+"ses": "Puck"
+},
+"8fca561c2fded8f0": {
+"kim": "pamuk",
+"metin": "Dur Fındık! Haritaya göre sol yol daha güvenli!",
+"ses": "Leda"
+},
+"f4ae9bf9190a4f8d": {
+"kim": "findik",
+"metin": "Haklısın, seni dinlemeliydim. Sol yoldan gidelim!",
+"ses": "Puck"
+},
+"8ce9802d94e581d7": {
+"kim": "pamuk",
+"metin": "Birlikte her yolu kolayca bulabiliriz!",
+"ses": "Leda"
+},
+"7225c72a515ebdcc": {
+"kim": "anlatici",
+"metin": "Arkadaşını dinlemek en güzel maceraların anahtarıdır.",
+"ses": "Algieba"
+},
+"b7d9c65061cba0bf": {
+"kim": "anlatici",
+"metin": "Fındık ile Pamuk! Bölüm 53: Gizli Mağara Yolu.",
+"ses": "Algieba"
+},
+"8c500fe5a890b7d1": {
+"kim": "anlatici",
+"metin": "Sincap demek. Sen de söyle!",
+"ses": "Algieba"
+},
+"52039aa874f56e5f": {
+"kim": "anlatici",
+"metin": "Tavşan demek. Hadi söyle!",
+"ses": "Algieba"
+},
+"2fed85b05ba840e5": {
+"kim": "anlatici",
+"metin": "Kuş demek. Sen de söyle!",
+"ses": "Algieba"
+},
+"28e23a417820223b": {
+"kim": "anlatici",
+"metin": "Harika! Üç yeni hayvan ismi öğrendin!",
+"ses": "Algieba"
+},
+"d347ec1243530c30": {
+"kim": "anlatici",
+"metin": "Fındık ile Pamuk İngilizce öğreniyor! Ders 37: Hayvanlar.",
+"ses": "Algieba"
+},
+"dbd60b708597f757": {
+"kim": "findik",
+"metin": "İşaretli yoldan dışarı çıkmadan koşacağız, tamam mı?",
+"ses": "Puck"
+},
+"e025d906c5738eb7": {
+"kim": "pamuk",
+"metin": "Tamam! Kurallara uymak yarışı güvenli yapar!",
+"ses": "Leda"
+},
+"07fc661bc5c0da27": {
+"kim": "findik",
+"metin": "Bak, kısa yoldan gitmek yok, çizgiye uyuyoruz!",
+"ses": "Puck"
+},
+"95352919445ef6cc": {
+"kim": "pamuk",
+"metin": "Bitiş çizgisine yaklaşıyoruz, harika hissediyorum!",
+"ses": "Leda"
+},
+"b1ce682b36ff4b67": {
+"kim": "findik",
+"metin": "Az kaldı, beraber bitireceğiz!",
+"ses": "Puck"
+},
+"1829c88e4f92a431": {
+"kim": "pamuk",
+"metin": "Bitiş çizgisine ulaştık! Hiç kural bozmadık.",
+"ses": "Leda"
 }
 }
