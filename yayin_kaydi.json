@@ -1983,5 +1983,14 @@
   "yayin_zamani": "2026-12-16T19:59:41+00:00",
   "baslik": "Renkli Taşlar Macerası | Fındık ile Pamuk | Çocuk Çizgi Filmi",
   "liste": "eklendi"
+ },
+ {
+  "tarih": "2026-12-17T02:20:56+00:00",
+  "bolum": "seri/findik-ile-pamuk/bolumler/b053.json",
+  "profil": "shorts",
+  "durum": "kalite_kaldi",
+  "hatalar": [
+   "konuşmada 5.75 sn altyazısız"
+  ]
  }
 ]
