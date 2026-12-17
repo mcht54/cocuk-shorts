@@ -1183,5 +1183,50 @@
 "kim": "pamuk",
 "metin": "Bitiş çizgisine ulaştık! Hiç kural bozmadık.",
 "ses": "Leda"
+},
+"7e25c15d1ac43be4": {
+"kim": "anlatici",
+"metin": "Fındık ve Pamuk çizgiden sapmadan hızla ilerliyor.",
+"ses": "Algieba"
+},
+"454200ae25ba37a1": {
+"kim": "anlatici",
+"metin": "Kurallara uymak herkesin güvenle eğlenmesini sağlar.",
+"ses": "Algieba"
+},
+"298b5afe01838b9b": {
+"kim": "anlatici",
+"metin": "Fındık ile Pamuk! Bölüm 54: Orman Yolu Yarışı.",
+"ses": "Algieba"
+},
+"6c9cf3a5d2c3e92d": {
+"kim": "findik",
+"metin": "Birlikte kaça kadar sayabiliriz? Hadi öğrenelim!",
+"ses": "Puck"
+},
+"093e3d65e913e6ff": {
+"kim": "anlatici",
+"metin": "Dört demek. Sen de say!",
+"ses": "Algieba"
+},
+"98e71239fbb71f3f": {
+"kim": "anlatici",
+"metin": "Beş demek. Hadi söyle!",
+"ses": "Algieba"
+},
+"ae075f4599e0470b": {
+"kim": "anlatici",
+"metin": "Altı demek. Sen de say!",
+"ses": "Algieba"
+},
+"6d929dba1b67850d": {
+"kim": "anlatici",
+"metin": "Harika! Üç yeni sayı öğrendin!",
+"ses": "Algieba"
+},
+"7d01529758f584de": {
+"kim": "anlatici",
+"metin": "Fındık ile Pamuk İngilizce öğreniyor! Ders 38: Sayılar.",
+"ses": "Algieba"
 }
 }
