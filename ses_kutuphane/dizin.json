@@ -1283,5 +1283,45 @@
 "kim": "anlatici",
 "metin": "Fındık ile Pamuk İngilizce öğreniyor! Ders 40: Zıt Kelimeler.",
 "ses": "Algieba"
+},
+"d3dfba4f7253a3e8": {
+"kim": "findik",
+"metin": "Hadi orman yolunda koşalım!",
+"ses": "Puck"
+},
+"9308de8a89f6889c": {
+"kim": "pamuk",
+"metin": "Hazırım, Fındık!",
+"ses": "Leda"
+},
+"578121433119ff7b": {
+"kim": "findik",
+"metin": "Eyvah, yanlışlıkla çarptım!",
+"ses": "Puck"
+},
+"26517f8692c469a6": {
+"kim": "pamuk",
+"metin": "Ay! Düştüm!",
+"ses": "Leda"
+},
+"dbbbb548cb157d54": {
+"kim": "findik",
+"metin": "Çok özür dilerim Pamuk, istemedim.",
+"ses": "Puck"
+},
+"5e5855d893c81330": {
+"kim": "pamuk",
+"metin": "Sorun değil Fındık, affettim!",
+"ses": "Leda"
+},
+"b3fd8d40eb696d5f": {
+"kim": "anlatici",
+"metin": "Hata yapmak insanidir, özür dilemek kalpleri ısıtır.",
+"ses": "Algieba"
+},
+"0c6932d7379d1bf7": {
+"kim": "anlatici",
+"metin": "Fındık ile Pamuk! Bölüm 55: Orman Koşusu.",
+"ses": "Algieba"
 }
 }
