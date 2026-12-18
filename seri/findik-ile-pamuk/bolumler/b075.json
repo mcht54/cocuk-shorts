@@ -1,0 +1,317 @@
+{
+ "seri_id": "findik-ile-pamuk",
+ "bolum_no": 75,
+ "baslik": "Dere Kenarında Yarış",
+ "deger": "özür dilemek",
+ "onceki_olaylar": [],
+ "bu_bolumde_degisen": [],
+ "mekan": "dere",
+ "baslangic": {
+  "findik": [
+   -1.4,
+   0.2
+  ],
+  "pamuk": [
+   -1.4,
+   0.45
+  ]
+ },
+ "nesne_yerlesim": {},
+ "ekran_basligi": "Dere Kenarında Dikkatli Adımlar",
+ "youtube": {
+  "baslik": "Fındık ile Pamuk | Dere Kenarında Yarış | 3D Çocuk Çizgi Filmi",
+  "aciklama": "Fındık dere kenarındaki patikada yarışırken heyecanla Pamuk'un önüne fırlar. Hatasını hemen anlayıp içtenlikle özür dilemenin dostlukları nasıl güçlendirdiğini keşfederler. Bu bölümün değeri: özür dilemek.",
+  "etiketler": [
+   "çocuk çizgi filmi",
+   "3D animasyon",
+   "okul öncesi",
+   "masal",
+   "Fındık ile Pamuk",
+   "sincap",
+   "tavşan",
+   "özür dilemek"
+  ]
+ },
+ "cekimler": [
+  {
+   "id": "c1",
+   "tip": "orta",
+   "hareket": "hizli_yaklas",
+   "isik": "sabah",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Pamuk, dere kenarındaki patikadan bitişe ilk kim varacak?"
+    },
+    {
+     "kim": "pamuk",
+     "metin": "Ben de hazırım, ama dikkatli koşalım!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "bak",
+     "bas": 0.0,
+     "kime": "pamuk"
+    },
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.0,
+     "tur": "kararli"
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "bak",
+     "bas": 0.25,
+     "kime": "findik"
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "ifade",
+     "bas": 0.3,
+     "tur": "mutlu"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "tip": "genis",
+   "hareket": "takip",
+   "isik": "sabah",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Fındık öne geçti, patika boyunca hızla koştu!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "kos",
+     "bas": 0.0,
+     "nereye": [
+      -0.6,
+      0.2
+     ],
+     "son": 0.4
+    },
+    {
+     "kim": "findik",
+     "eylem": "kos",
+     "bas": 0.45,
+     "nereye": [
+      0.2,
+      0.2
+     ],
+     "son": 0.85
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "kos",
+     "bas": 0.05,
+     "nereye": [
+      -0.7,
+      0.45
+     ],
+     "son": 0.5
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "kos",
+     "bas": 0.55,
+     "nereye": [
+      0.0,
+      0.45
+     ],
+     "son": 0.95
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "tip": "orta",
+   "hareket": "sars",
+   "isik": "sabah",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "metin": "Ayy, Fındık! Neredeyse önüme çıkıp beni düşürüyordun!"
+    },
+    {
+     "kim": "findik",
+     "metin": "Eyvah, çok acele ettim!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "kos",
+     "bas": 0.0,
+     "nereye": [
+      0.55,
+      0.4
+     ],
+     "son": 0.35
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "ifade",
+     "bas": 0.3,
+     "tur": "saskin"
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "zipla",
+     "bas": 0.35,
+     "kez": 1,
+     "son": 0.65
+    },
+    {
+     "kim": "findik",
+     "eylem": "bak",
+     "bas": 0.4,
+     "kime": "pamuk"
+    },
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.45,
+     "tur": "saskin"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "tip": "yakin",
+   "hareket": "yaklas",
+   "isik": "sabah",
+   "hedef": [
+    "findik"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Özür dilerim Pamuk, dikkatsizce önüne fırladım. İyi misin?"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "bak",
+     "bas": 0.0,
+     "kime": "pamuk"
+    },
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.1,
+     "tur": "uzgun"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "tip": "iki_kisi",
+   "hareket": "sabit",
+   "isik": "ogle",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "metin": "İyiyim! Özür dilediğin için teşekkür ederim Fındık."
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "pamuk",
+     "eylem": "bak",
+     "bas": 0.0,
+     "kime": "findik"
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "ifade",
+     "bas": 0.1,
+     "tur": "mutlu"
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "zipla",
+     "bas": 0.35,
+     "kez": 1,
+     "son": 0.65
+    },
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.4,
+     "tur": "mutlu"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "tip": "iki_kisi",
+   "hareket": "donus",
+   "isik": "ogle",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Şimdi yan yana dikkatle yürüyelim!"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Hata yapınca içtenlikle özür dilemek kalpleri birleştirir."
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "bak",
+     "bas": 0.0,
+     "yon": 0.0
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "bak",
+     "bas": 0.0,
+     "yon": 0.0
+    },
+    {
+     "kim": "findik",
+     "eylem": "el_salla",
+     "bas": 0.35,
+     "son": 0.85
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "el_salla",
+     "bas": 0.4,
+     "son": 0.9
+    }
+   ]
+  }
+ ],
+ "muzik": "macera"
+}
