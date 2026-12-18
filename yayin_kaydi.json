@@ -2050,5 +2050,36 @@
   "yayin_zamani": "2026-12-18T09:00:00+00:00",
   "baslik": "İngilizce Vücudumuz: Head, Ears, Nose | Çocuklar için İngilizce (39)",
   "liste": "eklendi"
+ },
+ {
+  "tarih": "2026-12-18T16:00:57+00:00",
+  "profil": "derleme",
+  "bolum": "derleme",
+  "tur": "ingilizce",
+  "parcalar": [
+   "seri/findik-ile-pamuk/bolumler/e026.json",
+   "seri/findik-ile-pamuk/bolumler/e027.json",
+   "seri/findik-ile-pamuk/bolumler/e028.json",
+   "seri/findik-ile-pamuk/bolumler/e029.json",
+   "seri/findik-ile-pamuk/bolumler/e030.json",
+   "seri/findik-ile-pamuk/bolumler/e031.json",
+   "seri/findik-ile-pamuk/bolumler/e032.json",
+   "seri/findik-ile-pamuk/bolumler/e033.json",
+   "seri/findik-ile-pamuk/bolumler/e034.json",
+   "seri/findik-ile-pamuk/bolumler/e035.json",
+   "seri/findik-ile-pamuk/bolumler/e036.json",
+   "seri/findik-ile-pamuk/bolumler/e037.json",
+   "seri/findik-ile-pamuk/bolumler/e038.json"
+  ],
+  "durum": "yuklendi",
+  "sure": 576.73,
+  "video_id": "jD0GRMToOAs",
+  "youtube": {
+   "privacyStatus": "public",
+   "uploadStatus": "uploaded",
+   "selfDeclaredMadeForKids": true
+  },
+  "liste": "eklendi",
+  "kapak": "yuklendi"
  }
 ]
