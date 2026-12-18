@@ -2081,5 +2081,21 @@
   },
   "liste": "eklendi",
   "kapak": "yuklendi"
+ },
+ {
+  "tarih": "2026-12-18T16:08:51+00:00",
+  "bolum": "seri/findik-ile-pamuk/bolumler/b054.json",
+  "profil": "shorts",
+  "durum": "yuklendi",
+  "hat": "masal_shorts",
+  "video_id": "w8zaKhpymuQ",
+  "youtube": {
+   "privacyStatus": "public",
+   "uploadStatus": "uploaded",
+   "selfDeclaredMadeForKids": true
+  },
+  "yayin_zamani": "2026-12-18T16:08:51+00:00",
+  "baslik": "Orman Yolu Yarışı | Fındık ile Pamuk | Çocuk Çizgi Filmi",
+  "liste": "eklendi"
  }
 ]
