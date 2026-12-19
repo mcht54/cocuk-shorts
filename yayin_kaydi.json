@@ -2165,5 +2165,22 @@
   "yayin_zamani": "2026-12-20T14:00:00+00:00",
   "baslik": "Gizli Yolu Bulmak | Fındık ile Pamuk | Çocuk Çizgi Filmi",
   "liste": "eklendi"
+ },
+ {
+  "tarih": "2026-12-19T20:39:00+00:00",
+  "bolum": "seri/findik-ile-pamuk/bolumler/e042.json",
+  "profil": "shorts",
+  "durum": "yuklendi",
+  "hat": "ingilizce_shorts",
+  "video_id": "jv-bdbBZxrY",
+  "youtube": {
+   "privacyStatus": "private",
+   "uploadStatus": "uploaded",
+   "selfDeclaredMadeForKids": true,
+   "publishAt": "2026-12-21T09:00:00Z"
+  },
+  "yayin_zamani": "2026-12-21T09:00:00+00:00",
+  "baslik": "İngilizce Renkler: Blue, Yellow, Green | Çocuklar için İngilizce (42)",
+  "liste": "eklendi"
  }
 ]
