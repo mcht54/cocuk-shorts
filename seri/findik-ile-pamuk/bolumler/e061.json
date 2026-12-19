@@ -1,0 +1,280 @@
+{
+ "seri_id": "findik-ile-pamuk",
+ "bolum_no": 61,
+ "tur": "ingilizce",
+ "baslik": "İlk Cümleler: I am happy, I like apples, Let's play (2. Tekrar)",
+ "deger": "İngilizce öğrenmek",
+ "konu": "İlk Cümleler",
+ "konu_en": "First Sentences",
+ "konu_kodu": "cumleler_1",
+ "kelimeler": [
+  {
+   "en": "I am happy",
+   "tr": "ben mutluyum"
+  },
+  {
+   "en": "I like apples",
+   "tr": "elmaları severim"
+  },
+  {
+   "en": "Let's play",
+   "tr": "hadi oynayalım"
+  }
+ ],
+ "giris_metni": "Fındık ile Pamuk İngilizce öğreniyor! Ders 61: İlk Cümleler.",
+ "onceki_olaylar": [],
+ "bu_bolumde_degisen": [],
+ "mekan": "orman",
+ "baslangic": {
+  "findik": [
+   -0.6,
+   0.2
+  ],
+  "pamuk": [
+   0.6,
+   0.2
+  ]
+ },
+ "nesne_yerlesim": {
+  "elma": [
+   0.45,
+   0.2,
+   0.0
+  ],
+  "top": [
+   -0.35,
+   0.15,
+   0.0
+  ]
+ },
+ "ekran_basligi": "Mutluyum İngilizce Ne?",
+ "youtube": {
+  "aciklama": "Çocuklar için İngilizce ilk cümleler! Bu videoda 'I am happy', 'I like apples' ve 'Let's play' cümlelerini eğlenerek öğreniyoruz. Kaydedip çocuğunuzla tekrar edin!"
+ },
+ "cekimler": [
+  {
+   "id": "c1",
+   "tip": "iki_kisi",
+   "hareket": "hizli_yaklas",
+   "isik": "sabah",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Gülümse bakalım! Mutluyum İngilizce nasıl denir?"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.0,
+     "tur": "mutlu"
+    },
+    {
+     "kim": "findik",
+     "eylem": "zipla",
+     "bas": 0.2,
+     "kez": 1,
+     "son": 0.5
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "bak",
+     "bas": 0.3,
+     "kime": "findik"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "tip": "orta",
+   "hareket": "yaklas",
+   "isik": "sabah",
+   "hedef": [
+    "findik"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "I am happy!",
+     "dil": "en",
+     "anlam": "ben mutluyum"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Ben mutluyum demek. Sen de söyle!"
+    },
+    {
+     "kim": "findik",
+     "metin": "I am happy!",
+     "dil": "en",
+     "bekle": 1.5
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "zipla",
+     "bas": 0.05,
+     "kez": 2,
+     "son": 0.4
+    },
+    {
+     "kim": "findik",
+     "eylem": "el_salla",
+     "bas": 0.55,
+     "son": 0.95
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "tip": "orta",
+   "hareket": "yaklas",
+   "isik": "sabah",
+   "hedef": [
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "metin": "I like apples!",
+     "dil": "en",
+     "anlam": "elmaları severim"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Elmaları severim demek. Hadi söyle!"
+    },
+    {
+     "kim": "pamuk",
+     "metin": "I like apples!",
+     "dil": "en",
+     "bekle": 1.5
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "pamuk",
+     "eylem": "tut",
+     "bas": 0.0,
+     "nesne": "elma",
+     "son": 0.2
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "ifade",
+     "bas": 0.2,
+     "tur": "mutlu"
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "zipla",
+     "bas": 0.55,
+     "kez": 1,
+     "son": 0.85
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "tip": "orta",
+   "hareket": "kaydir",
+   "isik": "sabah",
+   "hedef": [
+    "findik"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Let's play!",
+     "dil": "en",
+     "anlam": "hadi oynayalım"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Hadi oynayalım demek. Sen de söyle!"
+    },
+    {
+     "kim": "findik",
+     "metin": "Let's play!",
+     "dil": "en",
+     "bekle": 1.5
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "yuru",
+     "bas": 0.0,
+     "nereye": [
+      -0.35,
+      0.25
+     ],
+     "son": 0.3
+    },
+    {
+     "kim": "findik",
+     "eylem": "tut",
+     "bas": 0.32,
+     "nesne": "top",
+     "son": 0.5
+    },
+    {
+     "kim": "findik",
+     "eylem": "zipla",
+     "bas": 0.6,
+     "kez": 1,
+     "son": 0.9
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "tip": "iki_kisi",
+   "hareket": "uzaklas",
+   "isik": "sabah",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "metin": "I am happy! Let's play!",
+     "dil": "en"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Aferin! İlk İngilizce cümlelerini başarıyla söyledin!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "pamuk",
+     "eylem": "zipla",
+     "bas": 0.05,
+     "kez": 2,
+     "son": 0.4
+    },
+    {
+     "kim": "findik",
+     "eylem": "el_salla",
+     "bas": 0.5,
+     "son": 1.0
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "el_salla",
+     "bas": 0.52,
+     "son": 1.0
+    }
+   ]
+  }
+ ],
+ "muzik": "normal"
+}

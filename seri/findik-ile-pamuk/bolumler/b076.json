@@ -1,0 +1,326 @@
+{
+ "seri_id": "findik-ile-pamuk",
+ "bolum_no": 76,
+ "baslik": "Yeni Bir Adım",
+ "deger": "yeni şeyler denemek",
+ "onceki_olaylar": [],
+ "bu_bolumde_degisen": [],
+ "mekan": "dere",
+ "baslangic": {
+  "findik": [
+   -1.4,
+   0.15
+  ],
+  "pamuk": [
+   -1.4,
+   0.45
+  ]
+ },
+ "nesne_yerlesim": {},
+ "ekran_basligi": "Yeni Yolu Kim Dener?",
+ "youtube": {
+  "baslik": "Fındık ile Pamuk | Yeni Bir Adım | 3D Çocuk Çizgi Filmi",
+  "aciklama": "Fındık ve Pamuk, derenin karşısına her zamanki eski patika yerine derenin üzerine yeni kurulan güvenli ahşap köprüden geçerek ulaşmayı denerler. Çocuklara güvenli yollarla yeni deneyimler keşfetmenin neşesini anlatır. Bu bölümün değeri: yeni şeyler denemek.",
+  "etiketler": [
+   "çocuk çizgi filmi",
+   "3D animasyon",
+   "okul öncesi",
+   "masal",
+   "Fındık ile Pamuk",
+   "sincap",
+   "tavşan",
+   "yeni şeyler denemek"
+  ]
+ },
+ "cekimler": [
+  {
+   "id": "c1",
+   "tip": "genis",
+   "hareket": "hizli_yaklas",
+   "isik": "sabah",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Derenin karşısına daha önce hiç bu yeni ahşap köprüden geçmemiştik!"
+    },
+    {
+     "kim": "pamuk",
+     "metin": "Hep eski patikadan yürürdük, yeni yolu deneyecek miyiz?"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "kos",
+     "bas": 0.0,
+     "nereye": [
+      -0.8,
+      0.15
+     ],
+     "son": 0.5
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "yuru",
+     "bas": 0.1,
+     "nereye": [
+      -0.85,
+      0.45
+     ],
+     "son": 0.55
+    },
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.55,
+     "tur": "kararli"
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "ifade",
+     "bas": 0.6,
+     "tur": "saskin"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "tip": "orta",
+   "hareket": "yaklas",
+   "isik": "sabah",
+   "hedef": [
+    "findik"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Evet! Yeni şeyler denemek çok eğlenceli olabilir!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "bak",
+     "bas": 0.0,
+     "yon": 0.8
+    },
+    {
+     "kim": "findik",
+     "eylem": "zipla",
+     "bas": 0.2,
+     "kez": 1,
+     "son": 0.5
+    },
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.5,
+     "tur": "mutlu"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "tip": "genis",
+   "hareket": "kaydir",
+   "isik": "sabah",
+   "hedef": [
+    "findik"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Köprünün tahtaları ne kadar sağlam... Bir, iki... Harika! Karşıya ulaştım!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "yuru",
+     "bas": 0.1,
+     "nereye": [
+      0.0,
+      0.15
+     ],
+     "son": 0.5
+    },
+    {
+     "kim": "findik",
+     "eylem": "yuru",
+     "bas": 0.55,
+     "nereye": [
+      0.8,
+      0.15
+     ],
+     "son": 0.9
+    },
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.9,
+     "tur": "mutlu"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "tip": "yakin",
+   "hareket": "kaydir",
+   "isik": "sabah",
+   "hedef": [
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "metin": "Ben de denemek istiyorum, işte geliyorum!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "pamuk",
+     "eylem": "ifade",
+     "bas": 0.0,
+     "tur": "kararli"
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "yuru",
+     "bas": 0.2,
+     "nereye": [
+      -0.6,
+      0.35
+     ],
+     "son": 0.5
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "zipla",
+     "bas": 0.6,
+     "kez": 1,
+     "son": 0.9
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "tip": "genis",
+   "hareket": "takip",
+   "isik": "ogle",
+   "hedef": [
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "metin": "Adım adım güvenle yürüyorum... Yaşasın, ben de geçtim!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "pamuk",
+     "eylem": "yuru",
+     "bas": 0.1,
+     "nereye": [
+      0.0,
+      0.35
+     ],
+     "son": 0.5
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "yuru",
+     "bas": 0.55,
+     "nereye": [
+      0.75,
+      0.35
+     ],
+     "son": 0.9
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "ifade",
+     "bas": 0.85,
+     "tur": "mutlu"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "tip": "iki_kisi",
+   "hareket": "donus",
+   "isik": "ogle",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Yeni bir yol keşfetmek harikaymış!"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Yeni şeyler denemek, bize yepyeni güzellikler öğretir."
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "bak",
+     "bas": 0.0,
+     "kime": "pamuk"
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "bak",
+     "bas": 0.0,
+     "kime": "findik"
+    },
+    {
+     "kim": "findik",
+     "eylem": "zipla",
+     "bas": 0.2,
+     "kez": 2,
+     "son": 0.55
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "zipla",
+     "bas": 0.25,
+     "kez": 2,
+     "son": 0.6
+    },
+    {
+     "kim": "findik",
+     "eylem": "bak",
+     "bas": 0.65,
+     "yon": 0.0
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "bak",
+     "bas": 0.65,
+     "yon": 0.0
+    },
+    {
+     "kim": "findik",
+     "eylem": "el_salla",
+     "bas": 0.7,
+     "son": 1.0
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "el_salla",
+     "bas": 0.72,
+     "son": 1.0
+    }
+   ]
+  }
+ ],
+ "muzik": "macera"
+}
