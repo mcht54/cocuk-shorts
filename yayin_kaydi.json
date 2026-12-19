@@ -2131,5 +2131,22 @@
   "yayin_zamani": "2026-12-19T14:00:00+00:00",
   "baslik": "Orman Koşusu | Fındık ile Pamuk | Çocuk Çizgi Filmi",
   "liste": "eklendi"
+ },
+ {
+  "tarih": "2026-12-19T06:39:09+00:00",
+  "bolum": "seri/findik-ile-pamuk/bolumler/e041.json",
+  "profil": "shorts",
+  "durum": "yuklendi",
+  "hat": "ingilizce_shorts",
+  "video_id": "tVFRgNWkQcg",
+  "youtube": {
+   "privacyStatus": "private",
+   "uploadStatus": "uploaded",
+   "selfDeclaredMadeForKids": true,
+   "publishAt": "2026-12-20T09:00:00Z"
+  },
+  "yayin_zamani": "2026-12-20T09:00:00+00:00",
+  "baslik": "İngilizce Meyveler: Apple, Banana, Strawberry | Çocuklar için İngilizce (41)",
+  "liste": "eklendi"
  }
 ]
