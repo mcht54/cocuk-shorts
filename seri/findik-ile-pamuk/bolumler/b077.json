@@ -1,0 +1,283 @@
+{
+ "seri_id": "findik-ile-pamuk",
+ "bolum_no": 77,
+ "baslik": "Mağarada Kural Oyunu",
+ "deger": "kurallara uymak",
+ "onceki_olaylar": [],
+ "bu_bolumde_degisen": [],
+ "mekan": "magara",
+ "baslangic": {
+  "findik": [
+   -1.4,
+   0.2
+  ],
+  "pamuk": [
+   -1.4,
+   0.45
+  ]
+ },
+ "nesne_yerlesim": {},
+ "ekran_basligi": "Mağaradaki Gizli Kural",
+ "youtube": {
+  "baslik": "Fındık ile Pamuk | Mağarada Kural Oyunu | 3D Çocuk Çizgi Filmi",
+  "aciklama": "Fındık ve Pamuk parlayan kristal mağarasında bir macera oyununa çıkar. Oyunun kuralına uymanın yolu nasıl güvenli ve keyifli kıldığını keşfederler. Bu bölümün değeri: kurallara uymak.",
+  "etiketler": [
+   "çocuk çizgi filmi",
+   "3D animasyon",
+   "okul öncesi",
+   "masal",
+   "Fındık ile Pamuk",
+   "sincap",
+   "tavşan",
+   "kurallara uymak"
+  ]
+ },
+ "cekimler": [
+  {
+   "id": "c1",
+   "tip": "genis",
+   "hareket": "hizli_yaklas",
+   "isik": "magara",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Bu mağarada sadece bir kural var!"
+    },
+    {
+     "kim": "pamuk",
+     "metin": "Kuralımız: Sadece parlayan kristal taşlara basmak!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.0,
+     "tur": "kararli"
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "ifade",
+     "bas": 0.1,
+     "tur": "mutlu"
+    },
+    {
+     "kim": "findik",
+     "eylem": "kos",
+     "bas": 0.3,
+     "nereye": [
+      -0.6,
+      0.15
+     ],
+     "son": 0.85
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "kos",
+     "bas": 0.35,
+     "nereye": [
+      -0.65,
+      0.45
+     ],
+     "son": 0.9
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "tip": "orta",
+   "hareket": "sars",
+   "isik": "magara",
+   "hedef": [
+    "findik"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Ben daha hızlı gitmek için kuralı atlayacağım!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.0,
+     "tur": "kararli"
+    },
+    {
+     "kim": "findik",
+     "eylem": "kos",
+     "bas": 0.2,
+     "nereye": [
+      0.4,
+      -0.1
+     ],
+     "son": 0.8
+    },
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.85,
+     "tur": "saskin"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "tip": "genis",
+   "hareket": "kaydir",
+   "isik": "magara",
+   "hedef": [
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "metin": "Ama Fındık, kurallara uyarsak yol bizi doğru götürür!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "pamuk",
+     "eylem": "atla",
+     "bas": 0.1,
+     "nereye": [
+      0.0,
+      0.35
+     ],
+     "son": 0.5
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "atla",
+     "bas": 0.55,
+     "nereye": [
+      0.6,
+      0.35
+     ],
+     "son": 0.9
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "ifade",
+     "bas": 0.9,
+     "tur": "mutlu"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "tip": "yakin",
+   "hareket": "yaklas",
+   "isik": "magara",
+   "hedef": [
+    "findik"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Haklısın Pamuk! Kural dışı yoldan çıkış yokmuş!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "bak",
+     "bas": 0.0,
+     "kime": "pamuk"
+    },
+    {
+     "kim": "findik",
+     "eylem": "yuru",
+     "bas": 0.2,
+     "nereye": [
+      0.1,
+      0.15
+     ],
+     "son": 0.7
+    },
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.75,
+     "tur": "mutlu"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "tip": "iki_kisi",
+   "hareket": "donus",
+   "isik": "magara",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "metin": "Gel birlikte parlayan taştan geçelim!"
+    },
+    {
+     "kim": "findik",
+     "metin": "Artık ben de kurallara uyuyorum!"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Kurallara uymak, macerayı herkes için güvenli ve eğlenceli yapar."
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "atla",
+     "bas": 0.1,
+     "nereye": [
+      0.8,
+      0.25
+     ],
+     "son": 0.4
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "yuru",
+     "bas": 0.15,
+     "nereye": [
+      0.95,
+      0.35
+     ],
+     "son": 0.45
+    },
+    {
+     "kim": "findik",
+     "eylem": "bak",
+     "bas": 0.5,
+     "yon": 0.0
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "bak",
+     "bas": 0.5,
+     "yon": 0.0
+    },
+    {
+     "kim": "findik",
+     "eylem": "el_salla",
+     "bas": 0.6,
+     "son": 1.0
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "el_salla",
+     "bas": 0.65,
+     "son": 1.0
+    }
+   ]
+  }
+ ],
+ "muzik": "macera"
+}
