@@ -38,6 +38,10 @@ KARISIK_ARALIK_GUN = 4  # yedek zamanlama aynı haftada ikinci karışık derlem
 # yayınlanmış İngilizce derslerinden (e*.json) en az kullanılanlar
 INGILIZCE_EN_AZ, INGILIZCE_EN_COK = 3, 14
 TURLER = ["haftalik", "karisik", "ingilizce"]
+# 2026-12-20: kalite kontrolünden iki kez kalan bölüm haftalık seçime bir daha girmez (her hafta 1–2 saat boşuna
+# yeniden çiziliyor, çalışmayı "başarısız" gösteriyordu: b011 donuk görüntü, b030/b037 karakter kadraj dışı).
+RED = KOK / "derleme_red.json"
+RED_SINIR = 2
 
 
 def ingilizce_mi(bolum_yolu):
@@ -86,23 +90,48 @@ def sec_karisik(simdi=None, tur="karisik"):
     return sorted(secilen)
 
 
-def sec(bolum_nolari=None):
+def redler():
+    return json.loads(RED.read_text()) if RED.exists() else {}
+
+
+def red_kaydet(atlanan):
+    """Kalite kontrolünden kalan bölümlerin sayacı (derleme_red.json; iş akışı depoya yazar)."""
+    if not atlanan:
+        return
+    r = redler()
+    for b, neden in atlanan:
+        e = r.get(b, {"sayi": 0})
+        r[b] = {"sayi": e["sayi"] + 1, "son_neden": neden[:200], "tarih": datetime.now(timezone.utc).isoformat(timespec="seconds")}
+    RED.write_text(json.dumps(r, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
+
+
+def sec(bolum_nolari=None, simdi=None):
     """Elle verilen bölümler; yoksa Shorts'u yüklenmiş ama henüz derlemeye girmemiş en eski bölümler."""
     if bolum_nolari:
         secilen = [f"seri/findik-ile-pamuk/bolumler/b{int(n):03d}.json" for n in bolum_nolari]
     else:
         k = kayitlar()
+        simdi = simdi or datetime.now(timezone.utc)
+        # yedek zamanlama (pazar 18:07): sabahki çalışma bu haftanın uzun videosunu yüklediyse ikinci derleme yapılmaz
+        if any(x.get("profil") == "derleme" and x.get("durum") == "yuklendi" and x.get("tur", "haftalik") == "haftalik"
+               and x.get("tarih") and simdi - datetime.fromisoformat(x["tarih"]) < timedelta(days=KARISIK_ARALIK_GUN)
+               for x in k):
+            ozet("Bu hafta haftalık derleme zaten yüklendi; tekrar yapılmaz.")
+            return []
+        red = {b for b, e in redler().items() if e.get("sayi", 0) >= RED_SINIR}
         # gizli deneme derlemeleri sayılmaz: bölümleri herkese açık derlemeye yine girer
         derlenen = {b for x in k if x.get("profil") == "derleme" and x.get("durum") == "yuklendi"
                     and x.get("tur") != "karisik" and (x.get("youtube") or {}).get("privacyStatus") == "public" for b in x.get("parcalar", [])}
         secilen = []
-        simdi = datetime.now(timezone.utc)
         for x in k:
             # zamanlanmış ama henüz yayınlanmamış (onay penceresindeki) Shorts derlemeye girmez
             if x.get("yayin_zamani") and datetime.fromisoformat(x["yayin_zamani"]) > simdi:
                 continue
             if (x.get("profil") == "shorts" and x.get("durum") == "yuklendi" and not ingilizce_mi(x["bolum"])
                     and x["bolum"] not in derlenen and x["bolum"] not in secilen):
+                if x["bolum"] in red:
+                    ozet(f"- seçilmedi {x['bolum']}: kalite kontrolünden {RED_SINIR} kez kaldı (derleme_red.json)")
+                    continue
                 secilen.append(x["bolum"])
         secilen = secilen[:EN_COK_PARCA]
     eksik = [b for b in secilen if not (KOK / b).exists()]
@@ -239,6 +268,8 @@ def dizi_butunlugu(parcalar):
 
 def birlestir(parca_dizini, tur="haftalik"):
     parcalar, atlanan = parcalari_topla(parca_dizini)
+    if tur == "haftalik":
+        red_kaydet([(b, n) for b, n in atlanan if n.startswith("kalite kontrolü geçmedi")])
     parcalar, dizi_disi = dizi_butunlugu(parcalar)
     atlanan += dizi_disi
     for b, neden in atlanan:
