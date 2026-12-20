@@ -2238,5 +2238,22 @@
   },
   "liste": "eklendi",
   "kapak": "yuklendi"
+ },
+ {
+  "tarih": "2026-12-20T15:29:38+00:00",
+  "bolum": "seri/findik-ile-pamuk/bolumler/b058.json",
+  "profil": "shorts",
+  "durum": "yuklendi",
+  "hat": "masal_shorts",
+  "video_id": "wofbrB_r8cc",
+  "youtube": {
+   "privacyStatus": "private",
+   "uploadStatus": "uploaded",
+   "selfDeclaredMadeForKids": true,
+   "publishAt": "2026-12-22T14:00:00Z"
+  },
+  "yayin_zamani": "2026-12-22T14:00:00+00:00",
+  "baslik": "Hızlı Adımlar | Fındık ile Pamuk | Çocuk Çizgi Filmi",
+  "liste": "eklendi"
  }
 ]
