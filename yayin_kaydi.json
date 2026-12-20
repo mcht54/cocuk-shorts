@@ -2216,5 +2216,27 @@
   "yayin_zamani": "2026-12-22T09:00:00+00:00",
   "baslik": "İngilizce Hareketler: Sit down, Stand up, Wave | Çocuklar için İngilizce (43)",
   "liste": "eklendi"
+ },
+ {
+  "tarih": "2026-12-20T14:14:41+00:00",
+  "profil": "derleme",
+  "bolum": "derleme",
+  "tur": "haftalik",
+  "parcalar": [
+   "seri/findik-ile-pamuk/bolumler/b041.json",
+   "seri/findik-ile-pamuk/bolumler/b052.json",
+   "seri/findik-ile-pamuk/bolumler/b054.json",
+   "seri/findik-ile-pamuk/bolumler/b055.json"
+  ],
+  "durum": "yuklendi",
+  "sure": 166.02,
+  "video_id": "5cwfnMjtSp8",
+  "youtube": {
+   "privacyStatus": "public",
+   "uploadStatus": "uploaded",
+   "selfDeclaredMadeForKids": true
+  },
+  "liste": "eklendi",
+  "kapak": "yuklendi"
  }
 ]
