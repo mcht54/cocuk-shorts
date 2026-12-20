@@ -1,0 +1,5 @@
+{
+ "seri/findik-ile-pamuk/bolumler/b011.json": {"sayi": 2, "son_neden": "kalite kontrolü geçmedi: görüntü 1.4 sn donuk", "tarih": "2026-12-20T19:59:34+00:00"},
+ "seri/findik-ile-pamuk/bolumler/b030.json": {"sayi": 2, "son_neden": "kalite kontrolü geçmedi: c5: 'pamuk' karelerin yalnız %83'inde kadrajda", "tarih": "2026-12-20T19:59:34+00:00"},
+ "seri/findik-ile-pamuk/bolumler/b037.json": {"sayi": 2, "son_neden": "kalite kontrolü geçmedi: c5: 'pamuk' karelerin yalnız %82'inde kadrajda", "tarih": "2026-12-20T19:59:34+00:00"}
+}

@@ -117,10 +117,13 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           cp yayin_kaydi.json "$RUNNER_TEMP/kayit.json" 2>/dev/null || echo "[]" > "$RUNNER_TEMP/kayit.json"
           cp seri/findik-ile-pamuk/karakter_izleri.json "$RUNNER_TEMP/izler.json"
+          [ ! -f derleme_red.json ] || cp derleme_red.json "$RUNNER_TEMP/red.json"
           for i in 1 2 3 4 5; do
             git fetch -q origin main && git reset -q --hard origin/main
             python kayit_birlestir.py "$RUNNER_TEMP/kayit.json" "$RUNNER_TEMP/izler.json"
+            [ ! -f "$RUNNER_TEMP/red.json" ] || cp "$RUNNER_TEMP/red.json" derleme_red.json
             git add yayin_kaydi.json seri/findik-ile-pamuk/karakter_izleri.json
+            [ ! -f derleme_red.json ] || git add derleme_red.json
             [ ! -d kapaklar ] || git add kapaklar
             git diff --cached --quiet && exit 0
             git commit -q -m "yayın kaydı (derleme): $(date -u +%F)" && git push -q && exit 0

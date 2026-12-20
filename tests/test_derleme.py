@@ -36,6 +36,37 @@ class SecimTesti(unittest.TestCase):
                            "durum": "yuklendi"}]):
             self.assertEqual(derleme.sec(), [])
 
+    def _red(self, icerik):
+        d = tempfile.mkdtemp()
+        yol = Path(d) / "derleme_red.json"
+        if icerik is not None:
+            yol.write_text(json.dumps(icerik))
+        return mock.patch.object(derleme, "RED", yol)
+
+    def test_bu_hafta_yuklendiyse_yedek_calisma_derlemez(self):
+        from datetime import datetime, timezone
+        b = [f"seri/findik-ile-pamuk/bolumler/b{n:03d}.json" for n in range(1, 5)]
+        kayitlar = [{"bolum": x, "profil": "shorts", "durum": "yuklendi"} for x in b]
+        kayitlar.append({"bolum": "derleme", "profil": "derleme", "tur": "haftalik", "durum": "yuklendi",
+                         "tarih": "2026-12-20T14:14:41+00:00", "parcalar": [], "youtube": {"privacyStatus": "public"}})
+        with self._kayit(kayitlar), self._red(None):
+            self.assertEqual(derleme.sec(simdi=datetime(2026, 12, 20, 16, 7, tzinfo=timezone.utc)), [])
+            self.assertEqual(derleme.sec(simdi=datetime(2026, 12, 27, 7, 7, tzinfo=timezone.utc)), b)
+
+    def test_iki_kez_kalan_bolum_secilmez_ve_sayac_artar(self):
+        b = [f"seri/findik-ile-pamuk/bolumler/b{n:03d}.json" for n in range(1, 6)]
+        kayitlar = [{"bolum": x, "profil": "shorts", "durum": "yuklendi"} for x in b]
+        with self._kayit(kayitlar), self._red({b[0]: {"sayi": 2}, b[1]: {"sayi": 1}}):
+            self.assertEqual(derleme.sec(), b[1:])
+            derleme.red_kaydet([(b[1], "kalite kontrolü geçmedi: x"), (b[4], "kalite kontrolü geçmedi: y")])
+            r = derleme.redler()
+            self.assertEqual((r[b[1]]["sayi"], r[b[4]]["sayi"]), (2, 1))
+            self.assertEqual(derleme.sec(), b[2:])
+
+    def test_elle_secim_red_listesine_bakmaz(self):
+        with self._red({"seri/findik-ile-pamuk/bolumler/b002.json": {"sayi": 5}}):
+            self.assertEqual(derleme.sec(["2", "3", "4"])[0], "seri/findik-ile-pamuk/bolumler/b002.json")
+
     def test_elle_secim(self):
         self.assertEqual(derleme.sec(["2", "3", "4"])[0], "seri/findik-ile-pamuk/bolumler/b002.json")
 
