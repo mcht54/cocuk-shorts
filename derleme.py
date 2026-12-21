@@ -38,6 +38,10 @@ KARISIK_ARALIK_GUN = 4  # yedek zamanlama aynı haftada ikinci karışık derlem
 # yayınlanmış İngilizce derslerinden (e*.json) en az kullanılanlar
 INGILIZCE_EN_AZ, INGILIZCE_EN_COK = 3, 14
 TURLER = ["haftalik", "karisik", "ingilizce"]
+# 2026-12-21 Düzelt Ustası: yatay (uzun) çizimde kalite kontrolünden ATLAMA_SINIRI kez kalan bölüm derlemelere
+# bir daha seçilmez (b011/b030/b037 her hafta aynı nedenle kalıp, yedek çalışmayı ve iş akışını kırmızıya düşürüyordu).
+# Shorts'u yayında kalır; yalnız uzun derlemeye girmez. Kayıt: yayin_kaydi.json profil "derleme-atlama".
+ATLAMA_SINIRI = 2
 
 
 def ingilizce_mi(bolum_yolu):
@@ -56,6 +60,24 @@ def kayitlar():
     return json.loads(KAYIT.read_text()) if KAYIT.exists() else []
 
 
+def kalici_atlananlar(k=None):
+    """Yatay çizimde kalite kontrolünden ATLAMA_SINIRI kez kalmış bölümler (derlemeye bir daha seçilmez)."""
+    calismalar = {}  # aynı çalışmanın yeniden denemesi bir kez sayılır
+    for x in (kayitlar() if k is None else k):
+        if x.get("profil") == "derleme-atlama":
+            calismalar.setdefault(x["bolum"], set()).add(x.get("calisma") or x.get("tarih"))
+    return {b for b, c in calismalar.items() if len(c) >= ATLAMA_SINIRI}
+
+
+def atlamalari_kaydet(atlanan):
+    """Kalite kontrolünden kalan parçaları kayda yazar (iş akışı kaydı depoya geri yazar)."""
+    yeni = [{"tarih": datetime.now(timezone.utc).isoformat(timespec="seconds"), "profil": "derleme-atlama",
+             "bolum": b, "neden": n[:200],
+             "calisma": os.environ.get("GITHUB_RUN_ID", "")} for b, n in atlanan if n.startswith("kalite kontrolü geçmedi")]
+    if yeni:
+        KAYIT.write_text(json.dumps(kayitlar() + yeni, ensure_ascii=False, indent=1))
+
+
 def sec_karisik(simdi=None, tur="karisik"):
     """Yayınlanmış Shorts bölümlerinden karışık derlemelerde en az kullanılanlar (eşitlikte en eski).
     tur="ingilizce": aynısı, yalnız İngilizce dersleriyle."""
@@ -71,9 +93,10 @@ def sec_karisik(simdi=None, tur="karisik"):
     for x in karisiklar:
         for b in x.get("parcalar", []):
             kullanim[b] = kullanim.get(b, 0) + 1
-    yayinda = []
+    yayinda, kalici = [], kalici_atlananlar(k)
     for x in k:
         if (x.get("profil") == "shorts" and x.get("durum") == "yuklendi" and x["bolum"] not in yayinda
+                and x["bolum"] not in kalici
                 and (KOK / x["bolum"]).exists() and ingilizce_mi(x["bolum"]) == (tur == "ingilizce")
                 and (not x.get("yayin_zamani") or datetime.fromisoformat(x["yayin_zamani"]) <= simdi)):
             yayinda.append(x["bolum"])
@@ -92,17 +115,24 @@ def sec(bolum_nolari=None):
         secilen = [f"seri/findik-ile-pamuk/bolumler/b{int(n):03d}.json" for n in bolum_nolari]
     else:
         k = kayitlar()
+        simdi = datetime.now(timezone.utc)
+        # yedek zamanlama: bu hafta herkese açık haftalık derleme yüklendiyse ikinci kez yapılmaz
+        if any(x.get("profil") == "derleme" and x.get("durum") == "yuklendi" and x.get("tur", "haftalik") == "haftalik"
+               and x.get("tarih") and (x.get("youtube") or {}).get("privacyStatus") == "public"
+               and simdi - datetime.fromisoformat(x["tarih"]) < timedelta(days=KARISIK_ARALIK_GUN) for x in k):
+            ozet("Bu hafta haftalık derleme zaten yüklendi; tekrar yapılmaz.")
+            return []
+        kalici = kalici_atlananlar(k)
         # gizli deneme derlemeleri sayılmaz: bölümleri herkese açık derlemeye yine girer
         derlenen = {b for x in k if x.get("profil") == "derleme" and x.get("durum") == "yuklendi"
                     and x.get("tur") != "karisik" and (x.get("youtube") or {}).get("privacyStatus") == "public" for b in x.get("parcalar", [])}
         secilen = []
-        simdi = datetime.now(timezone.utc)
         for x in k:
             # zamanlanmış ama henüz yayınlanmamış (onay penceresindeki) Shorts derlemeye girmez
             if x.get("yayin_zamani") and datetime.fromisoformat(x["yayin_zamani"]) > simdi:
                 continue
             if (x.get("profil") == "shorts" and x.get("durum") == "yuklendi" and not ingilizce_mi(x["bolum"])
-                    and x["bolum"] not in derlenen and x["bolum"] not in secilen):
+                    and x["bolum"] not in derlenen and x["bolum"] not in secilen and x["bolum"] not in kalici):
                 secilen.append(x["bolum"])
         secilen = secilen[:EN_COK_PARCA]
     eksik = [b for b in secilen if not (KOK / b).exists()]
@@ -243,6 +273,7 @@ def birlestir(parca_dizini, tur="haftalik"):
     atlanan += dizi_disi
     for b, neden in atlanan:
         ozet(f"- atlandı {b}: {neden}")
+    atlamalari_kaydet(atlanan)
     if len(parcalar) < EN_AZ_PARCA:
         ozet(f"Kaliteyi geçen parça sayısı {len(parcalar)} < {EN_AZ_PARCA}; derleme yapılmadı.")
         return 1
