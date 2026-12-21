@@ -1,0 +1,289 @@
+{
+ "seri_id": "findik-ile-pamuk",
+ "bolum_no": 65,
+ "tur": "ingilizce",
+ "baslik": "Renkler: Red, White, Orange (3. Tekrar)",
+ "deger": "İngilizce öğrenmek",
+ "konu": "Renkler",
+ "konu_en": "Colors",
+ "konu_kodu": "renkler_1",
+ "kelimeler": [
+  {
+   "en": "red",
+   "tr": "kırmızı"
+  },
+  {
+   "en": "white",
+   "tr": "beyaz"
+  },
+  {
+   "en": "orange",
+   "tr": "turuncu"
+  }
+ ],
+ "giris_metni": "Fındık ile Pamuk İngilizce öğreniyor! Ders 65: Renkler.",
+ "onceki_olaylar": [],
+ "bu_bolumde_degisen": [],
+ "mekan": "orman",
+ "baslangic": {
+  "findik": [
+   -0.7,
+   0.2
+  ],
+  "pamuk": [
+   0.6,
+   0.2
+  ]
+ },
+ "nesne_yerlesim": {
+  "elma": [
+   -0.5,
+   0.15,
+   0.0
+  ],
+  "top": [
+   0.75,
+   0.15,
+   0.0
+  ]
+ },
+ "ekran_basligi": "Kırmızı İngilizce Ne?",
+ "youtube": {
+  "aciklama": "Çocuklar bu eğlenceli bölümde kırmızı (red), beyaz (white) ve turuncu (orange) renklerini öğreniyor. Videoyu kaydedip arkadaşlarınızla paylaşmayı unutmayın!"
+ },
+ "cekimler": [
+  {
+   "id": "c1",
+   "tip": "iki_kisi",
+   "hareket": "hizli_yaklas",
+   "isik": "sabah",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Kırmızı elmayı yakala, rengini İngilizce söyle!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.0,
+     "tur": "mutlu"
+    },
+    {
+     "kim": "findik",
+     "eylem": "zipla",
+     "bas": 0.2,
+     "kez": 1,
+     "son": 0.5
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "bak",
+     "bas": 0.3,
+     "kime": "findik"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "tip": "orta",
+   "hareket": "yaklas",
+   "isik": "sabah",
+   "hedef": [
+    "findik"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Red!",
+     "dil": "en",
+     "anlam": "kırmızı"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Kırmızı demek. Sen de söyle!"
+    },
+    {
+     "kim": "findik",
+     "metin": "Red, red!",
+     "dil": "en",
+     "bekle": 1.5
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "tut",
+     "bas": 0.0,
+     "nesne": "elma",
+     "son": 0.2
+    },
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.25,
+     "tur": "mutlu"
+    },
+    {
+     "kim": "findik",
+     "eylem": "zipla",
+     "bas": 0.65,
+     "kez": 1,
+     "son": 0.95
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "tip": "orta",
+   "hareket": "sabit",
+   "isik": "sabah",
+   "hedef": [
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "metin": "White!",
+     "dil": "en",
+     "anlam": "beyaz"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Beyaz demek. Hadi söyle!"
+    },
+    {
+     "kim": "pamuk",
+     "metin": "White, white!",
+     "dil": "en",
+     "bekle": 1.5
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "pamuk",
+     "eylem": "el_salla",
+     "bas": 0.05,
+     "son": 0.3
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "ifade",
+     "bas": 0.35,
+     "tur": "mutlu"
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "zipla",
+     "bas": 0.65,
+     "kez": 2,
+     "son": 0.95
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "tip": "orta",
+   "hareket": "kaydir",
+   "isik": "sabah",
+   "hedef": [
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "metin": "Orange!",
+     "dil": "en",
+     "anlam": "turuncu"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Turuncu demek. Sen de söyle!"
+    },
+    {
+     "kim": "pamuk",
+     "metin": "Orange, orange!",
+     "dil": "en",
+     "bekle": 1.5
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "pamuk",
+     "eylem": "tut",
+     "bas": 0.0,
+     "nesne": "top",
+     "son": 0.2
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "bak",
+     "bas": 0.25,
+     "yon": 0.0
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "zipla",
+     "bas": 0.7,
+     "kez": 1,
+     "son": 0.95
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "tip": "iki_kisi",
+   "hareket": "uzaklas",
+   "isik": "sabah",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Red! White! Orange!",
+     "dil": "en"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Harikasın! Bu videoyu kaydet ve arkadaşına gönder!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "zipla",
+     "bas": 0.1,
+     "kez": 2,
+     "son": 0.45
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "zipla",
+     "bas": 0.15,
+     "kez": 2,
+     "son": 0.5
+    },
+    {
+     "kim": "findik",
+     "eylem": "el_salla",
+     "bas": 0.6,
+     "son": 1.0
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "el_salla",
+     "bas": 0.62,
+     "son": 1.0
+    }
+   ]
+  }
+ ],
+ "muzik": "normal"
+}
