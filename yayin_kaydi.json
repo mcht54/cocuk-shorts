@@ -2331,5 +2331,22 @@
   "bolum": "seri/findik-ile-pamuk/bolumler/b037.json",
   "neden": "kalite kontrolü geçmedi: c5: 'pamuk' karelerin yalnız %82'inde kadrajda",
   "calisma": "50668186563"
+ },
+ {
+  "tarih": "2026-12-21T07:43:08+00:00",
+  "bolum": "seri/findik-ile-pamuk/bolumler/e045.json",
+  "profil": "shorts",
+  "durum": "yuklendi",
+  "hat": "ingilizce_shorts",
+  "video_id": "S7kFEorNKhM",
+  "youtube": {
+   "privacyStatus": "private",
+   "uploadStatus": "uploaded",
+   "selfDeclaredMadeForKids": true,
+   "publishAt": "2026-12-24T09:00:00Z"
+  },
+  "yayin_zamani": "2026-12-24T09:00:00+00:00",
+  "baslik": "İngilizce Ailem: Mom, Dad, Baby | Çocuklar için İngilizce (45)",
+  "liste": "eklendi"
  }
 ]
