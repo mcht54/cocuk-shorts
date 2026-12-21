@@ -1698,5 +1698,55 @@
 "kim": "anlatici",
 "metin": "Harika! İngilizce sayıları çok güzel saydın!",
 "ses": "Algieba"
+},
+"62fd7c80c2fc7feb": {
+"kim": "findik",
+"metin": "Büyük meşe ağacını geçtik, şimdi nereye gideceğiz?",
+"ses": "Puck"
+},
+"639dfcef12876816": {
+"kim": "pamuk",
+"metin": "Güneşe bakalım, sabah güneşi doğudan doğar, yönümüzü buluruz!",
+"ses": "Leda"
+},
+"c0604215ffed6aa7": {
+"kim": "findik",
+"metin": "Güneş doğu yönünü gösteriyor, demek ki bu patika doğru!",
+"ses": "Puck"
+},
+"b3581846cff63009": {
+"kim": "pamuk",
+"metin": "Harika! Mantarları takip edelim.",
+"ses": "Leda"
+},
+"dc0f8de0996321f0": {
+"kim": "findik",
+"metin": "Üç kırmızı mantardan sağa döneceğiz.",
+"ses": "Puck"
+},
+"8def4ad1cbd428d3": {
+"kim": "pamuk",
+"metin": "Doğru yolda olduğumuza eminim, çok az kaldı.",
+"ses": "Leda"
+},
+"da639451616ef5dc": {
+"kim": "pamuk",
+"metin": "İşte evimize giden yol! Başardık!",
+"ses": "Leda"
+},
+"1ed03f9ee8588c77": {
+"kim": "anlatici",
+"metin": "Doğru işaretleri takip eden yönünü asla kaybetmez.",
+"ses": "Algieba"
+},
+"ee2f588d96a8a819": {
+"kim": "anlatici",
+"metin": "Fındık ile Pamuk! Bölüm 61: Ormandaki Gizli İşaretler.",
+"ses": "Algieba"
+},
+"f3a8da5fc9e44b66": {
+"kim": "anlatici",
+"metin": "Fındık ile Pamuk İngilizce öğreniyor! Ders 46: Sayılar.",
+"ses": "Algieba"
 }
 }
