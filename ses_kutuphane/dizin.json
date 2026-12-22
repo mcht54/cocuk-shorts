@@ -1808,5 +1808,65 @@
 "kim": "anlatici",
 "metin": "Fındık ile Pamuk İngilizce öğreniyor! Ders 47: Hava Durumu.",
 "ses": "Algieba"
+},
+"c56f4d848f3d980a": {
+"kim": "findik",
+"metin": "Yerdeki gizli şekilleri İngilizce bulmaya hazır mısın?",
+"ses": "Puck"
+},
+"426ef6aaf23ac91c": {
+"kim": "anlatici",
+"metin": "Harika! Üç yeni şekli İngilizce öğrendin!",
+"ses": "Algieba"
+},
+"a91cc75e13cbf6ff": {
+"kim": "anlatici",
+"metin": "Fındık ile Pamuk İngilizce öğreniyor! Ders 48: Şekiller.",
+"ses": "Algieba"
+},
+"c078d2c5aa937063": {
+"kim": "findik",
+"metin": "Nazik kelimeleri İngilizce öğrenelim mi?",
+"ses": "Puck"
+},
+"1fbf5670e15c0ffa": {
+"kim": "findik",
+"metin": "Yanlışlıkla çarptım, affedersin!",
+"ses": "Puck"
+},
+"d77f3e6824c2fe22": {
+"kim": "anlatici",
+"metin": "Özür dilerim demek. Sen de söyle!",
+"ses": "Algieba"
+},
+"bf1fcf46a2b4a022": {
+"kim": "findik",
+"metin": "Bir elma alabilir miyim, lütfen?",
+"ses": "Puck"
+},
+"d8d3d4755944d0c1": {
+"kim": "anlatici",
+"metin": "Lütfen demek için sen de söyle!",
+"ses": "Algieba"
+},
+"7b949de0779e4930": {
+"kim": "anlatici",
+"metin": "Harikasın! Nazik sözleri çok güzel söyledin!",
+"ses": "Algieba"
+},
+"aa9a805641032973": {
+"kim": "anlatici",
+"metin": "Fındık ile Pamuk İngilizce öğreniyor! Ders 49: Nazik Sözler.",
+"ses": "Algieba"
+},
+"94b39a3c22901124": {
+"kim": "pamuk",
+"metin": "Harika bir fikir, haydi başlayalım!",
+"ses": "Leda"
+},
+"82ec2ee1544990f7": {
+"kim": "pamuk",
+"metin": "Sorun değil Fındık, al elmayı!",
+"ses": "Leda"
 }
 }
