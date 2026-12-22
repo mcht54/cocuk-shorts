@@ -2383,5 +2383,22 @@
   "hatalar": [
    "konuşmada 3.58 sn altyazısız"
   ]
+ },
+ {
+  "tarih": "2026-12-22T20:20:29+00:00",
+  "bolum": "seri/findik-ile-pamuk/bolumler/e047.json",
+  "profil": "shorts",
+  "durum": "yuklendi",
+  "hat": "ingilizce_shorts",
+  "video_id": "BZ5ltFEuGJ4",
+  "youtube": {
+   "privacyStatus": "private",
+   "uploadStatus": "uploaded",
+   "selfDeclaredMadeForKids": true,
+   "publishAt": "2026-12-25T09:00:00Z"
+  },
+  "yayin_zamani": "2026-12-25T09:00:00+00:00",
+  "baslik": "İngilizce Hava Durumu: Sun, Rain, Cloud | Çocuklar için İngilizce (47)",
+  "liste": "eklendi"
  }
 ]
