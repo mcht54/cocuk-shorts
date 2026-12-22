@@ -2365,5 +2365,14 @@
   "yayin_zamani": "2026-12-24T14:00:00+00:00",
   "baslik": "Büyük Taşta Söz | Fındık ile Pamuk | Çocuk Çizgi Filmi",
   "liste": "eklendi"
+ },
+ {
+  "tarih": "2026-12-22T03:11:48+00:00",
+  "bolum": "seri/findik-ile-pamuk/bolumler/e046.json",
+  "profil": "shorts",
+  "durum": "kalite_kaldi",
+  "hatalar": [
+   "konuşmada 3.58 sn altyazısız"
+  ]
  }
 ]
