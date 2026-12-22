@@ -1,0 +1,290 @@
+{
+ "seri_id": "findik-ile-pamuk",
+ "bolum_no": 67,
+ "tur": "ingilizce",
+ "baslik": "Hayvanlar: Squirrel, Rabbit, Bird (3. Tekrar)",
+ "deger": "İngilizce öğrenmek",
+ "konu": "Hayvanlar",
+ "konu_en": "Animals",
+ "konu_kodu": "hayvanlar_1",
+ "kelimeler": [
+  {
+   "en": "squirrel",
+   "tr": "sincap"
+  },
+  {
+   "en": "rabbit",
+   "tr": "tavşan"
+  },
+  {
+   "en": "bird",
+   "tr": "kuş"
+  }
+ ],
+ "giris_metni": "Fındık ile Pamuk İngilizce öğreniyor! Ders 67: Hayvanlar.",
+ "onceki_olaylar": [],
+ "bu_bolumde_degisen": [],
+ "mekan": "orman",
+ "baslangic": {
+  "findik": [
+   -0.6,
+   0.2
+  ],
+  "pamuk": [
+   0.6,
+   0.2
+  ]
+ },
+ "nesne_yerlesim": {},
+ "ekran_basligi": "Ormanda Kim Saklanıyor?",
+ "youtube": {
+  "aciklama": "Fındık ile Pamuk ormanda üç sevimli hayvanı İngilizce öğreniyor: squirrel (sincap), rabbit (tavşan) ve bird (kuş). Çocuklar eğlenerek tekrar ediyor!"
+ },
+ "cekimler": [
+  {
+   "tip": "iki_kisi",
+   "hareket": "hizli_yaklas",
+   "isik": "sabah",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Ağaçların arkasından kimler sesleniyor dersin?"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.0,
+     "tur": "mutlu"
+    },
+    {
+     "kim": "findik",
+     "eylem": "zipla",
+     "bas": 0.3,
+     "kez": 1,
+     "son": 0.6
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "bak",
+     "bas": 0.2,
+     "kime": "findik"
+    }
+   ],
+   "id": "c1"
+  },
+  {
+   "tip": "orta",
+   "hareket": "yaklas",
+   "isik": "sabah",
+   "hedef": [
+    "findik"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Ben hızlı bir sincabım!"
+    },
+    {
+     "kim": "findik",
+     "metin": "Squirrel!",
+     "dil": "en",
+     "anlam": "sincap"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Sincap demek. Sen de söyle!"
+    },
+    {
+     "kim": "findik",
+     "metin": "Squirrel, squirrel!",
+     "dil": "en",
+     "bekle": 1.5
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.0,
+     "tur": "mutlu"
+    },
+    {
+     "kim": "findik",
+     "eylem": "zipla",
+     "bas": 0.15,
+     "kez": 2,
+     "son": 0.45
+    },
+    {
+     "kim": "findik",
+     "eylem": "el_salla",
+     "bas": 0.55,
+     "son": 0.9
+    }
+   ],
+   "id": "c2"
+  },
+  {
+   "tip": "orta",
+   "hareket": "yaklas",
+   "isik": "sabah",
+   "hedef": [
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "metin": "Ben de uzun kulaklı bir tavşanım!"
+    },
+    {
+     "kim": "pamuk",
+     "metin": "Rabbit!",
+     "dil": "en",
+     "anlam": "tavşan"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Tavşan demek. Hadi söyle!"
+    },
+    {
+     "kim": "pamuk",
+     "metin": "Rabbit, rabbit!",
+     "dil": "en",
+     "bekle": 1.5
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "pamuk",
+     "eylem": "ifade",
+     "bas": 0.0,
+     "tur": "mutlu"
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "zipla",
+     "bas": 0.15,
+     "kez": 1,
+     "son": 0.4
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "zipla",
+     "bas": 0.6,
+     "kez": 2,
+     "son": 0.95
+    }
+   ],
+   "id": "c3"
+  },
+  {
+   "tip": "iki_kisi",
+   "hareket": "sabit",
+   "isik": "sabah",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Bak, yukarıda bir kuş uçuyor!"
+    },
+    {
+     "kim": "findik",
+     "metin": "Bird!",
+     "dil": "en",
+     "anlam": "kuş"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Kuş demek. Sen de söyle!"
+    },
+    {
+     "kim": "findik",
+     "metin": "Bird, bird!",
+     "dil": "en",
+     "bekle": 1.5
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "bak",
+     "bas": 0.0,
+     "yon": 0.8
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "bak",
+     "bas": 0.05,
+     "yon": 0.8
+    },
+    {
+     "kim": "findik",
+     "eylem": "zipla",
+     "bas": 0.65,
+     "kez": 1,
+     "son": 0.95
+    }
+   ],
+   "id": "c4"
+  },
+  {
+   "tip": "iki_kisi",
+   "hareket": "uzaklas",
+   "isik": "sabah",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "metin": "Squirrel! Rabbit! Bird!",
+     "dil": "en"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Harika! Ormandaki üç hayvanı İngilizce söyledin!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "pamuk",
+     "eylem": "zipla",
+     "bas": 0.05,
+     "kez": 2,
+     "son": 0.4
+    },
+    {
+     "kim": "findik",
+     "eylem": "zipla",
+     "bas": 0.1,
+     "kez": 2,
+     "son": 0.45
+    },
+    {
+     "kim": "findik",
+     "eylem": "el_salla",
+     "bas": 0.55,
+     "son": 1.0
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "el_salla",
+     "bas": 0.58,
+     "son": 1.0
+    }
+   ],
+   "id": "c5"
+  }
+ ],
+ "muzik": "macera"
+}
