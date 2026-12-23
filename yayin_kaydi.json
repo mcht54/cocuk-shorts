@@ -2434,5 +2434,43 @@
   "yayin_zamani": "2026-12-26T09:00:00+00:00",
   "baslik": "İngilizce Şekiller: Circle, Square, Triangle | Çocuklar için İngilizce (48)",
   "liste": "eklendi"
+ },
+ {
+  "tarih": "2026-12-23T16:09:22+00:00",
+  "profil": "derleme",
+  "bolum": "derleme",
+  "tur": "karisik",
+  "parcalar": [
+   "seri/findik-ile-pamuk/bolumler/b007.json",
+   "seri/findik-ile-pamuk/bolumler/b008.json",
+   "seri/findik-ile-pamuk/bolumler/b009.json",
+   "seri/findik-ile-pamuk/bolumler/b010.json",
+   "seri/findik-ile-pamuk/bolumler/b014.json",
+   "seri/findik-ile-pamuk/bolumler/b015.json",
+   "seri/findik-ile-pamuk/bolumler/b016.json",
+   "seri/findik-ile-pamuk/bolumler/b017.json",
+   "seri/findik-ile-pamuk/bolumler/b018.json",
+   "seri/findik-ile-pamuk/bolumler/b019.json",
+   "seri/findik-ile-pamuk/bolumler/b020.json",
+   "seri/findik-ile-pamuk/bolumler/b021.json",
+   "seri/findik-ile-pamuk/bolumler/b022.json",
+   "seri/findik-ile-pamuk/bolumler/b023.json",
+   "seri/findik-ile-pamuk/bolumler/b024.json",
+   "seri/findik-ile-pamuk/bolumler/b025.json",
+   "seri/findik-ile-pamuk/bolumler/b026.json",
+   "seri/findik-ile-pamuk/bolumler/b027.json",
+   "seri/findik-ile-pamuk/bolumler/b040.json",
+   "seri/findik-ile-pamuk/bolumler/b041.json"
+  ],
+  "durum": "yuklendi",
+  "sure": 707.92,
+  "video_id": "7zaNiBetspU",
+  "youtube": {
+   "privacyStatus": "public",
+   "uploadStatus": "uploaded",
+   "selfDeclaredMadeForKids": true
+  },
+  "liste": "eklendi",
+  "kapak": "yuklendi"
  }
 ]
