@@ -2417,5 +2417,22 @@
   "yayin_zamani": "2026-12-25T14:00:00+00:00",
   "baslik": "Ormandaki Gizli İşaretler | Fındık ile Pamuk | Çocuk Çizgi Filmi",
   "liste": "eklendi"
+ },
+ {
+  "tarih": "2026-12-23T12:48:47+00:00",
+  "bolum": "seri/findik-ile-pamuk/bolumler/e048.json",
+  "profil": "shorts",
+  "durum": "yuklendi",
+  "hat": "ingilizce_shorts",
+  "video_id": "6taUorD3mtw",
+  "youtube": {
+   "privacyStatus": "private",
+   "uploadStatus": "uploaded",
+   "selfDeclaredMadeForKids": true,
+   "publishAt": "2026-12-26T09:00:00Z"
+  },
+  "yayin_zamani": "2026-12-26T09:00:00+00:00",
+  "baslik": "İngilizce Şekiller: Circle, Square, Triangle | Çocuklar için İngilizce (48)",
+  "liste": "eklendi"
  }
 ]
