@@ -2472,5 +2472,22 @@
   },
   "liste": "eklendi",
   "kapak": "yuklendi"
+ },
+ {
+  "tarih": "2026-12-23T20:31:27+00:00",
+  "bolum": "seri/findik-ile-pamuk/bolumler/b062.json",
+  "profil": "shorts",
+  "durum": "yuklendi",
+  "hat": "masal_shorts",
+  "video_id": "aDzfNcF9YL8",
+  "youtube": {
+   "privacyStatus": "private",
+   "uploadStatus": "uploaded",
+   "selfDeclaredMadeForKids": true,
+   "publishAt": "2026-12-26T14:00:00Z"
+  },
+  "yayin_zamani": "2026-12-26T14:00:00+00:00",
+  "baslik": "Deredeki Kova | Fındık ile Pamuk | Çocuk Çizgi Filmi",
+  "liste": "eklendi"
  }
 ]
