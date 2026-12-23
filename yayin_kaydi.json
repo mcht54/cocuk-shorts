@@ -2400,5 +2400,22 @@
   "yayin_zamani": "2026-12-25T09:00:00+00:00",
   "baslik": "İngilizce Hava Durumu: Sun, Rain, Cloud | Çocuklar için İngilizce (47)",
   "liste": "eklendi"
+ },
+ {
+  "tarih": "2026-12-23T01:44:27+00:00",
+  "bolum": "seri/findik-ile-pamuk/bolumler/b061.json",
+  "profil": "shorts",
+  "durum": "yuklendi",
+  "hat": "masal_shorts",
+  "video_id": "M0fNdJ5Th64",
+  "youtube": {
+   "privacyStatus": "private",
+   "uploadStatus": "uploaded",
+   "selfDeclaredMadeForKids": true,
+   "publishAt": "2026-12-25T14:00:00Z"
+  },
+  "yayin_zamani": "2026-12-25T14:00:00+00:00",
+  "baslik": "Ormandaki Gizli İşaretler | Fındık ile Pamuk | Çocuk Çizgi Filmi",
+  "liste": "eklendi"
  }
 ]
