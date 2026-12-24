@@ -2489,5 +2489,22 @@
   "yayin_zamani": "2026-12-26T14:00:00+00:00",
   "baslik": "Deredeki Kova | Fındık ile Pamuk | Çocuk Çizgi Filmi",
   "liste": "eklendi"
+ },
+ {
+  "tarih": "2026-12-24T01:55:38+00:00",
+  "bolum": "seri/findik-ile-pamuk/bolumler/e049.json",
+  "profil": "shorts",
+  "durum": "yuklendi",
+  "hat": "ingilizce_shorts",
+  "video_id": "2_J_xH-PE38",
+  "youtube": {
+   "privacyStatus": "private",
+   "uploadStatus": "uploaded",
+   "selfDeclaredMadeForKids": true,
+   "publishAt": "2026-12-27T09:00:00Z"
+  },
+  "yayin_zamani": "2026-12-27T09:00:00+00:00",
+  "baslik": "İngilizce Nazik Sözler: Please, Sorry, You're welcome | Çocuklar için İngilizce (49)",
+  "liste": "eklendi"
  }
 ]
