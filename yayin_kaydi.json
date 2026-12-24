@@ -2523,5 +2523,22 @@
   "yayin_zamani": "2026-12-27T14:00:00+00:00",
   "baslik": "Kayıp Yolu Bulmak | Fındık ile Pamuk | Çocuk Çizgi Filmi",
   "liste": "eklendi"
+ },
+ {
+  "tarih": "2026-12-24T19:59:33+00:00",
+  "bolum": "seri/findik-ile-pamuk/bolumler/e050.json",
+  "profil": "shorts",
+  "durum": "yuklendi",
+  "hat": "ingilizce_shorts",
+  "video_id": "sA6fj-CQXMA",
+  "youtube": {
+   "privacyStatus": "private",
+   "uploadStatus": "uploaded",
+   "selfDeclaredMadeForKids": true,
+   "publishAt": "2026-12-28T09:00:00Z"
+  },
+  "yayin_zamani": "2026-12-28T09:00:00+00:00",
+  "baslik": "İngilizce Oyuncaklar: Toy, Ball, Box | Çocuklar için İngilizce (50)",
+  "liste": "eklendi"
  }
 ]
