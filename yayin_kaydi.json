@@ -2574,5 +2574,43 @@
   "yayin_zamani": "2026-12-29T09:00:00+00:00",
   "baslik": "İngilizce Yiyecekler: Bread, Milk, Cake | Çocuklar için İngilizce (51)",
   "liste": "eklendi"
+ },
+ {
+  "tarih": "2026-12-25T16:45:01+00:00",
+  "profil": "derleme-atlama",
+  "bolum": "seri/findik-ile-pamuk/bolumler/e025.json",
+  "neden": "kalite kontrolü geçmedi: c4: 'findik' karelerin yalnız %77'inde kadrajda",
+  "calisma": "51801312389"
+ },
+ {
+  "tarih": "2026-12-25T16:53:34+00:00",
+  "profil": "derleme",
+  "bolum": "derleme",
+  "tur": "ingilizce",
+  "parcalar": [
+   "seri/findik-ile-pamuk/bolumler/e016.json",
+   "seri/findik-ile-pamuk/bolumler/e017.json",
+   "seri/findik-ile-pamuk/bolumler/e018.json",
+   "seri/findik-ile-pamuk/bolumler/e019.json",
+   "seri/findik-ile-pamuk/bolumler/e020.json",
+   "seri/findik-ile-pamuk/bolumler/e039.json",
+   "seri/findik-ile-pamuk/bolumler/e040.json",
+   "seri/findik-ile-pamuk/bolumler/e041.json",
+   "seri/findik-ile-pamuk/bolumler/e042.json",
+   "seri/findik-ile-pamuk/bolumler/e043.json",
+   "seri/findik-ile-pamuk/bolumler/e044.json",
+   "seri/findik-ile-pamuk/bolumler/e045.json",
+   "seri/findik-ile-pamuk/bolumler/e047.json"
+  ],
+  "durum": "yuklendi",
+  "sure": 574.8,
+  "video_id": "o45X_dIZn0Y",
+  "youtube": {
+   "privacyStatus": "public",
+   "uploadStatus": "uploaded",
+   "selfDeclaredMadeForKids": true
+  },
+  "liste": "eklendi",
+  "kapak": "yuklendi"
  }
 ]
