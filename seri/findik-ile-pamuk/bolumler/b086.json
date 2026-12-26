@@ -1,0 +1,232 @@
+{
+ "seri_id": "findik-ile-pamuk",
+ "bolum_no": 86,
+ "baslik": "Ormanın Sözü",
+ "deger": "söz tutmak",
+ "onceki_olaylar": [],
+ "bu_bolumde_degisen": [],
+ "mekan": "orman",
+ "baslangic": {
+  "findik": [
+   -1.2,
+   0.2
+  ],
+  "pamuk": [
+   1.2,
+   0.2
+  ]
+ },
+ "nesne_yerlesim": {},
+ "ekran_basligi": "Söz Veren Sincap",
+ "youtube": {
+  "baslik": "Fındık ile Pamuk | Ormanın Sözü | 3D Çocuk Çizgi Filmi",
+  "aciklama": "Fındık, Pamuk'a verdiği sözü tutmak için maceralı bir yarışa giriyor. Söz tutmanın değerini anlatan sevimli bir bölüm. Bu bölümün değeri: söz tutmak.",
+  "etiketler": [
+   "çocuk çizgi filmi",
+   "3D animasyon",
+   "okul öncesi",
+   "masal",
+   "Fındık ile Pamuk",
+   "sincap",
+   "tavşan",
+   "söz tutmak"
+  ]
+ },
+ "cekimler": [
+  {
+   "id": "c1",
+   "tip": "genis",
+   "hareket": "hizli_yaklas",
+   "isik": "sabah",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "metin": "Büyük taşın arkasındaki sürprizi getireceğine söz vermiştin Fındık!"
+    },
+    {
+     "kim": "findik",
+     "metin": "Unutmadım! Sözüm söz, hemen getiriyorum!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.0,
+     "tur": "kararli"
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "ifade",
+     "bas": 0.0,
+     "tur": "mutlu"
+    },
+    {
+     "kim": "findik",
+     "eylem": "kos",
+     "bas": 0.5,
+     "nereye": [
+      0.0,
+      0.2
+     ],
+     "son": 0.95
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "tip": "orta",
+   "hareket": "takip",
+   "isik": "sabah",
+   "hedef": [
+    "findik"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Hop! Biraz daha hızlı olmalıyım!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "atla",
+     "bas": 0.1,
+     "nereye": [
+      0.3,
+      0.2
+     ],
+     "son": 0.5
+    },
+    {
+     "kim": "findik",
+     "eylem": "kos",
+     "bas": 0.55,
+     "nereye": [
+      1.0,
+      0.2
+     ],
+     "son": 1.0
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "tip": "yakin",
+   "hareket": "yaklas",
+   "isik": "ogle",
+   "hedef": [
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "metin": "Fındık sözünü tutar, biliyorum."
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "pamuk",
+     "eylem": "ifade",
+     "bas": 0.0,
+     "tur": "mutlu"
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "zipla",
+     "bas": 0.3,
+     "kez": 1,
+     "son": 0.7
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "tip": "orta",
+   "hareket": "kaydir",
+   "isik": "ogle",
+   "hedef": [
+    "findik"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Az kaldı, taşı dönüyorum!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "kos",
+     "bas": 0.1,
+     "nereye": [
+      0.2,
+      0.2
+     ],
+     "son": 0.9
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "tip": "iki_kisi",
+   "hareket": "donus",
+   "isik": "ogle",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "İşte geldim! Sözümü tuttum!"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Güvenilir dostlar, verdikleri sözü hep tutar."
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "yuru",
+     "bas": 0.0,
+     "nereye": [
+      0.4,
+      0.2
+     ],
+     "son": 0.4
+    },
+    {
+     "kim": "findik",
+     "eylem": "bak",
+     "bas": 0.45,
+     "kime": "pamuk"
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "bak",
+     "bas": 0.45,
+     "kime": "findik"
+    },
+    {
+     "kim": "findik",
+     "eylem": "el_salla",
+     "bas": 0.7,
+     "son": 1.0
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "el_salla",
+     "bas": 0.72,
+     "son": 1.0
+    }
+   ]
+  }
+ ],
+ "muzik": "macera"
+}
