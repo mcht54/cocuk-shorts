@@ -2663,5 +2663,22 @@
   "yayin_zamani": "2026-12-30T14:00:00+00:00",
   "baslik": "Birlikte Kaldıralım | Fındık ile Pamuk | Çocuk Çizgi Filmi",
   "liste": "eklendi"
+ },
+ {
+  "tarih": "2026-12-26T16:06:55+00:00",
+  "bolum": "seri/findik-ile-pamuk/bolumler/e053.json",
+  "profil": "shorts",
+  "durum": "yuklendi",
+  "hat": "ingilizce_shorts",
+  "video_id": "MSzz8fG71yo",
+  "youtube": {
+   "privacyStatus": "private",
+   "uploadStatus": "uploaded",
+   "selfDeclaredMadeForKids": true,
+   "publishAt": "2026-12-31T09:00:00Z"
+  },
+  "yayin_zamani": "2026-12-31T09:00:00+00:00",
+  "baslik": "İngilizce Vücudumuz: Hands, Eyes, Feet | Çocuklar için İngilizce (53)",
+  "liste": "eklendi"
  }
 ]
