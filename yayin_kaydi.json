@@ -2629,5 +2629,22 @@
   "yayin_zamani": "2026-12-29T14:00:00+00:00",
   "baslik": "Orman Parkuru | Fındık ile Pamuk | Çocuk Çizgi Filmi",
   "liste": "eklendi"
+ },
+ {
+  "tarih": "2026-12-26T01:41:40+00:00",
+  "bolum": "seri/findik-ile-pamuk/bolumler/e052.json",
+  "profil": "shorts",
+  "durum": "yuklendi",
+  "hat": "ingilizce_shorts",
+  "video_id": "O0BcHJf3-HM",
+  "youtube": {
+   "privacyStatus": "private",
+   "uploadStatus": "uploaded",
+   "selfDeclaredMadeForKids": true,
+   "publishAt": "2026-12-30T09:00:00Z"
+  },
+  "yayin_zamani": "2026-12-30T09:00:00+00:00",
+  "baslik": "İngilizce Zıt Kelimeler: Fast, Slow, Down | Çocuklar için İngilizce (52)",
+  "liste": "eklendi"
  }
 ]
