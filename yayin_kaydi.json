@@ -2697,5 +2697,22 @@
   "yayin_zamani": "2026-12-31T14:00:00+00:00",
   "baslik": "Farklı Sesler Aynı Orman | Fındık ile Pamuk | Çocuk Çizgi Filmi",
   "liste": "eklendi"
+ },
+ {
+  "tarih": "2026-12-27T01:16:51+00:00",
+  "bolum": "seri/findik-ile-pamuk/bolumler/e054.json",
+  "profil": "shorts",
+  "durum": "yuklendi",
+  "hat": "ingilizce_shorts",
+  "video_id": "KX-BWlC0-58",
+  "youtube": {
+   "privacyStatus": "private",
+   "uploadStatus": "uploaded",
+   "selfDeclaredMadeForKids": true,
+   "publishAt": "2027-01-01T09:00:00Z"
+  },
+  "yayin_zamani": "2027-01-01T09:00:00+00:00",
+  "baslik": "İngilizce Hayvanlar: Cat, Dog, Fish | Çocuklar için İngilizce (54)",
+  "liste": "eklendi"
  }
 ]
