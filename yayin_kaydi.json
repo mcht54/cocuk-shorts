@@ -2714,5 +2714,22 @@
   "yayin_zamani": "2027-01-01T09:00:00+00:00",
   "baslik": "İngilizce Hayvanlar: Cat, Dog, Fish | Çocuklar için İngilizce (54)",
   "liste": "eklendi"
+ },
+ {
+  "tarih": "2026-12-27T07:34:17+00:00",
+  "bolum": "seri/findik-ile-pamuk/bolumler/b068.json",
+  "profil": "shorts",
+  "durum": "yuklendi",
+  "hat": "masal_shorts",
+  "video_id": "lzKpa8dCvJ8",
+  "youtube": {
+   "privacyStatus": "private",
+   "uploadStatus": "uploaded",
+   "selfDeclaredMadeForKids": true,
+   "publishAt": "2027-01-01T14:00:00Z"
+  },
+  "yayin_zamani": "2027-01-01T14:00:00+00:00",
+  "baslik": "Kaç Palamut Saydık? | Fındık ile Pamuk | Çocuk Çizgi Filmi",
+  "liste": "eklendi"
  }
 ]
