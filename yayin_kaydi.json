@@ -2731,5 +2731,30 @@
   "yayin_zamani": "2027-01-01T14:00:00+00:00",
   "baslik": "Kaç Palamut Saydık? | Fındık ile Pamuk | Çocuk Çizgi Filmi",
   "liste": "eklendi"
+ },
+ {
+  "tarih": "2026-12-27T15:31:44+00:00",
+  "profil": "derleme",
+  "bolum": "derleme",
+  "tur": "haftalik",
+  "parcalar": [
+   "seri/findik-ile-pamuk/bolumler/b056.json",
+   "seri/findik-ile-pamuk/bolumler/b057.json",
+   "seri/findik-ile-pamuk/bolumler/b058.json",
+   "seri/findik-ile-pamuk/bolumler/b059.json",
+   "seri/findik-ile-pamuk/bolumler/b060.json",
+   "seri/findik-ile-pamuk/bolumler/b061.json",
+   "seri/findik-ile-pamuk/bolumler/b062.json"
+  ],
+  "durum": "yuklendi",
+  "sure": 250.67,
+  "video_id": "CkETq8X-omI",
+  "youtube": {
+   "privacyStatus": "public",
+   "uploadStatus": "uploaded",
+   "selfDeclaredMadeForKids": true
+  },
+  "liste": "eklendi",
+  "kapak": "yuklendi"
  }
 ]
