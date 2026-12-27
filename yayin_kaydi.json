@@ -2756,5 +2756,22 @@
   },
   "liste": "eklendi",
   "kapak": "yuklendi"
+ },
+ {
+  "tarih": "2026-12-27T16:34:25+00:00",
+  "bolum": "seri/findik-ile-pamuk/bolumler/e055.json",
+  "profil": "shorts",
+  "durum": "yuklendi",
+  "hat": "ingilizce_shorts",
+  "video_id": "qObJgignfYA",
+  "youtube": {
+   "privacyStatus": "private",
+   "uploadStatus": "uploaded",
+   "selfDeclaredMadeForKids": true,
+   "publishAt": "2027-01-02T09:00:00Z"
+  },
+  "yayin_zamani": "2027-01-02T09:00:00+00:00",
+  "baslik": "İngilizce Yönler: Left, Right, Here | Çocuklar için İngilizce (55)",
+  "liste": "eklendi"
  }
 ]
