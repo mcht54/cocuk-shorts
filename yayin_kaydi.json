@@ -2807,5 +2807,14 @@
   "yayin_zamani": "2027-01-03T09:00:00+00:00",
   "baslik": "İngilizce Günün Zamanları: Morning, Night, Good night | Çocuklar için İngilizce (56)",
   "liste": "eklendi"
+ },
+ {
+  "tarih": "2026-12-28T21:43:32+00:00",
+  "bolum": "seri/findik-ile-pamuk/bolumler/b070.json",
+  "profil": "shorts",
+  "durum": "kalite_kaldi",
+  "hatalar": [
+   "konuşmada 4.42 sn altyazısız"
+  ]
  }
 ]
