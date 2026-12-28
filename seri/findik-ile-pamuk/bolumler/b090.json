@@ -1,0 +1,240 @@
+{
+ "seri_id": "findik-ile-pamuk",
+ "bolum_no": 90,
+ "baslik": "Empati Köprüsü Kurmak",
+ "deger": "empati",
+ "onceki_olaylar": [],
+ "bu_bolumde_degisen": [],
+ "mekan": "dere",
+ "baslangic": {
+  "findik": [
+   -1.2,
+   0.2
+  ],
+  "pamuk": [
+   -1.4,
+   0.45
+  ]
+ },
+ "nesne_yerlesim": {},
+ "ekran_basligi": "Pamuk Su Korkusunu Nasıl Yendi?",
+ "youtube": {
+  "baslik": "Fındık ile Pamuk | Empati Köprüsü Kurmak | 3D Çocuk Çizgi Filmi",
+  "aciklama": "Fındık, Pamuk'un sudan neden korktuğunu anlamaya çalışır ve kendini onun yerine koyarak birlikte güvenle karşıya geçerler. Bu bölümün değeri: empati.",
+  "etiketler": [
+   "çocuk çizgi filmi",
+   "3D animasyon",
+   "okul öncesi",
+   "masal",
+   "Fındık ile Pamuk",
+   "sincap",
+   "tavşan",
+   "empati"
+  ]
+ },
+ "cekimler": [
+  {
+   "id": "c1",
+   "tip": "genis",
+   "hareket": "hizli_yaklas",
+   "isik": "sabah",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Pamuk Dereden Neden Geçemiyor?"
+    },
+    {
+     "kim": "pamuk",
+     "metin": "Su çok hızlı akıyor, ya düşersem?"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.0,
+     "tur": "saskin"
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "ifade",
+     "bas": 0.3,
+     "tur": "uzgun"
+    },
+    {
+     "kim": "findik",
+     "eylem": "kos",
+     "bas": 0.4,
+     "nereye": [
+      -0.6,
+      0.2
+     ],
+     "son": 0.9
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "tip": "orta",
+   "hareket": "yaklas",
+   "isik": "sabah",
+   "hedef": [
+    "findik"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Hmm, ben hemen atlarım ama onun bacakları küçük."
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.0,
+     "tur": "kararli"
+    },
+    {
+     "kim": "findik",
+     "eylem": "bak",
+     "bas": 0.2,
+     "kime": "pamuk"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "tip": "yakin",
+   "hareket": "sabit",
+   "isik": "sabah",
+   "hedef": [
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "metin": "Taşlar çok kaygan görünüyor, yapamam."
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "pamuk",
+     "eylem": "ifade",
+     "bas": 0.0,
+     "tur": "uzgun"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "tip": "iki_kisi",
+   "hareket": "takip",
+   "isik": "ogle",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Haklısın, senin gözünden bakınca korkutucuymuş. Birlikte yavaşça yürüyelim."
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "yuru",
+     "bas": 0.0,
+     "nereye": [
+      -1.0,
+      0.4
+     ],
+     "son": 0.5
+    },
+    {
+     "kim": "findik",
+     "eylem": "bak",
+     "bas": 0.55,
+     "kime": "pamuk"
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "bak",
+     "bas": 0.55,
+     "kime": "findik"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "tip": "genis",
+   "hareket": "uzaklas",
+   "isik": "ogle",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "metin": "El ele verince hiç korkmadım!"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Başkasının ne hissettiğini anlamak en güzel köprüdür."
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "atla",
+     "bas": 0.1,
+     "nereye": [
+      -0.5,
+      0.2
+     ],
+     "son": 0.4
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "atla",
+     "bas": 0.15,
+     "nereye": [
+      -0.6,
+      0.35
+     ],
+     "son": 0.45
+    },
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.5,
+     "tur": "mutlu"
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "ifade",
+     "bas": 0.5,
+     "tur": "mutlu"
+    },
+    {
+     "kim": "findik",
+     "eylem": "el_salla",
+     "bas": 0.7,
+     "son": 1.0
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "el_salla",
+     "bas": 0.72,
+     "son": 1.0
+    }
+   ]
+  }
+ ],
+ "muzik": "macera"
+}
