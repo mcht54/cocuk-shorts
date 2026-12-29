@@ -2842,5 +2842,22 @@
   "yayin_zamani": "2027-01-03T14:00:00+00:00",
   "baslik": "Aynı Adımlarla Dereyi Geçmek | Fındık ile Pamuk | Çocuk Çizgi Filmi",
   "liste": "eklendi"
+ },
+ {
+  "tarih": "2026-12-29T23:07:33+00:00",
+  "bolum": "seri/findik-ile-pamuk/bolumler/e057.json",
+  "profil": "shorts",
+  "durum": "yuklendi",
+  "hat": "ingilizce_shorts",
+  "video_id": "EJCfP3PrOSE",
+  "youtube": {
+   "privacyStatus": "private",
+   "uploadStatus": "uploaded",
+   "selfDeclaredMadeForKids": true,
+   "publishAt": "2027-01-04T09:00:00Z"
+  },
+  "yayin_zamani": "2027-01-04T09:00:00+00:00",
+  "baslik": "İngilizce Kıyafetler: Hat, Shoes, Coat | Çocuklar için İngilizce (57)",
+  "liste": "eklendi"
  }
 ]
