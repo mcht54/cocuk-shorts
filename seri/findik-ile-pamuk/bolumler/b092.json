@@ -1,0 +1,295 @@
+{
+ "seri_id": "findik-ile-pamuk",
+ "bolum_no": 92,
+ "baslik": "Bahçedeki Doğru Adım",
+ "deger": "dürüstlük",
+ "onceki_olaylar": [],
+ "bu_bolumde_degisen": [],
+ "mekan": "bahce",
+ "baslangic": {
+  "findik": [
+   -1.4,
+   0.1
+  ],
+  "pamuk": [
+   -1.4,
+   0.4
+  ]
+ },
+ "nesne_yerlesim": {},
+ "ekran_basligi": "Renkli Taşlarda Adım Yarışı!",
+ "youtube": {
+  "baslik": "Fındık ile Pamuk | Bahçedeki Doğru Adım | 3D Çocuk Çizgi Filmi",
+  "aciklama": "Fındık ile Pamuk bahçedeki renkli taşlar üzerinde adım yarışı yaparken, dürüst olmanın oyunu kazanmaktan çok daha önemli olduğunu keşfediyor. Bu bölümün değeri: dürüstlük.",
+  "etiketler": [
+   "çocuk çizgi filmi",
+   "3D animasyon",
+   "okul öncesi",
+   "masal",
+   "Fındık ile Pamuk",
+   "sincap",
+   "tavşan",
+   "dürüstlük"
+  ]
+ },
+ "cekimler": [
+  {
+   "id": "c1",
+   "tip": "genis",
+   "hareket": "hizli_yaklas",
+   "isik": "sabah",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Bir, iki, üç, renkli taşlarla yarış!"
+    },
+    {
+     "kim": "pamuk",
+     "metin": "Taşların üzerinden dikkatle adım atalım Fındık!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.0,
+     "tur": "kararli"
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "ifade",
+     "bas": 0.0,
+     "tur": "kararli"
+    },
+    {
+     "kim": "findik",
+     "eylem": "atla",
+     "bas": 0.25,
+     "nereye": [
+      -0.7,
+      0.1
+     ],
+     "son": 0.65
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "atla",
+     "bas": 0.45,
+     "nereye": [
+      -0.8,
+      0.4
+     ],
+     "son": 0.85
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "tip": "genis",
+   "hareket": "takip",
+   "isik": "sabah",
+   "hedef": [
+    "findik"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Hooop! Taşları geçtim, bitişe ilk ben vardım!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "atla",
+     "bas": 0.05,
+     "nereye": [
+      0.2,
+      0.1
+     ],
+     "son": 0.45
+    },
+    {
+     "kim": "findik",
+     "eylem": "atla",
+     "bas": 0.5,
+     "nereye": [
+      1.1,
+      0.1
+     ],
+     "son": 0.85
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "atla",
+     "bas": 0.3,
+     "nereye": [
+      -0.1,
+      0.35
+     ],
+     "son": 0.75
+    },
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.85,
+     "tur": "mutlu"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "tip": "yakin",
+   "hareket": "sars",
+   "isik": "sabah",
+   "hedef": [
+    "findik"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Ama ayağım taşa değil, çimene bastı..."
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "bak",
+     "bas": 0.0,
+     "yon": -1.0
+    },
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.2,
+     "tur": "uzgun"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "tip": "iki_kisi",
+   "hareket": "yaklas",
+   "isik": "ogle",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "metin": "Harikasın Fındık, yarışı sen kazandın!"
+    },
+    {
+     "kim": "findik",
+     "metin": "Hayır Pamuk, dürüst olmalıyım. Son taşa basamadım, çimene değdim."
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "pamuk",
+     "eylem": "atla",
+     "bas": 0.0,
+     "nereye": [
+      0.8,
+      0.35
+     ],
+     "son": 0.4
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "bak",
+     "bas": 0.45,
+     "kime": "findik"
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "ifade",
+     "bas": 0.45,
+     "tur": "mutlu"
+    },
+    {
+     "kim": "findik",
+     "eylem": "bak",
+     "bas": 0.5,
+     "kime": "pamuk"
+    },
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.6,
+     "tur": "kararli"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "tip": "iki_kisi",
+   "hareket": "donus",
+   "isik": "ogle",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "metin": "Doğruyu söylediğin için teşekkür ederim canım arkadaşım!"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Dürüst olmak, her oyunu kazanmaktan çok daha değerlidir."
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "pamuk",
+     "eylem": "zipla",
+     "bas": 0.05,
+     "kez": 2,
+     "son": 0.45
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "ifade",
+     "bas": 0.1,
+     "tur": "mutlu"
+    },
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.2,
+     "tur": "mutlu"
+    },
+    {
+     "kim": "findik",
+     "eylem": "bak",
+     "bas": 0.5,
+     "yon": 0.0
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "bak",
+     "bas": 0.5,
+     "yon": 0.0
+    },
+    {
+     "kim": "findik",
+     "eylem": "el_salla",
+     "bas": 0.55,
+     "son": 1.0
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "el_salla",
+     "bas": 0.6,
+     "son": 1.0
+    }
+   ]
+  }
+ ],
+ "muzik": "macera"
+}
