@@ -2825,5 +2825,22 @@
   "hatalar": [
    "konuşmada 4.42 sn altyazısız"
   ]
+ },
+ {
+  "tarih": "2026-12-29T14:01:41+00:00",
+  "bolum": "seri/findik-ile-pamuk/bolumler/b071.json",
+  "profil": "shorts",
+  "durum": "yuklendi",
+  "hat": "masal_shorts",
+  "video_id": "G2n4BRgG11k",
+  "youtube": {
+   "privacyStatus": "private",
+   "uploadStatus": "uploaded",
+   "selfDeclaredMadeForKids": true,
+   "publishAt": "2027-01-03T14:00:00Z"
+  },
+  "yayin_zamani": "2027-01-03T14:00:00+00:00",
+  "baslik": "Aynı Adımlarla Dereyi Geçmek | Fındık ile Pamuk | Çocuk Çizgi Filmi",
+  "liste": "eklendi"
  }
 ]
