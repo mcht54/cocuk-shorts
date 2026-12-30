@@ -2914,5 +2914,22 @@
   },
   "liste": "eklendi",
   "kapak": "yuklendi"
+ },
+ {
+  "tarih": "2026-12-30T17:25:33+00:00",
+  "bolum": "seri/findik-ile-pamuk/bolumler/e058.json",
+  "profil": "shorts",
+  "durum": "yuklendi",
+  "hat": "ingilizce_shorts",
+  "video_id": "tJ71GP3Z2fM",
+  "youtube": {
+   "privacyStatus": "private",
+   "uploadStatus": "uploaded",
+   "selfDeclaredMadeForKids": true,
+   "publishAt": "2027-01-05T09:00:00Z"
+  },
+  "yayin_zamani": "2027-01-05T09:00:00+00:00",
+  "baslik": "İngilizce Renkler: Pink, Brown, Black | Çocuklar için İngilizce (58)",
+  "liste": "eklendi"
  }
 ]
