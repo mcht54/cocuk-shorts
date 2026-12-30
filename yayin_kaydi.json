@@ -2876,5 +2876,43 @@
   "yayin_zamani": "2027-01-04T14:00:00+00:00",
   "baslik": "Sırayla Oynayalım | Fındık ile Pamuk | Çocuk Çizgi Filmi",
   "liste": "eklendi"
+ },
+ {
+  "tarih": "2026-12-30T16:12:52+00:00",
+  "profil": "derleme",
+  "bolum": "derleme",
+  "tur": "karisik",
+  "parcalar": [
+   "seri/findik-ile-pamuk/bolumler/b001.json",
+   "seri/findik-ile-pamuk/bolumler/b002.json",
+   "seri/findik-ile-pamuk/bolumler/b003.json",
+   "seri/findik-ile-pamuk/bolumler/b004.json",
+   "seri/findik-ile-pamuk/bolumler/b005.json",
+   "seri/findik-ile-pamuk/bolumler/b007.json",
+   "seri/findik-ile-pamuk/bolumler/b012.json",
+   "seri/findik-ile-pamuk/bolumler/b013.json",
+   "seri/findik-ile-pamuk/bolumler/b014.json",
+   "seri/findik-ile-pamuk/bolumler/b015.json",
+   "seri/findik-ile-pamuk/bolumler/b028.json",
+   "seri/findik-ile-pamuk/bolumler/b029.json",
+   "seri/findik-ile-pamuk/bolumler/b032.json",
+   "seri/findik-ile-pamuk/bolumler/b033.json",
+   "seri/findik-ile-pamuk/bolumler/b034.json",
+   "seri/findik-ile-pamuk/bolumler/b035.json",
+   "seri/findik-ile-pamuk/bolumler/b038.json",
+   "seri/findik-ile-pamuk/bolumler/b040.json",
+   "seri/findik-ile-pamuk/bolumler/b041.json",
+   "seri/findik-ile-pamuk/bolumler/b066.json"
+  ],
+  "durum": "yuklendi",
+  "sure": 687.19,
+  "video_id": "epzv3BRjR0k",
+  "youtube": {
+   "privacyStatus": "public",
+   "uploadStatus": "uploaded",
+   "selfDeclaredMadeForKids": true
+  },
+  "liste": "eklendi",
+  "kapak": "yuklendi"
  }
 ]
