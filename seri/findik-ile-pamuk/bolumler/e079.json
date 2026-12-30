@@ -1,0 +1,294 @@
+{
+ "seri_id": "findik-ile-pamuk",
+ "bolum_no": 79,
+ "tur": "ingilizce",
+ "baslik": "Nazik Sözler: Please, Sorry, You're welcome (3. Tekrar)",
+ "deger": "İngilizce öğrenmek",
+ "konu": "Nazik Sözler",
+ "konu_en": "Polite Words",
+ "konu_kodu": "nezaket",
+ "kelimeler": [
+  {
+   "en": "please",
+   "tr": "lütfen"
+  },
+  {
+   "en": "sorry",
+   "tr": "özür dilerim"
+  },
+  {
+   "en": "you're welcome",
+   "tr": "rica ederim"
+  }
+ ],
+ "giris_metni": "Fındık ile Pamuk İngilizce öğreniyor! Ders 79: Nazik Sözler.",
+ "onceki_olaylar": [],
+ "bu_bolumde_degisen": [],
+ "mekan": "orman",
+ "baslangic": {
+  "findik": [
+   -0.6,
+   0.1
+  ],
+  "pamuk": [
+   0.5,
+   0.1
+  ]
+ },
+ "nesne_yerlesim": {
+  "elma": [
+   0.6,
+   0.1,
+   0.0
+  ]
+ },
+ "ekran_basligi": "Lütfen İngilizce Ne?",
+ "youtube": {
+  "aciklama": "Çocuklar bu bölümde 'please', 'sorry' ve 'you're welcome' nazik sözlerini Fındık ile Pamuk'un sevimli hikâyesinde eğlenerek öğreniyor."
+ },
+ "cekimler": [
+  {
+   "id": "c1",
+   "tip": "iki_kisi",
+   "hareket": "hizli_yaklas",
+   "isik": "sabah",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Pamuk'tan elma isterken ne demeliyiz, biliyor musun?"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "pamuk",
+     "eylem": "tut",
+     "bas": 0.0,
+     "nesne": "elma",
+     "son": 0.2
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "ifade",
+     "bas": 0.2,
+     "tur": "mutlu"
+    },
+    {
+     "kim": "findik",
+     "eylem": "bak",
+     "bas": 0.25,
+     "kime": "pamuk"
+    },
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.3,
+     "tur": "saskin"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "tip": "iki_kisi",
+   "hareket": "yaklas",
+   "isik": "sabah",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "dil": "en",
+     "metin": "Please!",
+     "anlam": "lütfen"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Lütfen demek. Sen de söyle!"
+    },
+    {
+     "kim": "findik",
+     "dil": "en",
+     "metin": "Please, please!",
+     "bekle": 1.5
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "yuru",
+     "bas": 0.0,
+     "nereye": [
+      -0.1,
+      0.1
+     ],
+     "son": 0.3
+    },
+    {
+     "kim": "findik",
+     "eylem": "bak",
+     "bas": 0.35,
+     "kime": "pamuk"
+    },
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.4,
+     "tur": "mutlu"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "tip": "orta",
+   "hareket": "sars",
+   "isik": "sabah",
+   "hedef": [
+    "findik"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "dil": "en",
+     "metin": "Sorry!",
+     "anlam": "özür dilerim"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Özür dilerim demek. Hadi söyle!"
+    },
+    {
+     "kim": "findik",
+     "dil": "en",
+     "metin": "Sorry, sorry!",
+     "bekle": 1.5
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "zipla",
+     "bas": 0.05,
+     "kez": 1,
+     "son": 0.25
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "ifade",
+     "bas": 0.25,
+     "tur": "saskin"
+    },
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.3,
+     "tur": "uzgun"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "tip": "iki_kisi",
+   "hareket": "kaydir",
+   "isik": "sabah",
+   "hedef": [
+    "pamuk",
+    "findik"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "dil": "en",
+     "metin": "You're welcome!",
+     "anlam": "rica ederim"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Rica ederim demek. Sen de söyle!"
+    },
+    {
+     "kim": "pamuk",
+     "dil": "en",
+     "metin": "You're welcome!",
+     "bekle": 1.5
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "pamuk",
+     "eylem": "ifade",
+     "bas": 0.0,
+     "tur": "mutlu"
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "ver",
+     "bas": 0.1,
+     "nesne": "elma",
+     "kime": "findik",
+     "son": 0.4
+    },
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.45,
+     "tur": "mutlu"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "tip": "iki_kisi",
+   "hareket": "uzaklas",
+   "isik": "sabah",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "dil": "en",
+     "metin": "Please! Sorry! You're welcome!"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Harikasın! Nazik sözleri İngilizce söyledin bile!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "zipla",
+     "bas": 0.1,
+     "kez": 1,
+     "son": 0.4
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "zipla",
+     "bas": 0.2,
+     "kez": 1,
+     "son": 0.5
+    },
+    {
+     "kim": "findik",
+     "eylem": "el_salla",
+     "bas": 0.55,
+     "son": 1.0
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "el_salla",
+     "bas": 0.58,
+     "son": 1.0
+    }
+   ]
+  }
+ ],
+ "muzik": "normal"
+}
