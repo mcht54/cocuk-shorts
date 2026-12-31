@@ -2982,5 +2982,22 @@
   "yayin_zamani": "2027-01-06T14:00:00+00:00",
   "baslik": "Sakin Adımlar | Fındık ile Pamuk | Çocuk Çizgi Filmi",
   "liste": "eklendi"
+ },
+ {
+  "tarih": "2026-12-31T23:03:55+00:00",
+  "bolum": "seri/findik-ile-pamuk/bolumler/e060.json",
+  "profil": "shorts",
+  "durum": "yuklendi",
+  "hat": "ingilizce_shorts",
+  "video_id": "xQRbPLewa90",
+  "youtube": {
+   "privacyStatus": "private",
+   "uploadStatus": "uploaded",
+   "selfDeclaredMadeForKids": true,
+   "publishAt": "2027-01-07T09:00:00Z"
+  },
+  "yayin_zamani": "2027-01-07T09:00:00+00:00",
+  "baslik": "İngilizce Soru Kelimeleri: What, Where, Who | Çocuklar için İngilizce (60)",
+  "liste": "eklendi"
  }
 ]
