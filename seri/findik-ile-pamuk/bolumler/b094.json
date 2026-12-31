@@ -1,0 +1,297 @@
+{
+ "seri_id": "findik-ile-pamuk",
+ "bolum_no": 94,
+ "baslik": "Bahçedeki Elma Bilmecesi",
+ "deger": "problem çözmek",
+ "onceki_olaylar": [],
+ "bu_bolumde_degisen": [],
+ "mekan": "bahce",
+ "baslangic": {
+  "findik": [
+   -0.1,
+   0.05
+  ],
+  "pamuk": [
+   -0.9,
+   0.2
+  ]
+ },
+ "nesne_yerlesim": {
+  "kova": [
+   0.1,
+   0.0,
+   0.0
+  ],
+  "elma": [
+   0.35,
+   0.05,
+   0.0
+  ]
+ },
+ "ekran_basligi": "Elma Neden Çıkmıyor?",
+ "youtube": {
+  "baslik": "Fındık ile Pamuk | Bahçedeki Elma Bilmecesi | 3D Çocuk Çizgi Filmi",
+  "aciklama": "Fındık ve Pamuk, bahçede sıkışan tatlı bir elmayı güçle değil, durup düşünerek kurtarıyor. Çocuklara problem çözmenin akılcı adımlarını gösteren neşeli bir macera. Bu bölümün değeri: problem çözmek.",
+  "etiketler": [
+   "çocuk çizgi filmi",
+   "3D animasyon",
+   "okul öncesi",
+   "masal",
+   "Fındık ile Pamuk",
+   "sincap",
+   "tavşan",
+   "problem çözmek"
+  ]
+ },
+ "cekimler": [
+  {
+   "id": "c1",
+   "tip": "orta",
+   "hareket": "hizli_yaklas",
+   "isik": "sabah",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Elma neden çıkmıyor, hiç kımıldamıyor!"
+    },
+    {
+     "kim": "pamuk",
+     "metin": "Kovanın arkasına sıkışmış Fındık!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.0,
+     "tur": "kararli"
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "bak",
+     "bas": 0.1,
+     "kime": "findik"
+    },
+    {
+     "kim": "findik",
+     "eylem": "bak",
+     "bas": 0.4,
+     "yon": 0.2
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "tip": "iki_kisi",
+   "hareket": "sabit",
+   "isik": "sabah",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Daha hızlı çekersem çıkar belki!"
+    },
+    {
+     "kim": "pamuk",
+     "metin": "Bekle! Güçle değil, düşünerek çözmeliyiz."
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.0,
+     "tur": "saskin"
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "yuru",
+     "bas": 0.15,
+     "nereye": [
+      -0.3,
+      0.15
+     ],
+     "son": 0.65
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "ifade",
+     "bas": 0.65,
+     "tur": "kararli"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "tip": "orta",
+   "hareket": "kaydir",
+   "isik": "sabah",
+   "hedef": [
+    "pamuk",
+    "findik"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "metin": "Önce kovayı yana çekelim, sonra bakarız."
+    },
+    {
+     "kim": "findik",
+     "metin": "Harika fikir! Birlikte hafifçe itelim."
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "pamuk",
+     "eylem": "bak",
+     "bas": 0.0,
+     "kime": "findik"
+    },
+    {
+     "kim": "findik",
+     "eylem": "bak",
+     "bas": 0.2,
+     "kime": "pamuk"
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "yuru",
+     "bas": 0.4,
+     "nereye": [
+      -0.05,
+      0.05
+     ],
+     "son": 0.85
+    },
+    {
+     "kim": "findik",
+     "eylem": "yuru",
+     "bas": 0.45,
+     "nereye": [
+      0.08,
+      0.22
+     ],
+     "son": 0.9
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "tip": "orta",
+   "hareket": "sars",
+   "isik": "ogle",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "metin": "İşte oldu! Kova çekilince yol açıldı!"
+    },
+    {
+     "kim": "findik",
+     "metin": "Yaşasın! Elma artık serbest kaldı!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "pamuk",
+     "eylem": "zipla",
+     "bas": 0.1,
+     "kez": 2,
+     "son": 0.55
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "ifade",
+     "bas": 0.0,
+     "tur": "mutlu"
+    },
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.35,
+     "tur": "mutlu"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "tip": "iki_kisi",
+   "hareket": "donus",
+   "isik": "ogle",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Tuttum elmayı! Başardık Pamuk!"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Zorluklar karşısında durup düşünenler, her problemi kolayca çözer."
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "yuru",
+     "bas": 0.0,
+     "nereye": [
+      0.25,
+      0.05
+     ],
+     "son": 0.35
+    },
+    {
+     "kim": "findik",
+     "eylem": "tut",
+     "bas": 0.36,
+     "nesne": "elma"
+    },
+    {
+     "kim": "findik",
+     "eylem": "zipla",
+     "bas": 0.42,
+     "kez": 1,
+     "son": 0.65
+    },
+    {
+     "kim": "findik",
+     "eylem": "bak",
+     "bas": 0.7,
+     "yon": 0.0
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "bak",
+     "bas": 0.7,
+     "yon": 0.0
+    },
+    {
+     "kim": "findik",
+     "eylem": "el_salla",
+     "bas": 0.75,
+     "son": 1.0
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "el_salla",
+     "bas": 0.78,
+     "son": 1.0
+    }
+   ]
+  }
+ ],
+ "muzik": "macera"
+}
