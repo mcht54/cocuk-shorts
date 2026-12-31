@@ -1,0 +1,312 @@
+{
+ "seri_id": "findik-ile-pamuk",
+ "bolum_no": 80,
+ "tur": "ingilizce",
+ "baslik": "Oyuncaklar: Toy, Ball, Box (3. Tekrar)",
+ "deger": "İngilizce öğrenmek",
+ "konu": "Oyuncaklar",
+ "konu_en": "Toys",
+ "konu_kodu": "oyuncaklar",
+ "kelimeler": [
+  {
+   "en": "toy",
+   "tr": "oyuncak"
+  },
+  {
+   "en": "ball",
+   "tr": "top"
+  },
+  {
+   "en": "box",
+   "tr": "kutu"
+  }
+ ],
+ "giris_metni": "Fındık ile Pamuk İngilizce öğreniyor! Ders 80: Oyuncaklar.",
+ "onceki_olaylar": [],
+ "bu_bolumde_degisen": [],
+ "mekan": "oda",
+ "baslangic": {
+  "findik": [
+   -0.5,
+   0.2
+  ],
+  "pamuk": [
+   0.5,
+   0.2
+  ]
+ },
+ "nesne_yerlesim": {
+  "sandik": [
+   0.2,
+   0.2,
+   0.0
+  ],
+  "top": [
+   -0.2,
+   0.15,
+   0.0
+  ]
+ },
+ "ekran_basligi": "Sence Kutuda Ne Var?",
+ "youtube": {
+  "aciklama": "Bu bölümde çocuklar 'toy' (oyuncak), 'ball' (top) ve 'box' (kutu) kelimelerini eğlenceli bir kutu oyunuyla öğreniyor."
+ },
+ "cekimler": [
+  {
+   "id": "c1",
+   "tip": "iki_kisi",
+   "hareket": "hizli_yaklas",
+   "isik": "ic_mekan",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Sence kutuda ne var?"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "bas": 0.0,
+     "tur": "saskin"
+    },
+    {
+     "kim": "findik",
+     "eylem": "zipla",
+     "bas": 0.2,
+     "kez": 1,
+     "son": 0.5
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "bak",
+     "bas": 0.3,
+     "yon": -0.5
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "ifade",
+     "bas": 0.4,
+     "tur": "mutlu"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "tip": "orta",
+   "hareket": "yaklas",
+   "isik": "ic_mekan",
+   "hedef": [
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "metin": "Toy!",
+     "dil": "en",
+     "anlam": "oyuncak"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Oyuncak demek. Sen de söyle!"
+    },
+    {
+     "kim": "pamuk",
+     "metin": "Toy, toy!",
+     "dil": "en",
+     "bekle": 1.5
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "pamuk",
+     "eylem": "yuru",
+     "bas": 0.0,
+     "nereye": [
+      0.35,
+      0.2
+     ],
+     "son": 0.25
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "ac",
+     "bas": 0.3,
+     "nesne": "sandik"
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "zipla",
+     "bas": 0.5,
+     "kez": 1,
+     "son": 0.8
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "ifade",
+     "bas": 0.8,
+     "tur": "mutlu"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "tip": "orta",
+   "hareket": "yaklas",
+   "isik": "ic_mekan",
+   "hedef": [
+    "findik"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Ball!",
+     "dil": "en",
+     "anlam": "top"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Top demek. Hadi söyle!"
+    },
+    {
+     "kim": "findik",
+     "metin": "Ball, ball!",
+     "dil": "en",
+     "bekle": 1.5
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "yuru",
+     "bas": 0.0,
+     "nereye": [
+      -0.25,
+      0.15
+     ],
+     "son": 0.3
+    },
+    {
+     "kim": "findik",
+     "eylem": "tut",
+     "bas": 0.35,
+     "nesne": "top"
+    },
+    {
+     "kim": "findik",
+     "eylem": "zipla",
+     "bas": 0.6,
+     "kez": 2,
+     "son": 0.95
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "tip": "iki_kisi",
+   "hareket": "sabit",
+   "isik": "ic_mekan",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "metin": "Box!",
+     "dil": "en",
+     "anlam": "kutu"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Kutu demek. Sen de söyle!"
+    },
+    {
+     "kim": "pamuk",
+     "metin": "Box, box!",
+     "dil": "en",
+     "bekle": 1.5
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "pamuk",
+     "eylem": "yuru",
+     "bas": 0.0,
+     "nereye": [
+      0.1,
+      0.25
+     ],
+     "son": 0.35
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "bak",
+     "bas": 0.4,
+     "yon": -0.2
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "zipla",
+     "bas": 0.6,
+     "kez": 1,
+     "son": 0.9
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "tip": "iki_kisi",
+   "hareket": "uzaklas",
+   "isik": "ic_mekan",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Toy! Ball! Box!",
+     "dil": "en"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Harika! Üç yeni oyuncak kelimesi öğrendin!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "zipla",
+     "bas": 0.05,
+     "kez": 1,
+     "son": 0.35
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "zipla",
+     "bas": 0.1,
+     "kez": 1,
+     "son": 0.4
+    },
+    {
+     "kim": "findik",
+     "eylem": "el_salla",
+     "bas": 0.5,
+     "son": 1.0
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "el_salla",
+     "bas": 0.52,
+     "son": 1.0
+    }
+   ]
+  }
+ ],
+ "muzik": "normal"
+}

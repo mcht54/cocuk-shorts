@@ -1,0 +1,287 @@
+{
+ "seri_id": "findik-ile-pamuk",
+ "bolum_no": 95,
+ "baslik": "Mağarada Sakin Adım",
+ "deger": "sakin kalmak",
+ "onceki_olaylar": [],
+ "bu_bolumde_degisen": [],
+ "mekan": "magara",
+ "baslangic": {
+  "findik": [
+   -1.2,
+   0.2
+  ],
+  "pamuk": [
+   -1.5,
+   0.4
+  ]
+ },
+ "nesne_yerlesim": {
+  "top": [
+   0.3,
+   0.1,
+   0.0
+  ]
+ },
+ "ekran_basligi": "Topu Nasıl Yakalayacağız?",
+ "youtube": {
+  "baslik": "Fındık ile Pamuk | Mağarada Sakin Adım | 3D Çocuk Çizgi Filmi",
+  "aciklama": "Mağarada seken topu yakalamaya çalışan Fındık telaşlandıkça zorlanıyor. Pamuk'un tavsiyesiyle durup derin bir nefes alınca sakin kalmanın gücünü keşfediyor. Bu bölümün değeri: sakin kalmak.",
+  "etiketler": [
+   "çocuk çizgi filmi",
+   "3D animasyon",
+   "okul öncesi",
+   "masal",
+   "Fındık ile Pamuk",
+   "sincap",
+   "tavşan",
+   "sakin kalmak"
+  ]
+ },
+ "cekimler": [
+  {
+   "id": "c1",
+   "tip": "orta",
+   "hareket": "hizli_yaklas",
+   "isik": "magara",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Hızlı koşuyorum ama topu yakalayamıyorum Pamuk!"
+    },
+    {
+     "kim": "pamuk",
+     "metin": "Çok telaşlandın Fındık, biraz yavaşla!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "tur": "kararli",
+     "bas": 0.0
+    },
+    {
+     "kim": "findik",
+     "eylem": "kos",
+     "nereye": [
+      -0.4,
+      0.2
+     ],
+     "bas": 0.1,
+     "son": 0.6
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "yuru",
+     "nereye": [
+      -1.0,
+      0.35
+     ],
+     "bas": 0.2,
+     "son": 0.7
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "ifade",
+     "tur": "saskin",
+     "bas": 0.65
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "tip": "genis",
+   "hareket": "sars",
+   "isik": "magara",
+   "hedef": [
+    "findik"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Zıp zıp sekiyor! Heyecandan adımlarımı şaşırıyorum!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "kos",
+     "nereye": [
+      0.0,
+      0.3
+     ],
+     "bas": 0.0,
+     "son": 0.4
+    },
+    {
+     "kim": "findik",
+     "eylem": "zipla",
+     "kez": 2,
+     "bas": 0.45,
+     "son": 0.8
+    },
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "tur": "saskin",
+     "bas": 0.5
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "tip": "orta",
+   "hareket": "yaklas",
+   "isik": "magara",
+   "hedef": [
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "metin": "Derin bir nefes al Fındık. Sakin kalırsan yakalarsın!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "pamuk",
+     "eylem": "yuru",
+     "nereye": [
+      -0.5,
+      0.3
+     ],
+     "bas": 0.05,
+     "son": 0.55
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "ifade",
+     "tur": "kararli",
+     "bas": 0.55
+    },
+    {
+     "kim": "findik",
+     "eylem": "bak",
+     "kime": "pamuk",
+     "bas": 0.2
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "tip": "iki_kisi",
+   "hareket": "kaydir",
+   "isik": "magara",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "findik",
+     "metin": "Durup bekledim... İşte, topu sakince yakaladım!"
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "tur": "normal",
+     "bas": 0.0
+    },
+    {
+     "kim": "findik",
+     "eylem": "yuru",
+     "nereye": [
+      0.2,
+      0.15
+     ],
+     "bas": 0.1,
+     "son": 0.45
+    },
+    {
+     "kim": "findik",
+     "eylem": "tut",
+     "nesne": "top",
+     "bas": 0.5,
+     "son": 0.75
+    },
+    {
+     "kim": "findik",
+     "eylem": "ifade",
+     "tur": "mutlu",
+     "bas": 0.75
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "bak",
+     "kime": "findik",
+     "bas": 0.1
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "tip": "iki_kisi",
+   "hareket": "donus",
+   "isik": "magara",
+   "hedef": [
+    "findik",
+    "pamuk"
+   ],
+   "satirlar": [
+    {
+     "kim": "pamuk",
+     "metin": "Harikasın! Sakin olunca her şey kolaylaştı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Telaşlanmadan sakin kalmak, zorlukları kolayca çözer."
+    }
+   ],
+   "eylemler": [
+    {
+     "kim": "pamuk",
+     "eylem": "yuru",
+     "nereye": [
+      -0.1,
+      0.2
+     ],
+     "bas": 0.0,
+     "son": 0.35
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "ifade",
+     "tur": "mutlu",
+     "bas": 0.35
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "zipla",
+     "kez": 1,
+     "bas": 0.4,
+     "son": 0.65
+    },
+    {
+     "kim": "findik",
+     "eylem": "el_salla",
+     "bas": 0.65,
+     "son": 1.0
+    },
+    {
+     "kim": "pamuk",
+     "eylem": "el_salla",
+     "bas": 0.7,
+     "son": 1.0
+    }
+   ]
+  }
+ ],
+ "muzik": "macera"
+}
