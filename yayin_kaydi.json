@@ -3016,5 +3016,43 @@
   "yayin_zamani": "2027-01-07T14:00:00+00:00",
   "baslik": "Dere Kenarında Yarış | Fındık ile Pamuk | Çocuk Çizgi Filmi",
   "liste": "eklendi"
+ },
+ {
+  "tarih": "2027-01-01T17:44:15+00:00",
+  "profil": "derleme-atlama",
+  "bolum": "seri/findik-ile-pamuk/bolumler/e025.json",
+  "neden": "kalite kontrolü geçmedi: c4: 'findik' karelerin yalnız %77'inde kadrajda",
+  "calisma": "53160858928"
+ },
+ {
+  "tarih": "2027-01-01T17:50:10+00:00",
+  "profil": "derleme",
+  "bolum": "derleme",
+  "tur": "ingilizce",
+  "parcalar": [
+   "seri/findik-ile-pamuk/bolumler/e021.json",
+   "seri/findik-ile-pamuk/bolumler/e022.json",
+   "seri/findik-ile-pamuk/bolumler/e023.json",
+   "seri/findik-ile-pamuk/bolumler/e024.json",
+   "seri/findik-ile-pamuk/bolumler/e026.json",
+   "seri/findik-ile-pamuk/bolumler/e027.json",
+   "seri/findik-ile-pamuk/bolumler/e048.json",
+   "seri/findik-ile-pamuk/bolumler/e049.json",
+   "seri/findik-ile-pamuk/bolumler/e050.json",
+   "seri/findik-ile-pamuk/bolumler/e051.json",
+   "seri/findik-ile-pamuk/bolumler/e052.json",
+   "seri/findik-ile-pamuk/bolumler/e053.json",
+   "seri/findik-ile-pamuk/bolumler/e054.json"
+  ],
+  "durum": "yuklendi",
+  "sure": 575.96,
+  "video_id": "1yFGqgH2Sik",
+  "youtube": {
+   "privacyStatus": "public",
+   "uploadStatus": "uploaded",
+   "selfDeclaredMadeForKids": true
+  },
+  "liste": "eklendi",
+  "kapak": "yuklendi"
  }
 ]
