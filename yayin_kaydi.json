@@ -3054,5 +3054,22 @@
   },
   "liste": "eklendi",
   "kapak": "yuklendi"
+ },
+ {
+  "tarih": "2027-01-01T17:51:42+00:00",
+  "bolum": "seri/findik-ile-pamuk/bolumler/e061.json",
+  "profil": "shorts",
+  "durum": "yuklendi",
+  "hat": "ingilizce_shorts",
+  "video_id": "1Ajisz_Aqhs",
+  "youtube": {
+   "privacyStatus": "private",
+   "uploadStatus": "uploaded",
+   "selfDeclaredMadeForKids": true,
+   "publishAt": "2027-01-08T09:00:00Z"
+  },
+  "yayin_zamani": "2027-01-08T09:00:00+00:00",
+  "baslik": "İngilizce İlk Cümleler: I am happy, I like apples, Let's play | Çocuklar için İn (61)",
+  "liste": "eklendi"
  }
 ]
