@@ -51,6 +51,22 @@ class Kutuphane(unittest.TestCase):
         self.assertAlmostEqual(kel[0][0], 0.06, places=2)  # baş payı satır başında kırpılmaz
         self.assertLess(len(sinyal) / G.SR, 1.3)
 
+    def test_cumle_sonrasi_fazladan_ses_kirpilir(self):
+        # b076: anlatıcı sesi 10.3 sn, son kelime 3.9 sn'de bitiyor -> altyazısız 4.75 sn, bölüm kaliteden düşüyordu
+        metin = "Yeni şeyler denemek öğretir."
+        kel = G._nokta(_kel(metin))
+        sinyal = (0.2 * np.sin(np.arange(int(G.SR * 8.0)) * 0.05)).astype(np.float32)
+        G._yaz(self.d, "anlatici", metin, sinyal, kel, 1.0, AYAR)
+        s2, k2 = G.al("anlatici", metin, AYAR, self.d)
+        self.assertEqual([k[2] for k in k2], [k[2] for k in kel])
+        self.assertLessEqual(len(s2) / G.SR - k2[-1][1], G.KUYRUK_EN_COK)
+        self.assertGreaterEqual(len(s2) / G.SR - k2[-1][1], G.KUYRUK - 0.01)
+
+    def test_normal_kuyruk_dokunulmaz(self):
+        kel = [(0.0, 1.0, "Merhaba.")]
+        sinyal = np.ones(int(G.SR * 1.4), dtype=np.float32)
+        self.assertEqual(len(G._kuyruk_kirp(sinyal, kel)), len(sinyal))
+
     def test_bozuk_kutuphane_edgee_duser(self):
         (self.d / "dizin.json").write_text("{bozuk")
         self.assertIsNone(G.al("findik", "Yok böyle", AYAR, self.d))

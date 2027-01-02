@@ -72,6 +72,27 @@ def anahtar(kim, metin, ayar):
 
 # ---------- kütüphaneden okuma (render tarafı: ağ yok, whisper yok) ----------
 
+KUYRUK_EN_COK = 0.6  # son kelimeden sonra bundan uzun ses = Gemini'nin metin dışı fazladan sesi
+KUYRUK = 0.35        # kırpınca son kelimeden sonra bırakılan pay
+
+
+def _kuyruk_kirp(sinyal, kel):
+    """Gemini bazen cümleyi okuduktan sonra 4-9 sn metinde olmayan ses üretir (whisper duymaz, benzerlik 1.0 kalır).
+    Altyazı orada boş kalır ve kalite kontrolü bölümü durdurur ("konuşmada X sn altyazısız", b076). Son kelimeden sonra
+    KUYRUK_EN_COK'tan uzun ses varsa son kelime + KUYRUK'ta kısa bir sönümle kesilir."""
+    if not kel:
+        return sinyal
+    son = float(kel[-1][1])
+    if len(sinyal) / SR - son <= KUYRUK_EN_COK:
+        return sinyal
+    n = int((son + KUYRUK) * SR)
+    out = sinyal[:n].copy()
+    f = min(len(out), int(0.04 * SR))
+    if f:
+        out[-f:] *= np.linspace(1.0, 0.0, f, dtype=np.float32)
+    return out
+
+
 def _oku(k, klasor):
     ogg, js = klasor / f"{k}.ogg", klasor / f"{k}.json"
     if not (ogg.exists() and js.exists()):
@@ -79,7 +100,8 @@ def _oku(k, klasor):
     r = subprocess.run(["ffmpeg", "-v", "error", "-i", str(ogg), "-f", "s16le", "-ac", "1", "-ar", str(SR), "-"],
                        capture_output=True, check=True)
     sinyal = np.frombuffer(r.stdout, dtype=np.int16).astype(np.float32) / 32768.0
-    return sinyal, [tuple(x) for x in json.loads(js.read_text())["kel"]]
+    kel = [tuple(x) for x in json.loads(js.read_text())["kel"]]
+    return _kuyruk_kirp(sinyal, kel), kel
 
 
 def _dizin(klasor):
@@ -404,7 +426,8 @@ def hazirla(satirlar, ayar, sayac, klasor=KUTUPHANE, esik=0.72):
                 b = benzerlik(metin, ww)
                 print(f"ses {kim}: {len(son) / SR:.1f} sn benzerlik {b:.2f} | {' '.join(w.word.strip() for w in ww)}", flush=True)
                 if b >= esik:  # tutan satır hemen yazılır: kota yarıda biterse sonraki gece yalnız eksikler üretilir
-                    _yaz(klasor, kim, metin, son, _hizala(metin, ww, len(son) / SR), round(b, 2), ayar)
+                    kel = _hizala(metin, ww, len(son) / SR)
+                    _yaz(klasor, kim, metin, _kuyruk_kirp(son, kel), kel, round(b, 2), ayar)
                     break
                 p = None
             else:
