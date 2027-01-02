@@ -3071,5 +3071,14 @@
   "yayin_zamani": "2027-01-08T09:00:00+00:00",
   "baslik": "İngilizce İlk Cümleler: I am happy, I like apples, Let's play | Çocuklar için İn (61)",
   "liste": "eklendi"
+ },
+ {
+  "tarih": "2027-01-02T02:25:54+00:00",
+  "bolum": "seri/findik-ile-pamuk/bolumler/b076.json",
+  "profil": "shorts",
+  "durum": "kalite_kaldi",
+  "hatalar": [
+   "konuşmada 4.75 sn altyazısız"
+  ]
  }
 ]
